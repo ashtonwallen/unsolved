@@ -1,0 +1,36 @@
+14 notes, collapse=False, null=None: 1.219, 8/14, score note 14, audio 39.95s, pitch 63.5, 0.30 s/quarter
+14 notes, collapse=False, null=  15: 1.104, 7/14, score note 27, audio 55.45s, pitch 74.5, 0.68 s/quarter
+14 notes, collapse=False, null=  20: 1.196, 7/14, score note 13, audio 36.95s, pitch 65.0, 0.30 s/quarter
+14 notes, collapse=False, null=  24: 1.325, 8/14, score note 20, audio 35.45s, pitch 75.5, 0.53 s/quarter
+14 notes, collapse=False, null=  34: 1.112, 7/14, score note 15, audio 103.85s, pitch 76.0, 0.68 s/quarter
+14 notes, collapse=False, null=  39: 1.176, 8/14, score note 10, audio 54.65s, pitch 70.5, 0.42 s/quarter
+22 notes, collapse=False, null=None: 1.073, 10/22, score note 9, audio 42.15s, pitch 70.5, 0.33 s/quarter
+22 notes, collapse=False, null=  15: 0.952, 9/22, score note 2, audio 36.75s, pitch 76.0, 0.22 s/quarter
+22 notes, collapse=False, null=  20: 0.943, 9/22, score note 9, audio 36.95s, pitch 65.0, 0.30 s/quarter
+22 notes, collapse=False, null=  24: 1.132, 11/22, score note 19, audio 39.35s, pitch 79.5, 0.53 s/quarter
+22 notes, collapse=False, null=  34: 1.038, 11/22, score note 8, audio 97.95s, pitch 77.0, 0.22 s/quarter
+22 notes, collapse=False, null=  39: 0.943, 10/22, score note 0, audio 50.95s, pitch 65.0, 0.26 s/quarter
+30 notes, collapse=False, null=None: 0.892, 12/30, score note 1, audio 39.75s, pitch 63.5, 0.24 s/quarter
+30 notes, collapse=False, null=  15: 0.760, 11/30, score note 10, audio 87.35s, pitch 72.0, 0.28 s/quarter
+30 notes, collapse=False, null=  20: 0.781, 11/30, score note 9, audio 37.05s, pitch 65.0, 0.26 s/quarter
+30 notes, collapse=False, null=  24: 0.813, 10/30, score note 3, audio 38.15s, pitch 79.5, 0.28 s/quarter
+30 notes, collapse=False, null=  34: 0.786, 11/30, score note 0, audio 103.35s, pitch 76.0, 0.28 s/quarter
+30 notes, collapse=False, null=  39: 0.753, 9/30, score note 1, audio 63.45s, pitch 79.5, 0.42 s/quarter
+14 notes, collapse=True, null=None: 1.203, 6/14, score note 10, audio 43.95s, pitch 73.0, 0.28 s/quarter
+14 notes, collapse=True, null=  15: 1.034, 7/14, score note 18, audio 63.75s, pitch 59.0, 0.42 s/quarter
+14 notes, collapse=True, null=  20: 1.115, 8/14, score note 13, audio 64.45s, pitch 57.0, 0.46 s/quarter
+14 notes, collapse=True, null=  24: 1.262, 7/14, score note 15, audio 35.45s, pitch 75.5, 0.53 s/quarter
+14 notes, collapse=True, null=  34: 1.149, 7/14, score note 7, audio 103.05s, pitch 76.0, 0.42 s/quarter
+14 notes, collapse=True, null=  39: 1.123, 6/14, score note 20, audio 67.85s, pitch 69.0, 0.68 s/quarter
+22 notes, collapse=True, null=None: 0.969, 11/22, score note 9, audio 63.85s, pitch 66.5, 0.24 s/quarter
+22 notes, collapse=True, null=  15: 0.833, 11/22, score note 4, audio 74.65s, pitch 76.5, 0.22 s/quarter
+22 notes, collapse=True, null=  20: 0.861, 9/22, score note 11, audio 42.05s, pitch 73.0, 0.39 s/quarter
+22 notes, collapse=True, null=  24: 0.846, 7/22, score note 13, audio 39.15s, pitch 79.5, 0.30 s/quarter
+22 notes, collapse=True, null=  34: 0.893, 8/22, score note 7, audio 101.65s, pitch 72.0, 0.30 s/quarter
+22 notes, collapse=True, null=  39: 0.889, 11/22, score note 3, audio 93.95s, pitch 71.0, 0.28 s/quarter
+30 notes, collapse=True, null=None: 0.817, 13/30, score note 2, audio 63.85s, pitch 66.5, 0.24 s/quarter
+30 notes, collapse=True, null=  15: 0.696, 9/30, score note 5, audio 78.55s, pitch 65.5, 0.39 s/quarter
+30 notes, collapse=True, null=  20: 0.782, 12/30, score note 5, audio 42.75s, pitch 63.5, 0.22 s/quarter
+30 notes, collapse=True, null=  24: 0.705, 9/30, score note 2, audio 37.95s, pitch 77.0, 0.22 s/quarter
+30 notes, collapse=True, null=  34: 0.723, 9/30, score note 1, audio 101.65s, pitch 72.0, 0.30 s/quarter
+30 notes, collapse=True, null=  39: 0.717, 9/30, score note 3, audio 52.05s, pitch 75.5, 0.22 s/quarter

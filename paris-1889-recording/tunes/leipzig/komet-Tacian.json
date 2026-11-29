@@ -1,0 +1,31 @@
+{
+  "data": [],
+  "meta": {
+    "query": "Tacian",
+    "total_issues": 0,
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 30,
+    "search_mode": "full_archive",
+    "snippet_pages_per_issue": 5,
+    "from_year": 1886,
+    "to_year": 1890,
+    "rights": {
+      "license_id": "KOMET-Archive-NC-1.0",
+      "license_url": "https://komet-archiv.de/lizenz",
+      "scope": "Only rights KOMET is entitled to grant; individual item rights are not automatically cleared.",
+      "permitted_uses": [
+        "private_noncommercial",
+        "scholarly_noncommercial"
+      ],
+      "commercial_use": "Separate permission where protected rights require it.",
+      "exceptions": "Public-domain material, statutory permissions and third-party rights remain unaffected."
+    },
+    "ocr_notice": "Automatische OCR kann Fehler enthalten. Fundstellen im Scan prüfen und die URL der jeweiligen Archivseite zitieren."
+  },
+  "links": {
+    "self": "https://komet-archiv.de/api/v1/search?q=Tacian&from_year=1886&to_year=1890&page=1&sort=relevance&per_page=30",
+    "next": null,
+    "previous": null
+  }
+}

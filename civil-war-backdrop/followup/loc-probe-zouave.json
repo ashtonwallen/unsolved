@@ -1,0 +1,976 @@
+{
+  "search": {
+    "field": null,
+    "hits": 129,
+    "sort_order": null,
+    "do_facets": true,
+    "focus_item": null,
+    "query": "Zouave",
+    "type": "search",
+    "sort_by": null
+  },
+  "focus": null,
+  "views": {
+    "current": "gallery",
+    "grid": "https://www.loc.gov/pictures/search/?q=Zouave&co=lilj&st=grid",
+    "list": "https://www.loc.gov/pictures/search/?q=Zouave&co=lilj",
+    "gallery": "https://www.loc.gov/pictures/search/?q=Zouave&co=lilj&st=gallery",
+    "slideshow": "https://www.loc.gov/pictures/search/?q=Zouave&co=lilj&st=slideshow"
+  },
+  "facets": [
+    {
+      "type": "displayed",
+      "filters": [
+        {
+          "count": 129,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=Zouave&fa=displayed%3Aanywhere&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=Zouave&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available anywhere"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=Zouave&fa=displayed%3Alc_only&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=Zouave&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available only at the Library of Congress"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=Zouave&fa=displayed%3Anot_digitized&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=Zouave&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Not Digitized"
+        }
+      ],
+      "title": "displayed"
+    }
+  ],
+  "links": {
+    "json": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=Zouave&fo=json",
+    "html": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=Zouave",
+    "rss": "https://www.loc.gov/pictures/search/?co=lilj&q=Zouave&fo=rss"
+  },
+  "suggestions": {
+    "possible": []
+  },
+  "pages": {
+    "current": 1,
+    "next": "https://www.loc.gov/pictures/search/?q=Zouave&sp=2&co=lilj&st=gallery",
+    "perpage": 20,
+    "last": "https://www.loc.gov/pictures/search/?q=Zouave&sp=7&co=lilj&st=gallery",
+    "page_list": [
+      {
+        "url": null,
+        "number": 1
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=2&co=lilj&st=gallery",
+        "number": 2
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=3&co=lilj&st=gallery",
+        "number": 3
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=4&co=lilj&st=gallery",
+        "number": 4
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=5&co=lilj&st=gallery",
+        "number": 5
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=6&co=lilj&st=gallery",
+        "number": "..."
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=Zouave&sp=7&co=lilj&st=gallery",
+        "number": 7
+      }
+    ],
+    "previous": null,
+    "total": 7,
+    "results": "1 - 20",
+    "first": null
+  },
+  "collection": {
+    "digitized": "All",
+    "code": "lilj",
+    "display_offsite": "Yes",
+    "thumb_large_item": "",
+    "title": "Liljenquist Family Collection of Civil War Photographs",
+    "banner_item": "https://www.loc.gov/pictures/item/2010648814/",
+    "brief": "Close to 700 ambrotype and tintype photographs highlight both Union and Confederate soldiers during the American Civil War.",
+    "banner_title": "Unidentified soldier in Union uniform, betw. 1861 and 1865.",
+    "thumb_item": "",
+    "home_link": "https://www.loc.gov/pictures/collection/lilj/",
+    "from_date": "1860",
+    "view_all": "https://www.loc.gov/pictures/search?st=grid&co=lilj",
+    "link": "https://www.loc.gov/pictures/collection/lilj/",
+    "to_date": "1865",
+    "extent": "700.",
+    "thumb_featured": "https://www.loc.gov/pictures/static/data/lilj/featured.png",
+    "rights": "https://www.loc.gov/rr/print/res/636_lilj.html",
+    "thumb_large": "https://www.loc.gov/pictures/static/data/lilj/thumb_large.png",
+    "banner": "https://www.loc.gov/pictures/static/data/lilj/banner.jpg",
+    "thumb": "https://www.loc.gov/pictures/static/data/lilj/thumb.png"
+  },
+  "results": [
+    {
+      "source_created": "2022-08-31T00:00:00Z",
+      "index": 1,
+      "medium": "1 photograph : albumen print on card mount ; mount 181 x 146 mm",
+      "reproduction_number": "LC-DIG-ppmsca-83797 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022631764/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022631764/resource/"
+      },
+      "title": "[Unidentified soldiers in Union uniforms with swords and others in zouave uniforms of 114th Pennsylvania Infantry Regiment, Co. G,  also known as \"Zouaves d' Afrique\" and \"Collis Zouaves\" in the woods, Petersburg, Virginia]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83700/83797r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83700/83797_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/83700/83797_150px.jpg"
+      },
+      "created": "2023-05-16T08:00:54Z",
+      "modified": "2023-05-16T08:01:01Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-2, no. 112 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-05-12T10:14:46Z",
+      "pk": "2022631764",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Collis, Charles H. T.--(Charles Henry Tucky),--1838-1902.",
+        "United States.--Corps d'Afrique--People.",
+        "United States.--Army.--Pennsylvania Infantry Regiment, 114th (1862-1865).--Company G--People.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Petersburg (Va.)--History--Siege, 1864-1865.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Photographic prints--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-02-25T00:00:00Z",
+      "index": 2,
+      "medium": "1 photograph : albumen print on card mount ; mount 103 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71772 (digital file from original, front)\nLC-DIG-ppmsca-71773 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630065/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630065/resource/"
+      },
+      "title": "[Private Samuel H. Tucker of Co. C, 5th New York Infantry Regiment (Dury\u00e9e's Zouaves) in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71772r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71772_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71772_150px.jpg"
+      },
+      "created": "2025-02-18T06:57:32Z",
+      "modified": "2025-02-18T06:57:37Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Evans & Prince",
+      "call_number": "LOT 15158-1, no. 156 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-11T15:06:18Z",
+      "pk": "2021630065",
+      "created_published_date": "[between 1861 and 1863]",
+      "subjects": [
+        "Tucker, Samuel H.,--approximately 1840-",
+        "United States.--Army.--New York Infantry Regiment, 5th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-08-17T00:00:00Z",
+      "index": 3,
+      "medium": "1 photograph : albumen print on card mount ; mount 111 x 62 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-74272 (digital file from original, front)\nLC-DIG-ppmsca-74273 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021646711/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021646711/resource/"
+      },
+      "title": "[Private William H. Hanifen of Co. B, 23rd Pennsylvania Infantry Regiment (Birney's Zouaves), in zouave uniform with rifle and pistol]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74272r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74272_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74272_150px.jpg"
+      },
+      "created": "2025-02-11T05:38:43Z",
+      "modified": "2025-02-11T05:38:45Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 533 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-05T10:33:56Z",
+      "pk": "2021646711",
+      "created_published_date": "[between 1861 and 1864]",
+      "subjects": [
+        "Hanifen, William H.,--1841-1865.",
+        "United States.--Army.--Pennsylvania Infantry Regiment, 23rd (1861-1864)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Handguns--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-02-24T00:00:00Z",
+      "index": 4,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71752 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630054/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630054/resource/"
+      },
+      "title": "[Lieutenant Colonel George Frederick Betts, 9th New York Infantry Regiment (Hawkins' Zouaves) in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71752r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71752_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71752_150px.jpg"
+      },
+      "created": "2025-02-18T07:55:08Z",
+      "modified": "2025-02-18T07:55:09Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Brady's National Photographic Portrait Galleries",
+      "call_number": "LOT 15158-1, no. 145 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-11T11:48:12Z",
+      "pk": "2021630054",
+      "created_published_date": "[between 1861 and 1862]",
+      "subjects": [
+        "Betts, George Frederick,--1827-1898.",
+        "United States.--Army.--New York Infantry Regiment, 9th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-02-25T00:00:00Z",
+      "index": 5,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71782 (digital file from original, front)\nLC-DIG-ppmsca-71783 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630070/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630070/resource/"
+      },
+      "title": "[Corporal Henry William Alphers of Cos. C and A, 9th New York Infantry Regiment (Hawkins' Zouaves) in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71782r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71782_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71782_150px.jpg"
+      },
+      "created": "2025-02-18T06:57:40Z",
+      "modified": "2025-02-18T06:57:41Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Holt & Swain",
+      "call_number": "LOT 15158-1, no. 161 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T09:42:13Z",
+      "pk": "2021630070",
+      "created_published_date": "[between 1861 and 1862]",
+      "subjects": [
+        "Alphers, Henry William,--approximately 1839-",
+        "United States.--Army.--New York Infantry Regiment, 9th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-08-26T00:00:00Z",
+      "index": 6,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 60 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-74525 (digital file from original, front)\nLC-DIG-ppmsca-74526 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630347/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630347/resource/"
+      },
+      "title": "[Unidentified Corporal of Pennsylvania Gymnast Zouave and 23rd Pennsylvania Infantry Regiment in zouave Union uniform with bayoneted rifle and sword and wearing Pennsylvania militia buckle]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74500/74525r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74500/74525_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74500/74525_150px.jpg"
+      },
+      "created": "2025-02-18T06:46:27Z",
+      "modified": "2025-02-18T06:46:29Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Hall, S. N. (Samuel N.)",
+      "call_number": "LOT 15158-1, no. 584 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-11T14:18:06Z",
+      "pk": "2021630347",
+      "created_published_date": "[between 1861 and 1864]",
+      "subjects": [
+        "United States.--Army.--Pennsylvania Infantry Regiment, 23rd (1861-1864)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Rifles--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-05-25T00:00:00Z",
+      "index": 7,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 62 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-72307 (digital file from original, front)\nLC-DIG-ppmsca-72308 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021641022/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021641022/resource/"
+      },
+      "title": "[First Lieutenant Edward T. Marion of Co. I, 114th Pennsylvania Infantry Regiment and Zouaves D' Afrique (Corps de Afrique) in zouave uniform with sword]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72300/72307r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72300/72307_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72300/72307_150px.jpg"
+      },
+      "created": "2025-02-18T06:26:38Z",
+      "modified": "2025-02-18T06:26:40Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "James Cremer & Co.",
+      "call_number": "LOT 15158-1, no. 343 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T10:12:01Z",
+      "pk": "2021641022",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Marion, Edward T.,--approximately 1837-1865.",
+        "United States.--Army.--Pennsylvania Infantry Regiment, 114th (1862-1865)--People.",
+        "United States.--Corps d'Afrique--People.",
+        "Zouaves--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-08-17T00:00:00Z",
+      "index": 8,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-74268 (digital file from original, front)\nLC-DIG-ppmsca-74269 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021646709/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021646709/resource/"
+      },
+      "title": "[Unidentified soldier of 5th New York Volunteers (Duryea's Zouaves), in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74268r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74268_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74268_150px.jpg"
+      },
+      "created": "2025-02-18T07:42:03Z",
+      "modified": "2025-02-18T07:42:05Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Brady's National Photographic Portrait Galleries",
+      "call_number": "LOT 15158-1, no. 531 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-11T13:21:36Z",
+      "pk": "2021646709",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-08-17T00:00:00Z",
+      "index": 9,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 60 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-74274 (digital file from original, front)\nLC-DIG-ppmsca-74275 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021646712/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021646712/resource/"
+      },
+      "title": "[Principal Musician George F. Williams of Co. B, 5th New York Infantry Regiment (Duryee's Zouaves) and Co. G and Co. B, 146th New York Infantry Regiment in zouave uniform with bayoneted Sharps rifle, backpack, and bedroll in front of painted backdrop showing landscape]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74274r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74274_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/74200/74274_150px.jpg"
+      },
+      "created": "2025-02-18T05:49:18Z",
+      "modified": "2025-02-18T05:49:20Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Lord, R. A. (Ralph A.), approximately 1836-1867",
+      "call_number": "LOT 15158-1, no. 534 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T13:45:54Z",
+      "pk": "2021646712",
+      "created_published_date": "[1861 or 1862]",
+      "subjects": [
+        "Williams, George F.,--1837-1920.",
+        "United States.--Army.--New York Infantry Regiment, 5th (1861-1863)--People.",
+        "United States.--Army.--New York Infantry Regiment, 146th (1862-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Musicians--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2025-05-08T00:00:00Z",
+      "index": 10,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 62 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmscd-03265 (digital file from original, front)\nLC-DIG-ppmscd-03266 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2025166184/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2025166184/resource/"
+      },
+      "title": "[Private John A. Van Leuven of Co. D, 177th New York Infantry Regiment (\"Albany Zouaves\") in zouave uniform with New York state belt plate and kepi hat with Company D insignia]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03200/03265r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03200/03265_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03200/03265_150px.jpg"
+      },
+      "created": "2026-04-07T05:50:17Z",
+      "modified": "2026-04-07T05:50:19Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "S.J. Thompson & Co.",
+      "call_number": "LOT 15158-1, no. 3171 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-04-06T17:36:27Z",
+      "pk": "2025166184",
+      "created_published_date": "[between 1862 and 1863]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 177th (1862-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2024-07-22T00:00:00Z",
+      "index": 11,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-97435 (digital file from original, front)\nLC-DIG-ppmsca-97436 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2024632122/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2024632122/resource/"
+      },
+      "title": "[Private Johnson of 9th New York Infantry Regiment (Hawkins' Zouaves) in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97400/97435r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97400/97435_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/97400/97435_150px.jpg"
+      },
+      "created": "2026-06-02T08:22:46Z",
+      "modified": "2026-06-02T08:22:49Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Balch, Eliza, approximately 1798-1871",
+      "call_number": "LOT 15158-1, no. 2708 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-05-29T21:21:29Z",
+      "pk": "2024632122",
+      "created_published_date": "[between 1861 and 1863]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 9th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Zouaves--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2026-07-22T00:00:00Z",
+      "index": 12,
+      "medium": "1 photograph : albumen print on card mount ; mount 98 x 62 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmscd-06988 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2026167848/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2026167848/resource/"
+      },
+      "title": "[Private George W. Gordon of Co. K, 19th Massachusetts Infantry Regiment (Boston Tiger Fire Zouaves)  in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/06900/06988r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/06900/06988_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/06900/06988_150px.jpg"
+      },
+      "created": "2026-08-18T17:25:51Z",
+      "modified": "2026-08-18T17:26:04Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 3725 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-07-22T17:54:52Z",
+      "pk": "2026167848",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army.--Massachusetts Infantry Regiment, 19th (1861-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2025-07-10T00:00:00Z",
+      "index": 13,
+      "medium": "1 photograph : print on card mount ; mount 201 x 151 mm, sheet 126 x 90 mm.",
+      "reproduction_number": "LC-DIG-ppmscd-03724 (digital file from original, front)\nLC-DIG-ppmscd-03725 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2025167364/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2025167364/resource/"
+      },
+      "title": "[General George L. Hector, Civil War veteran of the Drake Veteran Zouaves of Elizabeth, N.J., in Zouave uniform with bugle, sword and medal]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03724r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03724_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/03700/03724_150px.jpg"
+      },
+      "created": "2026-05-05T08:14:39Z",
+      "modified": "2026-05-05T08:14:50Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Asnon Studio (Elizabeth, N.J.)",
+      "call_number": "LOT 15158-2, no. 371 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-04-29T19:29:13Z",
+      "pk": "2025167364",
+      "created_published_date": "[1906]",
+      "subjects": [
+        "United States.--Army--People--1900-1910.",
+        "Veterans--Union--1900-1910.",
+        "Medals--1900-1910.",
+        "Bugles--1900-1910.",
+        "Daggers & swords--1900-1910.",
+        "United States--History--Civil War, 1861-1865--Veterans--Union.",
+        "Photographic prints--1900-1910.",
+        "Portrait photographs--1900-1910."
+      ]
+    },
+    {
+      "source_created": "2010-07-01T00:00:00Z",
+      "index": 14,
+      "medium": "1 photograph : sixth-plate tintype, hand-colored ; 9.3 x 8.1 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-27235 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650353/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650353/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform, Zouave fez, and New York buckle with cap box, musket, and U.S. Model 1862 \"Zouave\" sword bayonet in front of painted backdrop showing military camp]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_150px.jpg"
+      },
+      "created": "2021-08-05T20:11:43Z",
+      "modified": "2021-08-05T20:11:46Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2373 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2021-07-21T10:16:29Z",
+      "pk": "2010650353",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2023-10-25T00:00:00Z",
+      "index": 15,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-88979 (digital file from original, front)\nLC-DIG-ppmsca-88980 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2023632015/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2023632015/resource/"
+      },
+      "title": "[Lieutenant Colonel Edward Burgin Knox of Co. A, 11th New York Infantry Regiment (\"First New York Fire Zouaves\" and \"Ellsworth's Zouaves\") and Co. I, 44th New York Infantry Regiment in uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/88900/88979r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/88900/88979_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/88900/88979_150px.jpg"
+      },
+      "created": "2025-10-21T05:41:54Z",
+      "modified": "2025-10-21T05:41:56Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Hart, A. P. (Abraham Parmalee), 1816-1894",
+      "call_number": "LOT 15158-1, no. 2324 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-10-07T03:05:39Z",
+      "pk": "2023632015",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Knox, Edward Burgin,--1838-1890.",
+        "United States.--Army.--New York Infantry Regiment, 11th (1861-1862)--People.",
+        "United States.--Army.--New York Infantry Regiment, 44th (1861-1864)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-09-20T00:00:00Z",
+      "index": 16,
+      "medium": "1 photograph : hand-colored tintype ; plate 86 x 53 mm (carte de visite plate format), case 101 x 68 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-71617 (digital file from original, photo)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021650518/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021650518/resource/"
+      },
+      "title": "[Unidentified soldier in uniform of United States Zouave Cadets in front of backdrop showing vase on wall with tree in background]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71617r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71617_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71617_150px.jpg"
+      },
+      "created": "2024-04-02T06:09:30Z",
+      "modified": "2024-04-02T06:09:31Z",
+      "collection": [
+        "01",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3577 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2024-04-01T07:16:37Z",
+      "pk": "2021650518",
+      "created_published_date": "[between 1859 and 1861]",
+      "subjects": [
+        "Illinois.--Infantry.--United States Zouave Cadets (1859-1860)--People.",
+        "Soldiers--American--1850-1870.",
+        "Zouaves--1850-1870.",
+        "Backdrops--1850-1870.",
+        "Cartes de visite--1850-1870.",
+        "Portrait photographs--1850-1870.",
+        "Tintypes--Hand-colored--1850-1870."
+      ]
+    },
+    {
+      "source_created": "2013-02-20T00:00:00Z",
+      "index": 17,
+      "medium": "1 photograph : ninth-plate ambrotype, hand-colored ; 7.6 x 6.4 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-34965 (digital file from original item, photo)\nLC-DIG-ppmsca-34966 (digital file from original item, card)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2013645723/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2013645723/resource/"
+      },
+      "title": "[Unidentified soldier of Union Drill Club of Salem or Co. F, 23rd Massachusetts Infantry Regiment in zouave uniform]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34900/34965r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34900/34965_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34900/34965_150px.jpg"
+      },
+      "created": "2022-02-22T05:51:32Z",
+      "modified": "2022-02-22T05:51:38Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": "White, John, approximately 1800-",
+      "call_number": "AMB/TIN no. 3062 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2022-02-15T11:18:54Z",
+      "pk": "2013645723",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army.--Massachusetts Infantry Regiment, 23rd (1861-1865)--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Ambrotypes--Hand-colored--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2013-01-29T00:00:00Z",
+      "index": 18,
+      "medium": "1 photographic print on carte de visite mount : albumen ; 10.1 x 6.2 cm (mount)",
+      "reproduction_number": "LC-DIG-ppmsca-34602 (digital file from original item, front)\nLC-DIG-ppmsca-34603 (digital file from original item, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2013645641/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2013645641/resource/"
+      },
+      "title": "[Sergeant Henry G. Lillibridge of Co. H, 10th Rhode Island Infantry Regiment, in zouave uniform with saber bayoneted rifle]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34600/34602r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34600/34602_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34600/34602_150px.jpg"
+      },
+      "created": "2025-01-28T05:59:53Z",
+      "modified": "2025-01-28T05:59:55Z",
+      "collection": [
+        "civwar",
+        "cph",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Rowell, Frank, 1832-1900",
+      "call_number": "LOT 14043-2, no. 24 [P&P]",
+      "medium_brief": "1 photographic print on carte de visite mount :",
+      "source_modified": "2025-01-24T14:01:40Z",
+      "pk": "2013645641",
+      "created_published_date": "[1862]",
+      "subjects": [
+        "United States.--Army.--Rhode Island Infantry Regiment, 10th (1862)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Photographs--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-05-04T00:00:00Z",
+      "index": 19,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-72097 (digital file from original, front)\nLC-DIG-ppmsca-72098 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630094/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630094/resource/"
+      },
+      "title": "[Second Lieutenant Emil Beese of Co. C, 9th New York Infantry Regiment and Co. I and Co. C, 12th New York Cavalry Regiment in zouave uniform, with American flag]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72000/72097r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72000/72097_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72000/72097_150px.jpg"
+      },
+      "created": "2025-02-11T06:17:35Z",
+      "modified": "2025-02-11T06:17:37Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Bogardus, A. (Abraham), 1822-1908",
+      "call_number": "LOT 15158-1, no. 276 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-07T15:53:25Z",
+      "pk": "2021630094",
+      "created_published_date": "[between 1861 and 1862]",
+      "subjects": [
+        "Beese, Emil,--approximately 1842-",
+        "United States.--Army.--New York Infantry Regiment, 9th (1861-1863)--People.",
+        "United States.--Army.--New York Cavalry Regiment, 12th (1862-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Flags--American--1860-1870.",
+        "Zouaves--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-01-21T00:00:00Z",
+      "index": 20,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 62 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71065 (digital file from original, front)\nLC-DIG-ppmsca-71066 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021636400/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021636400/resource/"
+      },
+      "title": "[Soldier in zouave uniform of Co. A, 43rd Massachusetts Infantry Regiment, possibly Joseph N. or William R. Tibbetts]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71000/71065r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71000/71065_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71000/71065_150px.jpg"
+      },
+      "created": "2025-02-11T05:38:13Z",
+      "modified": "2025-02-11T05:38:15Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Warren, W. S. (William Shaw)",
+      "call_number": "LOT 15158-1, no. 41 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-04T14:27:09Z",
+      "pk": "2021636400",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army.--Massachusetts Infantry Regiment, 43rd (1862-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Zouaves--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    }
+  ]
+}

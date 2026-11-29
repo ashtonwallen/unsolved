@@ -1,0 +1,27 @@
+Ashton Allen - Linear A fraction investigation - November 8, 2026
+
+Completed a bounded investigation. No decipherment or major new discovery.
+Meaningful output: exact conditional model audit, explicit alternative systems,
+and an infinite-family certificate explaining why two selected tablet conditions
+cannot independently determine the unknown fraction values.
+
+Motivating HT34 and HT123 tensions are prior observations, not our discoveries.
+The source paper explicitly acknowledges underdetermination and tentative H/A.
+Novelty of the specific model counts and certificates is unconfirmed. No expert
+or independent human review. Do not describe a conditional model contradiction
+as a proven mistake on an ancient tablet or a refutation of the entire paper.
+
+Main report: FINDINGS.txt
+Reproduce: REPRODUCE.txt
+Exact model: constraint_audit.py -> output/constraint_results.json
+Infinite family: interval_certificate.py -> output/interval_certificate.json
+Corpus scan: audit_corpus_order.py -> output/corpus_order.json
+Corpus parser: inspect_corpus.py
+Source provenance: SOURCE_MANIFEST.json
+
+The most useful further evidence is epigraphic: review the HT123 column reading
+and its accounting interpretation, and find a secure comparison of H with E.
+KN Zg 58's preliminary publication advertises new fraction order evidence but
+does not provide the usable full sequence; our captured transcription is empty.
+Do not invent readings from low-resolution images or report a speculative
+translation. Preserve for possible later specialist review; no outreach sent.

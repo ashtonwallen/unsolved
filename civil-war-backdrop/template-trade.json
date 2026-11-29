@@ -1,0 +1,5335 @@
+{
+  "processed": 130,
+  "ranked": [
+    {
+      "image": "trade-cache\\59642-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2041482776403427,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            204,
+            210,
+            50,
+            99
+          ],
+          "resize_factor": 0.44176706827309237
+        },
+        "boy": {
+          "score": 0.21008870005607605,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            72,
+            203,
+            34,
+            73
+          ],
+          "resize_factor": 0.44176706827309237
+        },
+        "cyrus": {
+          "score": 0.3129362165927887,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            301,
+            56,
+            96
+          ],
+          "resize_factor": 0.44176706827309237
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75198-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.3074803352355957,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            245,
+            186,
+            50,
+            99
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "boy": {
+          "score": 0.2328798621892929,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            270,
+            231,
+            34,
+            73
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "cyrus": {
+          "score": 0.2863173186779022,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            239,
+            179,
+            56,
+            96
+          ],
+          "resize_factor": 0.444624090541633
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62033-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17927096784114838,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            141,
+            435,
+            50,
+            99
+          ],
+          "resize_factor": 0.4141566265060241
+        },
+        "boy": {
+          "score": 0.20812787115573883,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            64,
+            149,
+            34,
+            73
+          ],
+          "resize_factor": 0.4141566265060241
+        },
+        "cyrus": {
+          "score": 0.29866310954093933,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            6,
+            17,
+            56,
+            96
+          ],
+          "resize_factor": 0.4141566265060241
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61395-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19027815759181976,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            189,
+            66,
+            79,
+            155
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.2048158198595047,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            126,
+            276,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2945703864097595,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            25,
+            105,
+            70,
+            120
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-16.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17538419365882874,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            323,
+            233,
+            50,
+            99
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "boy": {
+          "score": 0.21964022517204285,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            321,
+            242,
+            34,
+            73
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "cyrus": {
+          "score": 0.2944936454296112,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            410,
+            400,
+            56,
+            96
+          ],
+          "resize_factor": 0.46928327645051193
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-20.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.22626501321792603,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            368,
+            24,
+            50,
+            99
+          ],
+          "resize_factor": 0.4389465283320032
+        },
+        "boy": {
+          "score": 0.24513910710811615,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            248,
+            154,
+            34,
+            73
+          ],
+          "resize_factor": 0.4389465283320032
+        },
+        "cyrus": {
+          "score": 0.2939091622829437,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            161,
+            330,
+            56,
+            96
+          ],
+          "resize_factor": 0.4389465283320032
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\53521-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17439961433410645,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            155,
+            402,
+            50,
+            99
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "boy": {
+          "score": 0.2458716332912445,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            371,
+            317,
+            34,
+            73
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "cyrus": {
+          "score": 0.2916472852230072,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            34,
+            80,
+            56,
+            96
+          ],
+          "resize_factor": 0.46928327645051193
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61650-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1845405101776123,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            127,
+            220,
+            50,
+            99
+          ],
+          "resize_factor": 0.4424778761061947
+        },
+        "boy": {
+          "score": 0.2048283815383911,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            223,
+            318,
+            34,
+            73
+          ],
+          "resize_factor": 0.4424778761061947
+        },
+        "cyrus": {
+          "score": 0.28612059354782104,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            130,
+            113,
+            56,
+            96
+          ],
+          "resize_factor": 0.4424778761061947
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62284-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19018004834651947,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            191,
+            409,
+            50,
+            99
+          ],
+          "resize_factor": 0.40263543191800877
+        },
+        "boy": {
+          "score": 0.2124512791633606,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            195,
+            264,
+            34,
+            73
+          ],
+          "resize_factor": 0.40263543191800877
+        },
+        "cyrus": {
+          "score": 0.28265148401260376,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            5,
+            8,
+            56,
+            96
+          ],
+          "resize_factor": 0.40263543191800877
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-07.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16543889045715332,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            245,
+            184,
+            50,
+            99
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "boy": {
+          "score": 0.20222264528274536,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            196,
+            182,
+            34,
+            73
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "cyrus": {
+          "score": 0.28167569637298584,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            7,
+            419,
+            56,
+            96
+          ],
+          "resize_factor": 0.444624090541633
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75198-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16719941794872284,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            92,
+            34,
+            50,
+            99
+          ],
+          "resize_factor": 0.6024096385542169
+        },
+        "boy": {
+          "score": 0.24937964975833893,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            415,
+            316,
+            34,
+            73
+          ],
+          "resize_factor": 0.6024096385542169
+        },
+        "cyrus": {
+          "score": 0.27866891026496887,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            255,
+            330,
+            56,
+            96
+          ],
+          "resize_factor": 0.6024096385542169
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-14.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17502786219120026,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            244,
+            185,
+            50,
+            99
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "boy": {
+          "score": 0.24596749246120453,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            195,
+            120,
+            34,
+            73
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "cyrus": {
+          "score": 0.27865859866142273,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            1,
+            25,
+            56,
+            96
+          ],
+          "resize_factor": 0.4657070279424217
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-24.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2221217006444931,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            56,
+            148,
+            50,
+            99
+          ],
+          "resize_factor": 0.49327354260089684
+        },
+        "boy": {
+          "score": 0.22757993638515472,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            55,
+            169,
+            34,
+            73
+          ],
+          "resize_factor": 0.49327354260089684
+        },
+        "cyrus": {
+          "score": 0.2784304618835449,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            435,
+            382,
+            56,
+            96
+          ],
+          "resize_factor": 0.49327354260089684
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-17.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19009563326835632,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            323,
+            289,
+            50,
+            99
+          ],
+          "resize_factor": 0.46968403074295473
+        },
+        "boy": {
+          "score": 0.2338906079530716,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            332,
+            292,
+            34,
+            73
+          ],
+          "resize_factor": 0.46968403074295473
+        },
+        "cyrus": {
+          "score": 0.2783816158771515,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            414,
+            353,
+            56,
+            96
+          ],
+          "resize_factor": 0.46968403074295473
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62284-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1679975688457489,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            336,
+            61,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.19214783608913422,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            510,
+            320,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.27740055322647095,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            492,
+            62,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-18.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2562963366508484,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            287,
+            330,
+            50,
+            99
+          ],
+          "resize_factor": 0.46296296296296297
+        },
+        "boy": {
+          "score": 0.22625938057899475,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            286,
+            351,
+            34,
+            73
+          ],
+          "resize_factor": 0.46296296296296297
+        },
+        "cyrus": {
+          "score": 0.2765149176120758,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            406,
+            329,
+            56,
+            96
+          ],
+          "resize_factor": 0.46296296296296297
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\56186-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19505681097507477,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            272,
+            62,
+            79,
+            155
+          ],
+          "resize_factor": 0.7217847769028871
+        },
+        "boy": {
+          "score": 0.21212603151798248,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            54,
+            14,
+            34,
+            73
+          ],
+          "resize_factor": 0.7217847769028871
+        },
+        "cyrus": {
+          "score": 0.2749308943748474,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            83,
+            395,
+            56,
+            96
+          ],
+          "resize_factor": 0.7217847769028871
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-06.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2098287045955658,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            206,
+            237,
+            50,
+            99
+          ],
+          "resize_factor": 0.3465658475110271
+        },
+        "boy": {
+          "score": 0.2361694872379303,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            228,
+            233,
+            34,
+            73
+          ],
+          "resize_factor": 0.3465658475110271
+        },
+        "cyrus": {
+          "score": 0.2742287516593933,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            209,
+            220,
+            56,
+            96
+          ],
+          "resize_factor": 0.3465658475110271
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15400584042072296,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            84,
+            15,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.20752878487110138,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            311,
+            178,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.27340254187583923,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            485,
+            169,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-29.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17562291026115417,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            385,
+            385,
+            50,
+            99
+          ],
+          "resize_factor": 0.4358161648177496
+        },
+        "boy": {
+          "score": 0.20678232610225677,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            212,
+            143,
+            34,
+            73
+          ],
+          "resize_factor": 0.4358161648177496
+        },
+        "cyrus": {
+          "score": 0.2731141149997711,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            1,
+            356,
+            56,
+            96
+          ],
+          "resize_factor": 0.4358161648177496
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-31.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19602984189987183,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            202,
+            333,
+            63,
+            123
+          ],
+          "resize_factor": 0.42834890965732086
+        },
+        "boy": {
+          "score": 0.1936306357383728,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            321,
+            288,
+            34,
+            73
+          ],
+          "resize_factor": 0.42834890965732086
+        },
+        "cyrus": {
+          "score": 0.27291929721832275,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            159,
+            330,
+            56,
+            96
+          ],
+          "resize_factor": 0.42834890965732086
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62284-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16557994484901428,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            114,
+            186,
+            50,
+            99
+          ],
+          "resize_factor": 0.577124868835257
+        },
+        "boy": {
+          "score": 0.2044701725244522,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            130,
+            168,
+            34,
+            73
+          ],
+          "resize_factor": 0.577124868835257
+        },
+        "cyrus": {
+          "score": 0.2722971439361572,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            286,
+            190,
+            56,
+            96
+          ],
+          "resize_factor": 0.577124868835257
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-18.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19163328409194946,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            19,
+            274,
+            50,
+            99
+          ],
+          "resize_factor": 0.35737491877842753
+        },
+        "boy": {
+          "score": 0.2154429852962494,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            315,
+            385,
+            34,
+            73
+          ],
+          "resize_factor": 0.35737491877842753
+        },
+        "cyrus": {
+          "score": 0.27200835943222046,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            299,
+            27,
+            56,
+            96
+          ],
+          "resize_factor": 0.35737491877842753
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76770-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19469158351421356,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            39,
+            191,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.27173227071762085,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            62,
+            184,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.2302054762840271,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            39,
+            182,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61418-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19071875512599945,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            165,
+            80,
+            50,
+            99
+          ],
+          "resize_factor": 0.4560530679933665
+        },
+        "boy": {
+          "score": 0.22542108595371246,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            112,
+            231,
+            34,
+            73
+          ],
+          "resize_factor": 0.4560530679933665
+        },
+        "cyrus": {
+          "score": 0.2713121175765991,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            166,
+            80,
+            56,
+            96
+          ],
+          "resize_factor": 0.4560530679933665
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76516-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18743106722831726,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            41,
+            16,
+            50,
+            99
+          ],
+          "resize_factor": 0.21484375
+        },
+        "boy": {
+          "score": 0.20045658946037292,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            21,
+            458,
+            34,
+            73
+          ],
+          "resize_factor": 0.21484375
+        },
+        "cyrus": {
+          "score": 0.27107417583465576,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            155,
+            60,
+            56,
+            96
+          ],
+          "resize_factor": 0.21484375
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61650-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19559650123119354,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            240,
+            25,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.22073550522327423,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            497,
+            158,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2707045376300812,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            194,
+            185,
+            70,
+            120
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\56186-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19433587789535522,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            321,
+            125,
+            63,
+            123
+          ],
+          "resize_factor": 0.9166666666666666
+        },
+        "boy": {
+          "score": 0.20891979336738586,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            128,
+            208,
+            34,
+            73
+          ],
+          "resize_factor": 0.9166666666666666
+        },
+        "cyrus": {
+          "score": 0.2703309953212738,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            235,
+            91,
+            56,
+            96
+          ],
+          "resize_factor": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-19.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17948849499225616,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            304,
+            41,
+            50,
+            99
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "boy": {
+          "score": 0.21776552498340607,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            153,
+            2,
+            34,
+            73
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "cyrus": {
+          "score": 0.2700813412666321,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            312,
+            9,
+            56,
+            96
+          ],
+          "resize_factor": 0.4583333333333333
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-11.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16544109582901,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            339,
+            351,
+            50,
+            99
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "boy": {
+          "score": 0.21506300568580627,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            139,
+            139,
+            34,
+            73
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "cyrus": {
+          "score": 0.27000874280929565,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            124,
+            324,
+            56,
+            96
+          ],
+          "resize_factor": 0.444624090541633
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76600-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19426089525222778,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            293,
+            153,
+            50,
+            99
+          ],
+          "resize_factor": 0.3478810879190386
+        },
+        "boy": {
+          "score": 0.26880237460136414,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            101,
+            315,
+            34,
+            73
+          ],
+          "resize_factor": 0.3478810879190386
+        },
+        "cyrus": {
+          "score": 0.2699911892414093,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            285,
+            73,
+            56,
+            96
+          ],
+          "resize_factor": 0.3478810879190386
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-15.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.20454198122024536,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            303,
+            289,
+            50,
+            99
+          ],
+          "resize_factor": 0.4330708661417323
+        },
+        "boy": {
+          "score": 0.21450169384479523,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            301,
+            311,
+            34,
+            73
+          ],
+          "resize_factor": 0.4330708661417323
+        },
+        "cyrus": {
+          "score": 0.2686535120010376,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            325,
+            162,
+            56,
+            96
+          ],
+          "resize_factor": 0.4330708661417323
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16258522868156433,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            260,
+            192,
+            79,
+            155
+          ],
+          "resize_factor": 0.347661188369153
+        },
+        "boy": {
+          "score": 0.23111672699451447,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            125,
+            301,
+            34,
+            73
+          ],
+          "resize_factor": 0.347661188369153
+        },
+        "cyrus": {
+          "score": 0.26858600974082947,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            10,
+            238,
+            56,
+            96
+          ],
+          "resize_factor": 0.347661188369153
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1800120323896408,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            281,
+            94,
+            50,
+            99
+          ],
+          "resize_factor": 0.3599476439790576
+        },
+        "boy": {
+          "score": 0.20670513808727264,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            213,
+            247,
+            34,
+            73
+          ],
+          "resize_factor": 0.3599476439790576
+        },
+        "cyrus": {
+          "score": 0.2681955099105835,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            286,
+            77,
+            56,
+            96
+          ],
+          "resize_factor": 0.3599476439790576
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62033-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17126832902431488,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            210,
+            302,
+            50,
+            99
+          ],
+          "resize_factor": 0.4820333041191937
+        },
+        "boy": {
+          "score": 0.2188793122768402,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            336,
+            283,
+            34,
+            73
+          ],
+          "resize_factor": 0.4820333041191937
+        },
+        "cyrus": {
+          "score": 0.2678491771221161,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            330,
+            276,
+            56,
+            96
+          ],
+          "resize_factor": 0.4820333041191937
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15902447700500488,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            380,
+            65,
+            50,
+            99
+          ],
+          "resize_factor": 0.46063651591289784
+        },
+        "boy": {
+          "score": 0.22042316198349,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            106,
+            207,
+            34,
+            73
+          ],
+          "resize_factor": 0.46063651591289784
+        },
+        "cyrus": {
+          "score": 0.26762303709983826,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            209,
+            355,
+            56,
+            96
+          ],
+          "resize_factor": 0.46063651591289784
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\56518-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18266041576862335,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            345,
+            254,
+            50,
+            99
+          ],
+          "resize_factor": 0.30286343612334804
+        },
+        "boy": {
+          "score": 0.22199352085590363,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            55,
+            78,
+            34,
+            73
+          ],
+          "resize_factor": 0.30286343612334804
+        },
+        "cyrus": {
+          "score": 0.2668219804763794,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            116,
+            56,
+            96
+          ],
+          "resize_factor": 0.30286343612334804
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-06.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17893284559249878,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            11,
+            67,
+            50,
+            99
+          ],
+          "resize_factor": 0.42735042735042733
+        },
+        "boy": {
+          "score": 0.22462213039398193,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            201,
+            195,
+            34,
+            73
+          ],
+          "resize_factor": 0.42735042735042733
+        },
+        "cyrus": {
+          "score": 0.26585736870765686,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            370,
+            51,
+            56,
+            96
+          ],
+          "resize_factor": 0.42735042735042733
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-09.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19734252989292145,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            295,
+            205,
+            50,
+            99
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "boy": {
+          "score": 0.23276673257350922,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            291,
+            210,
+            34,
+            73
+          ],
+          "resize_factor": 0.46928327645051193
+        },
+        "cyrus": {
+          "score": 0.26574671268463135,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            1,
+            356,
+            56,
+            96
+          ],
+          "resize_factor": 0.46928327645051193
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1795506775379181,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            418,
+            269,
+            50,
+            99
+          ],
+          "resize_factor": 0.4737295434969854
+        },
+        "boy": {
+          "score": 0.24005763232707977,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            298,
+            217,
+            34,
+            73
+          ],
+          "resize_factor": 0.4737295434969854
+        },
+        "cyrus": {
+          "score": 0.2655279040336609,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            249,
+            56,
+            96
+          ],
+          "resize_factor": 0.4737295434969854
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61695-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18328343331813812,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            3,
+            156,
+            63,
+            123
+          ],
+          "resize_factor": 0.3439649781113196
+        },
+        "boy": {
+          "score": 0.24727150797843933,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            80,
+            6,
+            42,
+            91
+          ],
+          "resize_factor": 0.3439649781113196
+        },
+        "cyrus": {
+          "score": 0.2622099816799164,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            281,
+            395,
+            56,
+            96
+          ],
+          "resize_factor": 0.3439649781113196
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1932891309261322,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            121,
+            180,
+            50,
+            99
+          ],
+          "resize_factor": 0.35009548058561424
+        },
+        "boy": {
+          "score": 0.2614322900772095,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            149,
+            130,
+            34,
+            73
+          ],
+          "resize_factor": 0.35009548058561424
+        },
+        "cyrus": {
+          "score": 0.25249919295310974,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            270,
+            200,
+            70,
+            120
+          ],
+          "resize_factor": 0.35009548058561424
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-21.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1943565160036087,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            53,
+            134,
+            50,
+            99
+          ],
+          "resize_factor": 0.4185692541856925
+        },
+        "boy": {
+          "score": 0.2118060290813446,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            172,
+            58,
+            34,
+            73
+          ],
+          "resize_factor": 0.4185692541856925
+        },
+        "cyrus": {
+          "score": 0.2609434127807617,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            109,
+            138,
+            56,
+            96
+          ],
+          "resize_factor": 0.4185692541856925
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18370364606380463,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            395,
+            192,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.19524386525154114,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            165,
+            30,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.26071494817733765,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            8,
+            154,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76600-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18418732285499573,
+          "scale": 0.53,
+          "mirrored": true,
+          "rectangle": [
+            7,
+            28,
+            95,
+            187
+          ],
+          "resize_factor": 0.859375
+        },
+        "boy": {
+          "score": 0.23758724331855774,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            134,
+            131,
+            34,
+            73
+          ],
+          "resize_factor": 0.859375
+        },
+        "cyrus": {
+          "score": 0.2604738771915436,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            91,
+            267,
+            56,
+            96
+          ],
+          "resize_factor": 0.859375
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-27.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.20336607098579407,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            56,
+            268,
+            50,
+            99
+          ],
+          "resize_factor": 0.44212218649517687
+        },
+        "boy": {
+          "score": 0.2306867092847824,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            182,
+            468,
+            34,
+            73
+          ],
+          "resize_factor": 0.44212218649517687
+        },
+        "cyrus": {
+          "score": 0.2598910927772522,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            386,
+            394,
+            56,
+            96
+          ],
+          "resize_factor": 0.44212218649517687
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-10.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16713573038578033,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            42,
+            432,
+            50,
+            99
+          ],
+          "resize_factor": 0.26647286821705424
+        },
+        "boy": {
+          "score": 0.20411266386508942,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            132,
+            185,
+            34,
+            73
+          ],
+          "resize_factor": 0.26647286821705424
+        },
+        "cyrus": {
+          "score": 0.259258508682251,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            15,
+            444,
+            56,
+            96
+          ],
+          "resize_factor": 0.26647286821705424
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-08.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18910150229930878,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            85,
+            223,
+            50,
+            99
+          ],
+          "resize_factor": 0.47909407665505227
+        },
+        "boy": {
+          "score": 0.2249232828617096,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            271,
+            315,
+            34,
+            73
+          ],
+          "resize_factor": 0.47909407665505227
+        },
+        "cyrus": {
+          "score": 0.25921276211738586,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            267,
+            71,
+            56,
+            96
+          ],
+          "resize_factor": 0.47909407665505227
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61906-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18044601380825043,
+          "scale": 0.53,
+          "mirrored": true,
+          "rectangle": [
+            1,
+            356,
+            95,
+            187
+          ],
+          "resize_factor": 0.33292978208232443
+        },
+        "boy": {
+          "score": 0.20339873433113098,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            279,
+            37,
+            34,
+            73
+          ],
+          "resize_factor": 0.33292978208232443
+        },
+        "cyrus": {
+          "score": 0.25879377126693726,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            277,
+            383,
+            56,
+            96
+          ],
+          "resize_factor": 0.33292978208232443
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1604204773902893,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            20,
+            250,
+            50,
+            99
+          ],
+          "resize_factor": 0.3652058432934927
+        },
+        "boy": {
+          "score": 0.1966376155614853,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            130,
+            149,
+            34,
+            73
+          ],
+          "resize_factor": 0.3652058432934927
+        },
+        "cyrus": {
+          "score": 0.25831326842308044,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            41,
+            245,
+            56,
+            96
+          ],
+          "resize_factor": 0.3652058432934927
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-08.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1640845388174057,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            235,
+            249,
+            50,
+            99
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "boy": {
+          "score": 0.19923734664916992,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            156,
+            110,
+            34,
+            73
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "cyrus": {
+          "score": 0.2576996684074402,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            299,
+            122,
+            56,
+            96
+          ],
+          "resize_factor": 0.4657070279424217
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-15.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2074800431728363,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            136,
+            290,
+            50,
+            99
+          ],
+          "resize_factor": 0.43616177636796194
+        },
+        "boy": {
+          "score": 0.2243933379650116,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            79,
+            305,
+            34,
+            73
+          ],
+          "resize_factor": 0.43616177636796194
+        },
+        "cyrus": {
+          "score": 0.25554677844047546,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            320,
+            86,
+            56,
+            96
+          ],
+          "resize_factor": 0.43616177636796194
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1791830211877823,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            228,
+            3,
+            50,
+            99
+          ],
+          "resize_factor": 0.34439574201628054
+        },
+        "boy": {
+          "score": 0.21293967962265015,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            131,
+            209,
+            34,
+            73
+          ],
+          "resize_factor": 0.34439574201628054
+        },
+        "cyrus": {
+          "score": 0.2554764747619629,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            20,
+            321,
+            56,
+            96
+          ],
+          "resize_factor": 0.34439574201628054
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-25.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1716633439064026,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            125,
+            139,
+            50,
+            99
+          ],
+          "resize_factor": 0.4247104247104247
+        },
+        "boy": {
+          "score": 0.19811230897903442,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            237,
+            154,
+            42,
+            91
+          ],
+          "resize_factor": 0.4247104247104247
+        },
+        "cyrus": {
+          "score": 0.25496530532836914,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            135,
+            325,
+            56,
+            96
+          ],
+          "resize_factor": 0.4247104247104247
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-09.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1939450353384018,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            0,
+            120,
+            63,
+            123
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.19976851344108582,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            125,
+            170,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2547803223133087,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            239,
+            58,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62033-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18097521364688873,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            133,
+            56,
+            50,
+            99
+          ],
+          "resize_factor": 0.4141566265060241
+        },
+        "boy": {
+          "score": 0.21331152319908142,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            220,
+            132,
+            34,
+            73
+          ],
+          "resize_factor": 0.4141566265060241
+        },
+        "cyrus": {
+          "score": 0.25471851229667664,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            302,
+            17,
+            56,
+            96
+          ],
+          "resize_factor": 0.4141566265060241
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-30.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.175352081656456,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            160,
+            66,
+            50,
+            99
+          ],
+          "resize_factor": 0.46218487394957986
+        },
+        "boy": {
+          "score": 0.2008831948041916,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            179,
+            72,
+            34,
+            73
+          ],
+          "resize_factor": 0.46218487394957986
+        },
+        "cyrus": {
+          "score": 0.25421378016471863,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            130,
+            235,
+            56,
+            96
+          ],
+          "resize_factor": 0.46218487394957986
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-10.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1579102724790573,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            346,
+            198,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.19648747146129608,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            37,
+            9,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2531985938549042,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            219,
+            150,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-22.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1755402833223343,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            301,
+            379,
+            50,
+            99
+          ],
+          "resize_factor": 0.44788273615635177
+        },
+        "boy": {
+          "score": 0.23361743986606598,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            211,
+            289,
+            34,
+            73
+          ],
+          "resize_factor": 0.44788273615635177
+        },
+        "cyrus": {
+          "score": 0.2529734969139099,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            391,
+            103,
+            56,
+            96
+          ],
+          "resize_factor": 0.44788273615635177
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-20.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18089720606803894,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            360,
+            239,
+            50,
+            99
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "boy": {
+          "score": 0.25275200605392456,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            82,
+            202,
+            34,
+            73
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "cyrus": {
+          "score": 0.25285473465919495,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            149,
+            248,
+            56,
+            96
+          ],
+          "resize_factor": 0.4657070279424217
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-19.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17593315243721008,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            390,
+            233,
+            50,
+            99
+          ],
+          "resize_factor": 0.4594820384294068
+        },
+        "boy": {
+          "score": 0.23119871318340302,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            221,
+            178,
+            34,
+            73
+          ],
+          "resize_factor": 0.4594820384294068
+        },
+        "cyrus": {
+          "score": 0.2524971067905426,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            166,
+            56,
+            96
+          ],
+          "resize_factor": 0.4594820384294068
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-25.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.20375075936317444,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            117,
+            247,
+            50,
+            99
+          ],
+          "resize_factor": 0.46452702702702703
+        },
+        "boy": {
+          "score": 0.20641180872917175,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            419,
+            446,
+            34,
+            73
+          ],
+          "resize_factor": 0.46452702702702703
+        },
+        "cyrus": {
+          "score": 0.2516940236091614,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            408,
+            187,
+            56,
+            96
+          ],
+          "resize_factor": 0.46452702702702703
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52376-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16480065882205963,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            257,
+            117,
+            50,
+            99
+          ],
+          "resize_factor": 0.21484375
+        },
+        "boy": {
+          "score": 0.20169785618782043,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            206,
+            72,
+            34,
+            73
+          ],
+          "resize_factor": 0.21484375
+        },
+        "cyrus": {
+          "score": 0.2516862452030182,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            108,
+            107,
+            56,
+            96
+          ],
+          "resize_factor": 0.21484375
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75198-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1858423352241516,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            226,
+            314,
+            50,
+            99
+          ],
+          "resize_factor": 0.502283105022831
+        },
+        "boy": {
+          "score": 0.22144611179828644,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            234,
+            116,
+            34,
+            73
+          ],
+          "resize_factor": 0.502283105022831
+        },
+        "cyrus": {
+          "score": 0.2516242265701294,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            414,
+            11,
+            56,
+            96
+          ],
+          "resize_factor": 0.502283105022831
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17160506546497345,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            238,
+            178,
+            50,
+            99
+          ],
+          "resize_factor": 0.4541701073492981
+        },
+        "boy": {
+          "score": 0.2175857275724411,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            139,
+            136,
+            34,
+            73
+          ],
+          "resize_factor": 0.4541701073492981
+        },
+        "cyrus": {
+          "score": 0.250849187374115,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            155,
+            259,
+            56,
+            96
+          ],
+          "resize_factor": 0.4541701073492981
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-24.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17779001593589783,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            154,
+            164,
+            50,
+            99
+          ],
+          "resize_factor": 0.423728813559322
+        },
+        "boy": {
+          "score": 0.2505980134010315,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            278,
+            138,
+            34,
+            73
+          ],
+          "resize_factor": 0.423728813559322
+        },
+        "cyrus": {
+          "score": 0.23081260919570923,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            237,
+            326,
+            56,
+            96
+          ],
+          "resize_factor": 0.423728813559322
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-13.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18818525969982147,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            133,
+            73,
+            50,
+            99
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "boy": {
+          "score": 0.20284231007099152,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            152,
+            78,
+            34,
+            73
+          ],
+          "resize_factor": 0.4657070279424217
+        },
+        "cyrus": {
+          "score": 0.25033578276634216,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            133,
+            65,
+            56,
+            96
+          ],
+          "resize_factor": 0.4657070279424217
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-21.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17351789772510529,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            219,
+            401,
+            50,
+            99
+          ],
+          "resize_factor": 0.4537953795379538
+        },
+        "boy": {
+          "score": 0.2501959502696991,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            375,
+            323,
+            34,
+            73
+          ],
+          "resize_factor": 0.4537953795379538
+        },
+        "cyrus": {
+          "score": 0.24752236902713776,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            0,
+            292,
+            56,
+            96
+          ],
+          "resize_factor": 0.4537953795379538
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-23.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16729730367660522,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            314,
+            254,
+            50,
+            99
+          ],
+          "resize_factor": 0.4712939160239931
+        },
+        "boy": {
+          "score": 0.19663605093955994,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            325,
+            252,
+            42,
+            91
+          ],
+          "resize_factor": 0.4712939160239931
+        },
+        "cyrus": {
+          "score": 0.24963003396987915,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            7,
+            447,
+            56,
+            96
+          ],
+          "resize_factor": 0.4712939160239931
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1945337951183319,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            48,
+            264,
+            63,
+            123
+          ],
+          "resize_factor": 0.33908754623921084
+        },
+        "boy": {
+          "score": 0.20900572836399078,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            180,
+            238,
+            34,
+            73
+          ],
+          "resize_factor": 0.33908754623921084
+        },
+        "cyrus": {
+          "score": 0.2485239952802658,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            262,
+            327,
+            56,
+            96
+          ],
+          "resize_factor": 0.33908754623921084
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76282-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19604617357254028,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            4,
+            360,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.2269342988729477,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            15,
+            370,
+            42,
+            91
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.2483292818069458,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            41,
+            85,
+            106,
+            182
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59998-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1919800490140915,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            423,
+            382,
+            50,
+            99
+          ],
+          "resize_factor": 0.8448540706605223
+        },
+        "boy": {
+          "score": 0.2174796760082245,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            50,
+            384,
+            34,
+            73
+          ],
+          "resize_factor": 0.8448540706605223
+        },
+        "cyrus": {
+          "score": 0.24826644361019135,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            31,
+            372,
+            56,
+            96
+          ],
+          "resize_factor": 0.8448540706605223
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-12.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1547941416501999,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            197,
+            134,
+            50,
+            99
+          ],
+          "resize_factor": 0.3461296412838263
+        },
+        "boy": {
+          "score": 0.19443471729755402,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            35,
+            83,
+            34,
+            73
+          ],
+          "resize_factor": 0.3461296412838263
+        },
+        "cyrus": {
+          "score": 0.2481311857700348,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            255,
+            398,
+            56,
+            96
+          ],
+          "resize_factor": 0.3461296412838263
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75895-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2227729707956314,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            216,
+            300,
+            50,
+            99
+          ],
+          "resize_factor": 0.3435352904434728
+        },
+        "boy": {
+          "score": 0.20907175540924072,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            252,
+            240,
+            34,
+            73
+          ],
+          "resize_factor": 0.3435352904434728
+        },
+        "cyrus": {
+          "score": 0.2471274733543396,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            248,
+            91,
+            56,
+            96
+          ],
+          "resize_factor": 0.3435352904434728
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62284-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1987263411283493,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            74,
+            78,
+            63,
+            123
+          ],
+          "resize_factor": 0.3079507278835386
+        },
+        "boy": {
+          "score": 0.2180267721414566,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            159,
+            104,
+            34,
+            73
+          ],
+          "resize_factor": 0.3079507278835386
+        },
+        "cyrus": {
+          "score": 0.24637329578399658,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            247,
+            115,
+            56,
+            96
+          ],
+          "resize_factor": 0.3079507278835386
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-07.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19752955436706543,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            168,
+            233,
+            50,
+            99
+          ],
+          "resize_factor": 0.3424657534246575
+        },
+        "boy": {
+          "score": 0.1987275779247284,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            167,
+            245,
+            34,
+            73
+          ],
+          "resize_factor": 0.3424657534246575
+        },
+        "cyrus": {
+          "score": 0.24606816470623016,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            275,
+            67,
+            56,
+            96
+          ],
+          "resize_factor": 0.3424657534246575
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\74908-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17751899361610413,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            111,
+            5,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.21418417990207672,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            337,
+            106,
+            42,
+            91
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.24461746215820312,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            45,
+            242,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-14.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15476685762405396,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            87,
+            310,
+            50,
+            99
+          ],
+          "resize_factor": 0.4824561403508772
+        },
+        "boy": {
+          "score": 0.2083333432674408,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            217,
+            233,
+            34,
+            73
+          ],
+          "resize_factor": 0.4824561403508772
+        },
+        "cyrus": {
+          "score": 0.24409319460391998,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            424,
+            24,
+            56,
+            96
+          ],
+          "resize_factor": 0.4824561403508772
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-28.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15529055893421173,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            138,
+            292,
+            50,
+            99
+          ],
+          "resize_factor": 0.37187288708586885
+        },
+        "boy": {
+          "score": 0.1842668354511261,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            244,
+            310,
+            34,
+            73
+          ],
+          "resize_factor": 0.37187288708586885
+        },
+        "cyrus": {
+          "score": 0.24344560503959656,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            0,
+            384,
+            56,
+            96
+          ],
+          "resize_factor": 0.37187288708586885
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-22.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2224709391593933,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            198,
+            149,
+            50,
+            99
+          ],
+          "resize_factor": 0.3536977491961415
+        },
+        "boy": {
+          "score": 0.22714559733867645,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            139,
+            189,
+            34,
+            73
+          ],
+          "resize_factor": 0.3536977491961415
+        },
+        "cyrus": {
+          "score": 0.2434433251619339,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            173,
+            243,
+            56,
+            96
+          ],
+          "resize_factor": 0.3536977491961415
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75221-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16039741039276123,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            100,
+            301,
+            50,
+            99
+          ],
+          "resize_factor": 0.5606523955147809
+        },
+        "boy": {
+          "score": 0.2279636561870575,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            18,
+            113,
+            34,
+            73
+          ],
+          "resize_factor": 0.5606523955147809
+        },
+        "cyrus": {
+          "score": 0.243343323469162,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            357,
+            241,
+            56,
+            96
+          ],
+          "resize_factor": 0.5606523955147809
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-06.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16862624883651733,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            17,
+            91,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.21524274349212646,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            77,
+            71,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.2431403547525406,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            225,
+            139,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75378-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17862720787525177,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            41,
+            16,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.2213919758796692,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            169,
+            238,
+            42,
+            91
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.24261696636676788,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            151,
+            72,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75895-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.22125187516212463,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            270,
+            188,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.2187337577342987,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            98,
+            197,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2419845312833786,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            39,
+            156,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75221-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15837596356868744,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            4,
+            116,
+            50,
+            99
+          ],
+          "resize_factor": 0.34439574201628054
+        },
+        "boy": {
+          "score": 0.17754477262496948,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            228,
+            111,
+            34,
+            73
+          ],
+          "resize_factor": 0.34439574201628054
+        },
+        "cyrus": {
+          "score": 0.24144315719604492,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            268,
+            231,
+            56,
+            96
+          ],
+          "resize_factor": 0.34439574201628054
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52376-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18213902413845062,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            58,
+            242,
+            50,
+            99
+          ],
+          "resize_factor": 0.8513931888544891
+        },
+        "boy": {
+          "score": 0.22175078094005585,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            80,
+            233,
+            34,
+            73
+          ],
+          "resize_factor": 0.8513931888544891
+        },
+        "cyrus": {
+          "score": 0.24078352749347687,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            222,
+            97,
+            56,
+            96
+          ],
+          "resize_factor": 0.8513931888544891
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61395-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19195538759231567,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            362,
+            59,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.24077539145946503,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            204,
+            184,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.23951992392539978,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            5,
+            156,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16234837472438812,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            252,
+            37,
+            79,
+            155
+          ],
+          "resize_factor": 0.3395061728395062
+        },
+        "boy": {
+          "score": 0.18706023693084717,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            163,
+            113,
+            34,
+            73
+          ],
+          "resize_factor": 0.3395061728395062
+        },
+        "cyrus": {
+          "score": 0.24059198796749115,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            144,
+            355,
+            56,
+            96
+          ],
+          "resize_factor": 0.3395061728395062
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-13.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1781238615512848,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            77,
+            189,
+            50,
+            99
+          ],
+          "resize_factor": 0.34810126582278483
+        },
+        "boy": {
+          "score": 0.22825229167938232,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            212,
+            260,
+            42,
+            91
+          ],
+          "resize_factor": 0.34810126582278483
+        },
+        "cyrus": {
+          "score": 0.2404932975769043,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            286,
+            16,
+            56,
+            96
+          ],
+          "resize_factor": 0.34810126582278483
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61395-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16598892211914062,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            452,
+            83,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.21082739531993866,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            457,
+            93,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.24040313065052032,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            192,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61395-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18368369340896606,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            318,
+            170,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.22564120590686798,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            399,
+            5,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.23951074481010437,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            380,
+            45,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.20595495402812958,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            162,
+            350,
+            50,
+            99
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.22077327966690063,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            311,
+            240,
+            34,
+            73
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.23927725851535797,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            18,
+            295,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-06.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1655011773109436,
+          "scale": 0.53,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            228,
+            95,
+            187
+          ],
+          "resize_factor": 0.3428927680798005
+        },
+        "boy": {
+          "score": 0.1882968246936798,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            196,
+            250,
+            34,
+            73
+          ],
+          "resize_factor": 0.3428927680798005
+        },
+        "cyrus": {
+          "score": 0.23880185186862946,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            79,
+            365,
+            56,
+            96
+          ],
+          "resize_factor": 0.3428927680798005
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75221-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19812293350696564,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            73,
+            187,
+            50,
+            99
+          ],
+          "resize_factor": 0.34876347495244137
+        },
+        "boy": {
+          "score": 0.23144663870334625,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            216,
+            468,
+            34,
+            73
+          ],
+          "resize_factor": 0.34876347495244137
+        },
+        "cyrus": {
+          "score": 0.23760299384593964,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            293,
+            360,
+            56,
+            96
+          ],
+          "resize_factor": 0.34876347495244137
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15540795028209686,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            83,
+            215,
+            63,
+            123
+          ],
+          "resize_factor": 0.350765306122449
+        },
+        "boy": {
+          "score": 0.18052120506763458,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            89,
+            185,
+            34,
+            73
+          ],
+          "resize_factor": 0.350765306122449
+        },
+        "cyrus": {
+          "score": 0.2374124526977539,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            88,
+            221,
+            56,
+            96
+          ],
+          "resize_factor": 0.350765306122449
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\76971-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17527779936790466,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            112,
+            317,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.20032663643360138,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            51,
+            22,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.23740918934345245,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            78,
+            320,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-17.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1761511266231537,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            216,
+            233,
+            50,
+            99
+          ],
+          "resize_factor": 0.33783783783783783
+        },
+        "boy": {
+          "score": 0.20108385384082794,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            150,
+            415,
+            34,
+            73
+          ],
+          "resize_factor": 0.33783783783783783
+        },
+        "cyrus": {
+          "score": 0.2369299679994583,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            54,
+            233,
+            56,
+            96
+          ],
+          "resize_factor": 0.33783783783783783
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17135478556156158,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            237,
+            197,
+            95,
+            187
+          ],
+          "resize_factor": 0.339715873996294
+        },
+        "boy": {
+          "score": 0.1931838095188141,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            47,
+            323,
+            34,
+            73
+          ],
+          "resize_factor": 0.339715873996294
+        },
+        "cyrus": {
+          "score": 0.23685495555400848,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            277,
+            54,
+            56,
+            96
+          ],
+          "resize_factor": 0.339715873996294
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75221-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18020857870578766,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            252,
+            209,
+            50,
+            99
+          ],
+          "resize_factor": 0.3424657534246575
+        },
+        "boy": {
+          "score": 0.20611464977264404,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            294,
+            103,
+            34,
+            73
+          ],
+          "resize_factor": 0.3424657534246575
+        },
+        "cyrus": {
+          "score": 0.23518268764019012,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            117,
+            256,
+            56,
+            96
+          ],
+          "resize_factor": 0.3424657534246575
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-09.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16832655668258667,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            84,
+            254,
+            50,
+            99
+          ],
+          "resize_factor": 0.3374233128834356
+        },
+        "boy": {
+          "score": 0.22738024592399597,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            104,
+            256,
+            34,
+            73
+          ],
+          "resize_factor": 0.3374233128834356
+        },
+        "cyrus": {
+          "score": 0.2349812537431717,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            51,
+            367,
+            56,
+            96
+          ],
+          "resize_factor": 0.3374233128834356
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-08.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1916954070329666,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            459,
+            211,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.21618568897247314,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            398,
+            3,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.2347422093153,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            13,
+            81,
+            70,
+            120
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61418-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15843866765499115,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            471,
+            206,
+            63,
+            123
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.18807989358901978,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            160,
+            159,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.23437157273292542,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            452,
+            174,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77211-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17417007684707642,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            371,
+            113,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.22656160593032837,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            357,
+            96,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.2323969155550003,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            298,
+            26,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61395-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.20845623314380646,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            340,
+            61,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.20474198460578918,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            86,
+            165,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.23196767270565033,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            318,
+            64,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-07.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16315992176532745,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            3,
+            276,
+            50,
+            99
+          ],
+          "resize_factor": 0.45757071547420963
+        },
+        "boy": {
+          "score": 0.22684745490550995,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            121,
+            387,
+            34,
+            73
+          ],
+          "resize_factor": 0.45757071547420963
+        },
+        "cyrus": {
+          "score": 0.23166902363300323,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            18,
+            96,
+            56,
+            96
+          ],
+          "resize_factor": 0.45757071547420963
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61930-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1739547848701477,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            41,
+            16,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.2281143218278885,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            373,
+            216,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.23107104003429413,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            17,
+            44,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-23.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15704140067100525,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            320,
+            58,
+            50,
+            99
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "boy": {
+          "score": 0.19255490601062775,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            13,
+            131,
+            34,
+            73
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "cyrus": {
+          "score": 0.2305387705564499,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            5,
+            156,
+            56,
+            96
+          ],
+          "resize_factor": 0.4583333333333333
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-12.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1794007569551468,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            283,
+            107,
+            50,
+            99
+          ],
+          "resize_factor": 0.46296296296296297
+        },
+        "boy": {
+          "score": 0.22989584505558014,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            199,
+            115,
+            34,
+            73
+          ],
+          "resize_factor": 0.46296296296296297
+        },
+        "cyrus": {
+          "score": 0.22360840439796448,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            407,
+            308,
+            56,
+            96
+          ],
+          "resize_factor": 0.46296296296296297
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61579-10.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19035391509532928,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            206,
+            164,
+            50,
+            99
+          ],
+          "resize_factor": 0.3401360544217687
+        },
+        "boy": {
+          "score": 0.19041390717029572,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            187,
+            214,
+            34,
+            73
+          ],
+          "resize_factor": 0.3401360544217687
+        },
+        "cyrus": {
+          "score": 0.22960463166236877,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            9,
+            386,
+            56,
+            96
+          ],
+          "resize_factor": 0.3401360544217687
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75198-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18600450456142426,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            128,
+            335,
+            50,
+            99
+          ],
+          "resize_factor": 0.4757785467128028
+        },
+        "boy": {
+          "score": 0.22851680219173431,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            244,
+            350,
+            34,
+            73
+          ],
+          "resize_factor": 0.4757785467128028
+        },
+        "cyrus": {
+          "score": 0.2283676266670227,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            190,
+            376,
+            56,
+            96
+          ],
+          "resize_factor": 0.4757785467128028
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62284-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1803884655237198,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            4,
+            99,
+            50,
+            99
+          ],
+          "resize_factor": 0.41291291291291293
+        },
+        "boy": {
+          "score": 0.21920062601566315,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            104,
+            230,
+            34,
+            73
+          ],
+          "resize_factor": 0.41291291291291293
+        },
+        "cyrus": {
+          "score": 0.22776201367378235,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            14,
+            74,
+            56,
+            96
+          ],
+          "resize_factor": 0.41291291291291293
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75612-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1666494756937027,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            55,
+            136,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.20532585680484772,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            55,
+            151,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.226703479886055,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            29,
+            22,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62499-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17584194242954254,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            41,
+            16,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.2155270278453827,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            9,
+            343,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.22535070776939392,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            364,
+            268,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-07.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18354466557502747,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            3,
+            40,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.18733462691307068,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            76,
+            39,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.22500866651535034,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            177,
+            36,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75612-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18737566471099854,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            87,
+            107,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.22342190146446228,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            51,
+            64,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.22456376254558563,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            152,
+            105,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-11.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17902201414108276,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            466,
+            26,
+            63,
+            123
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.20944896340370178,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            328,
+            155,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.22389079630374908,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            308,
+            161,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\59642-26.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.19088983535766602,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            282,
+            98,
+            50,
+            99
+          ],
+          "resize_factor": 0.55
+        },
+        "boy": {
+          "score": 0.22300927340984344,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            301,
+            106,
+            34,
+            73
+          ],
+          "resize_factor": 0.55
+        },
+        "cyrus": {
+          "score": 0.22101381421089172,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            393,
+            125,
+            56,
+            96
+          ],
+          "resize_factor": 0.55
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\52277-16.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16132642328739166,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            117,
+            250,
+            50,
+            99
+          ],
+          "resize_factor": 0.33414337788578374
+        },
+        "boy": {
+          "score": 0.20245732367038727,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            6,
+            331,
+            34,
+            73
+          ],
+          "resize_factor": 0.33414337788578374
+        },
+        "cyrus": {
+          "score": 0.22258830070495605,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            273,
+            229,
+            56,
+            96
+          ],
+          "resize_factor": 0.33414337788578374
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\62306-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1824149191379547,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            79,
+            7,
+            50,
+            99
+          ],
+          "resize_factor": 0.25
+        },
+        "boy": {
+          "score": 0.20271515846252441,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            226,
+            449,
+            34,
+            73
+          ],
+          "resize_factor": 0.25
+        },
+        "cyrus": {
+          "score": 0.21447709202766418,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            252,
+            213,
+            56,
+            96
+          ],
+          "resize_factor": 0.25
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75612-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15069042146205902,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            232,
+            60,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.19111216068267822,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            129,
+            120,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.21360749006271362,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            115,
+            185,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1412421464920044,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            96,
+            72,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.21130259335041046,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            161,
+            44,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.2009848803281784,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            1,
+            49,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-09.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18378132581710815,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            219,
+            85,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.2081032395362854,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            80,
+            157,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.20449893176555634,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            220,
+            58,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\61695-01.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.16567927598953247,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            40,
+            368,
+            50,
+            99
+          ],
+          "resize_factor": 0.43341213553979513
+        },
+        "boy": {
+          "score": 0.20221534371376038,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            136,
+            435,
+            34,
+            73
+          ],
+          "resize_factor": 0.43341213553979513
+        },
+        "cyrus": {
+          "score": 0.2062402069568634,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            246,
+            56,
+            96
+          ],
+          "resize_factor": 0.43341213553979513
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-10.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1461610049009323,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            97,
+            32,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.20494283735752106,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            108,
+            99,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.2035658061504364,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            178,
+            12,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-02.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1461610198020935,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            97,
+            32,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.20494280755519867,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            108,
+            99,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.18560892343521118,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            145,
+            39,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.12950876355171204,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            66,
+            58,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.20238031446933746,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            60,
+            105,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.1892431229352951,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            15,
+            92,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75612-03.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.14058588445186615,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            238,
+            102,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.1753966361284256,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            57,
+            92,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.19664564728736877,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            45,
+            71,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-04.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1698353886604309,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            7,
+            14,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.1800985336303711,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            135,
+            71,
+            42,
+            91
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.19098369777202606,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            177,
+            7,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\75612-05.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.15962634980678558,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            177,
+            75,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.1909368634223938,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            227,
+            206,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.18803288042545319,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            30,
+            192,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    },
+    {
+      "image": "trade-cache\\77191-08.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.14410607516765594,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            177,
+            38,
+            50,
+            99
+          ],
+          "resize_factor": 1
+        },
+        "boy": {
+          "score": 0.179253950715065,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            210,
+            100,
+            34,
+            73
+          ],
+          "resize_factor": 1
+        },
+        "cyrus": {
+          "score": 0.18648715317249298,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            2,
+            60,
+            56,
+            96
+          ],
+          "resize_factor": 1
+        }
+      }
+    }
+  ]
+}

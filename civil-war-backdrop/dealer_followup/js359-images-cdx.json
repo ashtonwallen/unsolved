@@ -1,0 +1,23 @@
+[
+  [
+    "timestamp",
+    "original",
+    "statuscode",
+    "mimetype",
+    "digest"
+  ],
+  [
+    "20080517040729",
+    "http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_/js359_tintype_black_soldier_w_.html",
+    "200",
+    "text/html",
+    "PBDUNYB26VLIVVPZVFPZ7LWOUYLTBDXN"
+  ],
+  [
+    "20071107030813",
+    "http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_Revolver_1.jpg",
+    "200",
+    "image/jpeg",
+    "EJMB65KCPSIIYB2FWUW3MKGGJCR3CKHW"
+  ]
+]

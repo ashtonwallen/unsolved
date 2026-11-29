@@ -1,0 +1,213 @@
+{
+  "reproductions": "<p>\nFor preservation reasons, original ambrotypes and tintypes in the Liljenquist\n Family Collection of Civil War Photographs are not used for producing \n photographic copies. The Library arranged to digitize the photographs at a\n  high resolution that is sufficient for most publication purposes. \n</p>\n<p>\nYou can download images yourself. Alternatively, you can purchase copies of \nvarious types through Library of Congress Duplication Services. Use the \n<strong>Reproduction Number</strong> listed above.\n</p>",
+  "item": {
+    "source_created": "2010-07-01T00:00:00Z",
+    "restriction": "Use digital images. Original served only by appointment because material requires special handling. For more information see: (http://www.loc.gov/rr/print/info/617_apptonly.html)",
+    "other_number": "",
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.27235",
+      "https://hdl.loc.gov/loc.pnp/ppss.00257"
+    ],
+    "title": "[Unidentified soldier in Union uniform, Zouave fez, and New York buckle with cap box, musket, and U.S. Model 1862 \"Zouave\" sword bayonet in front of painted backdrop showing military camp]",
+    "related_items": [],
+    "medium_brief": "1 photograph :",
+    "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235r.jpg",
+    "collections": [
+      {
+        "code": "civwar",
+        "link": "https://www.loc.gov/pictures/collection/civwar/",
+        "title": "Civil War"
+      },
+      {
+        "code": "lilj",
+        "link": "https://www.loc.gov/pictures/collection/lilj/",
+        "title": "Liljenquist Family Collection of Civil War Photographs"
+      }
+    ],
+    "part_of_group": null,
+    "stmt_of_responsibility": "",
+    "other_titles": "",
+    "link": "https://www.loc.gov/pictures/item/2010650353/",
+    "other_control_numbers": [
+      "16312394"
+    ],
+    "notes": [
+      {
+        "note": "Title devised by Library staff.",
+        "label": null
+      },
+      {
+        "note": "Case: Leather circular geometric.",
+        "label": null
+      },
+      {
+        "note": "Digital photo with mat removed by Mike O'Donnell.",
+        "label": null
+      },
+      {
+        "note": "Same backdrop used in photographs processed as AMB/TIN no. 2774 and AMB/TIN no. 2178.",
+        "label": null
+      },
+      {
+        "note": "Gift; Tom Liljenquist; 2010; (DLC/PP-2010:105).",
+        "label": null
+      },
+      {
+        "note": "More information about this collection is available at http://hdl.loc.gov/loc.pnp/pp.lilj",
+        "label": null
+      },
+      {
+        "note": "Forms part of: Liljenquist Family Collection of Civil War Photographs (Library of Congress).",
+        "label": null
+      },
+      {
+        "note": "Published in: Military images. Henryville, Pa., January-February 1999 (XX, 4), p. 32.",
+        "label": null
+      },
+      {
+        "note": "pp/liljunion",
+        "label": null
+      }
+    ],
+    "modified": "2021-08-05T20:11:46Z",
+    "summary": "",
+    "formats": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs--1860-1870.",
+        "title": "Portrait photographs--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Tintypes--Hand-colored--1860-1870.",
+        "title": "Tintypes--Hand-colored--1860-1870."
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2010650353/marc/",
+    "mediums": [
+      {
+        "medium": "1 photograph : sixth-plate tintype, hand-colored ; 9.3 x 8.1 cm (case)",
+        "label": null
+      }
+    ],
+    "group_has_items": false,
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_150px.jpg",
+    "rights_information": "No known restrictions on publication.",
+    "display_offsite": true,
+    "related_names": [],
+    "created_published": "[between 1861 and 1865]",
+    "title_translation": "",
+    "id": "2010650353",
+    "contents": "",
+    "raw_collections": [
+      "ambtin",
+      "civwar",
+      "diof",
+      "flickrlilj",
+      "lilj",
+      "pp"
+    ],
+    "call_number": "AMB/TIN no. 2373 [P&P]",
+    "sort_date": "1861",
+    "subjects": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States.--Army--People--1860-1870.",
+        "title": "United States.--Army--People--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Soldiers--Union--1860-1870.",
+        "title": "Soldiers--Union--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Military%20uniforms--Union--1860-1870.",
+        "title": "Military uniforms--Union--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Rifles--1860-1870.",
+        "title": "Rifles--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Bayonets--1860-1870.",
+        "title": "Bayonets--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Backdrops--1860-1870.",
+        "title": "Backdrops--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--History--Civil%20War%2C%201861-1865--Military%20personnel--Union.",
+        "title": "United States--History--Civil War, 1861-1865--Military personnel--Union."
+      }
+    ],
+    "source_modified": "2021-07-21T10:16:29Z",
+    "part_of": "Ambrotype/Tintype filing series (Library of Congress)\nLiljenquist Family collection (Library of Congress)",
+    "terms": [],
+    "reproduction_number": "LC-DIG-ppmsca-27235 (digital file from original item)",
+    "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+    "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_150px.jpg",
+    "date": "[between 1861 and 1865]",
+    "created": "2021-08-05T20:11:43Z",
+    "control_number": "2010650353",
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "creators": [],
+    "created_published_date": "[between 1861 and 1865]"
+  },
+  "thesaurus_entry": null,
+  "resources": [
+    {
+      "note": "digital file from original item",
+      "medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235r.jpg",
+      "largest": "https://memory.loc.gov/pp/notdig.gif",
+      "largest_s": 0,
+      "url": "https://hdl.loc.gov/loc.pnp/ppmsca.27235",
+      "medium_s": 109274,
+      "small_s": 16290,
+      "large": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235v.jpg",
+      "item": "27235",
+      "larger_s": 173340282,
+      "large_s": 373744,
+      "external": null,
+      "larger": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/27200/27235u.tif",
+      "aggregate": "ppmsca",
+      "small": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_150px.jpg",
+      "id": "ppmsca.27235",
+      "link": "https://www.loc.gov/pictures/resource/ppmsca.27235/"
+    },
+    {
+      "note": "digital file from original item, mat removed",
+      "medium": "https://tile.loc.gov/storage-services/service/pnp/ppss/00200/00257r.jpg",
+      "largest": "https://memory.loc.gov/pp/notdig.gif",
+      "largest_s": 0,
+      "url": "https://hdl.loc.gov/loc.pnp/ppss.00257",
+      "medium_s": 90659,
+      "small_s": 31260,
+      "large": "https://tile.loc.gov/storage-services/service/pnp/ppss/00200/00257v.jpg",
+      "item": "00257",
+      "larger_s": 9149940,
+      "large_s": 559431,
+      "external": null,
+      "larger": "https://tile.loc.gov/storage-services/master/pnp/ppss/00200/00257u.tif",
+      "aggregate": "ppss",
+      "small": "https://tile.loc.gov/storage-services/service/pnp/ppss/00200/00257_150px.jpg",
+      "id": "ppss.00257",
+      "link": "https://www.loc.gov/pictures/resource/ppss.00257/"
+    }
+  ],
+  "links": {
+    "json": "https://www.loc.gov/pictures/item/2010650353/?fo=json",
+    "html": "https://www.loc.gov/pictures/item/2010650353/"
+  },
+  "related": {
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&pk=2010650353&st=gallery&sb=call_number#focus",
+    "survey_link": null,
+    "group_record": null
+  },
+  "unrestricted": true,
+  "collection": null
+}

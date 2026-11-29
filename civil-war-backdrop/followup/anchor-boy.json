@@ -1,0 +1,270 @@
+{
+  "reproductions": "<p>\nFor preservation reasons, original ambrotypes and tintypes in the Liljenquist\n Family Collection of Civil War Photographs are not used for producing \n photographic copies. The Library arranged to digitize the photographs at a\n  high resolution that is sufficient for most publication purposes. \n</p>\n<p>\nYou can download images yourself. Alternatively, you can purchase copies of \nvarious types through Library of Congress Duplication Services. Use the \n<strong>Reproduction Number</strong> listed above.\n</p>",
+  "item": {
+    "source_created": "2010-05-26T00:00:00Z",
+    "restriction": "Use digital images. Original served by appointment only because material requires special handling. For more information see: (http:\\\\www.loc.gov\\rr\\print\\info\\617_apptonly.html)",
+    "other_number": "",
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.36463",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.26463",
+      "https://hdl.loc.gov/loc.pnp/ppss.00126"
+    ],
+    "title": "[Unidentified African American boy standing in front of painted backdrop showing American flag and tents ; campaign button with portraits of Lincoln on one side and Johnson on the opposite side are attached to inside cover of case]",
+    "related_items": [],
+    "medium_brief": "1 photograph :",
+    "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463r.jpg",
+    "collections": [
+      {
+        "code": "civwar",
+        "link": "https://www.loc.gov/pictures/collection/civwar/",
+        "title": "Civil War"
+      },
+      {
+        "code": "lilj",
+        "link": "https://www.loc.gov/pictures/collection/lilj/",
+        "title": "Liljenquist Family Collection of Civil War Photographs"
+      }
+    ],
+    "part_of_group": null,
+    "stmt_of_responsibility": "",
+    "other_titles": "",
+    "link": "https://www.loc.gov/pictures/item/2010648377/",
+    "other_control_numbers": [
+      "16253700"
+    ],
+    "notes": [
+      {
+        "note": "Caption label from exhibit \"Collecting Memories\":  Photography flourished during the Civil War. New technology allowed photographers to create inexpensive ambrotypes and tintypes one-of-a-kind photographs on glass or iron plates. Families often kept these personal mementos to remember loved ones serving, or lost, in the war. Since 2010, the Liljenquist family has donated a photographic treasure trove of these pictures now comprising more than 2,500 portraits that reveal the faces of those on the front lines and their family members from both the Union and Confederacy.",
+        "label": null
+      },
+      {
+        "note": "Title devised by Library staff.",
+        "label": null
+      },
+      {
+        "note": "Case: Berg, 3-95.",
+        "label": null
+      },
+      {
+        "note": "Digital photo with mat removed by Mike O'Donnell.",
+        "label": null
+      },
+      {
+        "note": "Same backdrop used in photographs processed as AMB/TIN no. 2774 and AMB/TIN no. 2373.",
+        "label": null
+      },
+      {
+        "note": "Gift; Tom Liljenquist; 2010; (DLC/PP-2010:105).",
+        "label": null
+      },
+      {
+        "note": "More information about this collection is available at http://hdl.loc.gov/loc.pnp/pp.lilj",
+        "label": null
+      },
+      {
+        "note": "Photograph purchased from: Sharpsburg Arsenal, Sharpsburg, Maryland, 2007.",
+        "label": null
+      },
+      {
+        "note": "Lincoln and Johnson campaign button purchased from: Iron Gate Antiques, Turnersville, New Jersey, 2007.",
+        "label": null
+      },
+      {
+        "note": "Forms part of: Liljenquist Family Collection of Civil War Photographs (Library of Congress).",
+        "label": null
+      },
+      {
+        "note": "Published in: The Civil War remembered. Virginia Beach, Va.: Donning Co. Publishers, c2011, p. 51.",
+        "label": null
+      },
+      {
+        "note": "Exhibited: \"The Last Full Measure : Civil War Photographs from the Liljenquist Family Collection\" at the Library of Congress, Washington, D.C., 2011.",
+        "label": null
+      },
+      {
+        "note": "Exhibited: \"War Memoranda : The Civil War, Walt Whitman, and Renewal; the work of Binh Danh and Robert Schultz\" at the Taubman Museum of Art, Roanoke, VA, Feb. - June, 2015.",
+        "label": null
+      },
+      {
+        "note": "Exhibited: \"Collecting Memories: Treasures from the Library of Congress\" at the Library of Congress, Thomas Jefferson Building, NW Curtain, Treasure Gallery, Washington, D.C., June 2024 - December 2025.",
+        "label": null
+      },
+      {
+        "note": "pp/liljwoch",
+        "label": null
+      },
+      {
+        "note": "pp/liljunion",
+        "label": null
+      }
+    ],
+    "modified": "2024-06-25T05:48:22Z",
+    "summary": "",
+    "formats": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Ambrotypes--1860-1870.",
+        "title": "Ambrotypes--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Buttons%20%28Information%20artifacts%29--1860-1870.",
+        "title": "Buttons (Information artifacts)--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs--1860-1870.",
+        "title": "Portrait photographs--1860-1870."
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2010648377/marc/",
+    "mediums": [
+      {
+        "medium": "1 photograph : sixth-plate tintype ; 9.8 x 8.8 cm (case)",
+        "label": null
+      }
+    ],
+    "group_has_items": false,
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463_150px.jpg",
+    "rights_information": "No known restrictions on publication.",
+    "display_offsite": true,
+    "related_names": [],
+    "created_published": "[between 1861 and 1865]",
+    "title_translation": "",
+    "id": "2010648377",
+    "contents": "",
+    "raw_collections": [
+      "00",
+      "003",
+      "004",
+      "12",
+      "345",
+      "ambtin",
+      "civwar",
+      "diof",
+      "exh",
+      "flickrlilj",
+      "l4814",
+      "l4994",
+      "l5251",
+      "lilj",
+      "pp"
+    ],
+    "call_number": "AMB/TIN no. 2178 [P&P]",
+    "sort_date": "1861",
+    "subjects": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Lincoln%2C%20Abraham%2C--1809-1865--Associated%20objects.",
+        "title": "Lincoln, Abraham,--1809-1865--Associated objects."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Johnson%2C%20Andrew%2C--1808-1875--Associated%20objects.",
+        "title": "Johnson, Andrew,--1808-1875--Associated objects."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=African%20Americans--Children--1870-1880.",
+        "title": "African Americans--Children--1870-1880."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Boys--1870-1880.",
+        "title": "Boys--1870-1880."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--History--Civil%20War%2C%201861-1865--Children.",
+        "title": "United States--History--Civil War, 1861-1865--Children."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--History--Civil%20War%2C%201861-1865--Military%20personnel--Union.",
+        "title": "United States--History--Civil War, 1861-1865--Military personnel--Union."
+      }
+    ],
+    "source_modified": "2024-06-19T09:54:25Z",
+    "part_of": "Ambrotype/Tintype filing series (Library of Congress)\nLiljenquist Family collection (Library of Congress)",
+    "terms": [],
+    "reproduction_number": "LC-DIG-ppmsca-36463 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-26463 (digital file from original item)",
+    "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+    "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463_150px.jpg",
+    "date": "[between 1861 and 1865]",
+    "created": "2024-06-25T05:48:19Z",
+    "control_number": "2010648377",
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "creators": [],
+    "created_published_date": "[between 1861 and 1865]"
+  },
+  "thesaurus_entry": null,
+  "resources": [
+    {
+      "note": "digital file from original, tonality adjusted",
+      "medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463r.jpg",
+      "largest": "https://memory.loc.gov/pp/notdig.gif",
+      "largest_s": 0,
+      "url": "https://hdl.loc.gov/loc.pnp/ppmsca.36463",
+      "medium_s": 47760,
+      "small_s": 12729,
+      "large": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463v.jpg",
+      "item": "36463",
+      "larger_s": 152927476,
+      "large_s": 258346,
+      "external": null,
+      "larger": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/36400/36463u.tif",
+      "aggregate": "ppmsca",
+      "small": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36400/36463_150px.jpg",
+      "id": "ppmsca.36463",
+      "link": "https://www.loc.gov/pictures/resource/ppmsca.36463/"
+    },
+    {
+      "note": "digital file from original item",
+      "medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26400/26463r.jpg",
+      "largest": "https://memory.loc.gov/pp/notdig.gif",
+      "largest_s": 0,
+      "url": "https://hdl.loc.gov/loc.pnp/ppmsca.26463",
+      "medium_s": 40436,
+      "small_s": 8675,
+      "large": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26400/26463v.jpg",
+      "item": "26463",
+      "larger_s": 152922372,
+      "large_s": 236740,
+      "external": null,
+      "larger": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/26400/26463u.tif",
+      "aggregate": "ppmsca",
+      "small": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26400/26463_150px.jpg",
+      "id": "ppmsca.26463",
+      "link": "https://www.loc.gov/pictures/resource/ppmsca.26463/"
+    },
+    {
+      "note": "digital file from original item, mat removed",
+      "medium": "https://tile.loc.gov/storage-services/service/pnp/ppss/00100/00126r.jpg",
+      "largest": "https://memory.loc.gov/pp/notdig.gif",
+      "largest_s": 0,
+      "url": "https://hdl.loc.gov/loc.pnp/ppss.00126",
+      "medium_s": 71555,
+      "small_s": 28653,
+      "large": "https://tile.loc.gov/storage-services/service/pnp/ppss/00100/00126v.jpg",
+      "item": "00126",
+      "larger_s": 6685872,
+      "large_s": 471058,
+      "external": null,
+      "larger": "https://tile.loc.gov/storage-services/master/pnp/ppss/00100/00126u.tif",
+      "aggregate": "ppss",
+      "small": "https://tile.loc.gov/storage-services/service/pnp/ppss/00100/00126_150px.jpg",
+      "id": "ppss.00126",
+      "link": "https://www.loc.gov/pictures/resource/ppss.00126/"
+    }
+  ],
+  "links": {
+    "json": "https://www.loc.gov/pictures/item/2010648377/?fo=json",
+    "html": "https://www.loc.gov/pictures/item/2010648377/"
+  },
+  "related": {
+    "lot_link": null,
+    "neighbors": "https://www.loc.gov/pictures/related/?&pk=2010648377&st=gallery&sb=call_number#focus",
+    "survey_link": null,
+    "group_record": null
+  },
+  "unrestricted": true,
+  "collection": null
+}

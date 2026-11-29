@@ -1,0 +1,40 @@
+[
+  {
+    "archive_side": "recto",
+    "distinctive_feature_matches": 3139,
+    "geometric_inliers": 3072,
+    "overlapping_ink_and_paper_pixels": 260434,
+    "luminance_correlation": 0.9502953510323197,
+    "affine_matrix": [
+      [
+        1.0001832965942201,
+        6.500010063013307e-05,
+        -0.06967931735538538
+      ],
+      [
+        -4.956128910738307e-05,
+        1.0000497151219505,
+        0.0001114254779517382
+      ]
+    ]
+  },
+  {
+    "archive_side": "verso",
+    "distinctive_feature_matches": 34,
+    "geometric_inliers": 4,
+    "overlapping_ink_and_paper_pixels": 212036,
+    "luminance_correlation": 0.005518747850035243,
+    "affine_matrix": [
+      [
+        -2.610296008223823,
+        -0.33124587961560426,
+        903.3374852035315
+      ],
+      [
+        2.42568367333317,
+        1.4515822304224861,
+        -453.6022438655566
+      ]
+    ]
+  }
+]

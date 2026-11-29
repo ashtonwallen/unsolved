@@ -1,0 +1,152 @@
+
+CIVIL WAR PAINTED BACKDROP
+Research record for Ashton Allen | November 27, 2026
+
+Follow-up result, November 27, 2026
+----------------------------------
+A fourth distinct portrait using this exact canvas was verified:
+Library of Congress 2023641385, ppmsca.88917 (right plate).
+See followup/FOURTH_PORTRAIT.txt and followup/four-matching-portraits.png.
+The studio and sitters remain unidentified.
+
+First-pass status (before the direct LoC follow-up)
+---------------------------------------------------
+The photographer, studio and sitters remain unidentified. No fourth portrait with
+the exact canvas was confirmed. Three published Library of Congress matches give a
+reproducible group. The portrait of the Zouave is the most informative view of the
+canvas. It shows the bridge, flag, tent panels, tree and cannon, with fewer of
+these details hidden by the sitter.
+
+Three original scans
+--------------------
+Boy and Lincoln–Johnson campaign badge — LCCN 2010648377, ppmsca.36463,
+AMB/TIN no. 2178. https://www.loc.gov/item/2010648377/
+Zouave with New York buckle — LCCN 2010650353, ppmsca.27235,
+AMB/TIN no. 2373. https://www.loc.gov/item/2010650353/
+Union soldier sending his likeness to Cyrus — ppmsca.32077 (portrait),
+ppmsca.32078 (manuscript), AMB/TIN no. 2774.
+https://www.loc.gov/pictures/resource/ppmsca.32077/
+https://www.loc.gov/pictures/resource/ppmsca.32078/
+
+The Library's 2021 investigation documented the shared painted scene before this
+search. The newer Zouave catalog record cross-references the other two case numbers.
+The original post includes commenters' Cyrus Bump suggestion and an objection
+based on his brothers' ages. Neither establishes the man's family. The campaign
+badge is an 1864-era clue about the boy's case, with no separate evidence for when
+the badge was put there. The New York belt plate belongs to the photographed
+equipment and does not establish the studio's location.
+https://blogs.loc.gov/picturethis/2021/08/finding-clues-in-civil-war-photographs/
+
+First image search
+------------------
+The primary screen uses masked, locally normalized correlation at ten scales in
+both orientations. The reference masks include painted background and omit the
+sitter and case. Affine SIFT matching had too few cross-sitter repeatable features
+in these low-contrast scans and did not serve as the primary detector.
+The correlation controls recovered the known scene across independently exposed
+plates: best other-portrait scores of 0.4457 for the Cyrus plate, 0.5834 for the
+Zouave and 0.5744 for the boy. Two other Civil War camp backdrops scored at most
+0.2165. Identical or differently digitized copies score higher. The detector ranks
+candidates for visual check, and a particular score is neither a probability nor
+a universal cutoff.
+
+Sources scanned in this pass
+----------------------------
+* 321 cached preview files from the Wikimedia mirror of the Library's Liljenquist
+  collection. The metadata snapshot includes 1,936 file records. Separate TIFF
+  and JPEG files can represent the same original, and some originals are absent
+  from the mirror. The 321 files represent the downloaded batch only.
+* Eight missing images titled with "backdrop" were fetched from the Library's own
+  image service by the exact item-to-scan links in the mirror record. This
+  completed the 102 mirror files whose titles include "backdrop".
+* 130 available Military Images article illustrations from searches for
+  "behind the backdrop", "camp scene backdrops", and "backdrop camp scene".
+* 93 public Civil War Photo Sleuth profiles, first result batch in ten Union
+  infantry regiment queries. Regiments include 33rd and 35th New Jersey, 5th,
+  9th, 17th, 146th, 165th and 178th New York, 114th Pennsylvania and 5th Michigan.
+  The 33rd New Jersey query returned all nine results. Some other regiments had
+  more pages than the first result batch. The research used public searches only.
+
+The available numbered corpora total 552 files, prior to removing overlap.
+Several other hand-selected museum and auction photos were checked independently.
+The Wikimedia thumbnail service began returning HTTP 429. The batch was stopped.
+Cross-archive comparison is incomplete, especially for unindexed/private images,
+the full Library collection, unstamped catalog images and missing trade figures.
+The documented matching technique on Photo Sleuth uses an upload to establish a
+search target, so this pass used its public catalog queries and a local detector.
+
+Key exclusions
+--------------
+* Michael Lehr lot 156 (January 25, 2025) depicts an exceptionally similar
+  arch bridge, tree, tents and cannon. When its bridge is mirrored to the left
+  like our targets, the cannon muzzle lies right of its prominent wheel, opposite
+  to the muzzle/wheel positions on the Zouave plate. Tent and tree outlines
+  differ too. Its best masked score was 0.2356. The dealer description supplied
+  no period studio mark. This is a close thematic parallel, with insufficient
+  evidence for a shared painter or photographer.
+  https://auction.michaellehrantiques.com/online-auctions/michael-lehr-antiques/tintype-of-armed-civil-war-soldier-with-camp-backdrop-6971340
+* The identified Camp Michigan comparison with the Letsinger brothers
+  (ppmsca.27248) has differing flag, fence and ground features.
+  https://www.loc.gov/item/2010650365/
+* The two-soldier action portrait ppmsca.37138 and the two seated soldiers
+  ppmsca.37125 depict different scenery despite the rural camp and flag motifs.
+  https://www.loc.gov/item/2010650759/
+  https://www.loc.gov/pictures/item/2010650449/
+* Independently screened ICP portraits 2007.14.7 and 2007.14.6 share their own
+  camp canvas. That background differs from the Library trio. Adrian Price's
+  Library of Congress picture ppmsca.57087 has a different bridge backdrop.
+  https://www.loc.gov/resource/ppmsca.57087/
+
+Best remaining lead
+-------------------
+The Library cites the exact Zouave portrait in Military Images, January/February
+1999, vol. XX no. 4, p. 32. That page is part of "Best of Show: Images from the
+1998 Gettysburg Show". The public finding aid refers to a 33rd New Jersey Zouave
+within the gallery; it does not identify which photo that is. The actual page and
+caption were not verified here. It may contain a collector, attribution, or
+other provenance that the Library record omits. The same issue's pp. 24–27 are
+John A. Braden's study of a different Camp Michigan backdrop lead. The cited page
+32 and p. 24 article should be checked separately.
+https://militaryimagesmagazine.com/2017/11/11/finding-aid-january-february-1999/
+https://www.jstor.org/journal/militaryimages
+
+The documentary standard for assigning the studio is an exact canvas match on
+a stamped paper print or comparably independent period documentation. Different
+canvas layouts can reuse a flag, cannon and tents. A regional resemblance or an
+inscription on a different portrait would establish a lead rather than such an
+assignment. A named soldier requires a separate link to the sitter.
+
+Files and reproduction
+----------------------
+known-backdrop.png       Contrast-adjusted comparison of the three known plates.
+support/lehr-contrast-review.png  Close auction lookalike, mirrored in the middle.
+template-controls.json  Positive cross-portrait and negative comparison scores.
+template-commons.json   Frozen Wikimedia batch rankings.
+template-loc-supplement.json  Official scans for eight additional mirror entries.
+template-trade.json     Military Images article illustration rankings.
+template-cwps.json      Public regiment query rankings.
+template-support.json   Additional comparator rankings.
+*-review.png            Visual checks of the highest ranked images.
+*-catalog.json          Cached identity/source maps for the research image sets.
+
+Install opencv-python-headless and Pillow for the local matcher and review
+scripts. In this directory, using the project's Python 3.12 virtual environment:
+
+    .\.venv\Scripts\python.exe template_search.py --cache sources --out template-controls.json
+    .\.venv\Scripts\python.exe template_search.py --out template-commons.json
+    .\.venv\Scripts\python.exe template_search.py --cache loc-supplement --out template-loc-supplement.json
+    .\.venv\Scripts\python.exe template_search.py --cache trade-cache --out template-trade.json
+    .\.venv\Scripts\python.exe template_search.py --cache cwps-cache --out template-cwps.json
+    .\.venv\Scripts\python.exe contact_sheet.py template-commons.json --top 24
+    .\.venv\Scripts\python.exe known_backdrop.py
+
+collect.py, loc_supplement.py, trade.py and cwps_search.py retain the read-only
+acquisition logic. No public profile changes, photo uploads or outreach occurred.
+
+Source indexes
+--------------
+https://commons.wikimedia.org/wiki/Category:Liljenquist_Family_Collection_of_Civil_War_Photographs
+https://www.loc.gov/pictures/collection/lilj/
+https://www.militaryimagesmagazine-digital.com/
+https://www.civilwarphotosleuth.com/search/
+https://www.militaryimagesmagazine-digital.com/2023/06/04/introducing-backdrop-explorer-a-new-civil-war-photo-sleuth-feature/

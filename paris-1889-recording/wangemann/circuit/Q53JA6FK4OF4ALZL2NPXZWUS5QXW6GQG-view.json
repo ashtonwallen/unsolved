@@ -1,0 +1,359 @@
+{
+  "item": {
+    "identifier": "http://www.zvdd.de/object/DE-1/PPN1761080652-1890010401/log",
+    "label": "Berliner Neueste Nachrichten",
+    "title": "Berliner Neueste Nachrichten",
+    "subtitle": "",
+    "rights": "",
+    "metdata-rights": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "origin": "https://zefys.staatsbibliothek-berlin.de/list/title/zdb/30740484",
+    "category": "Kultur",
+    "media": "text",
+    "thumbnail": "",
+    "latitude": "",
+    "longitude": "",
+    "license": {
+      "resource": "http://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "institution": {
+      "id": "6GFV3I4ELFEEFQIN2WECOXMTI5FUWHCK",
+      "url": "http://staatsbibliothek-berlin.de/die-staatsbibliothek/portraet/",
+      "name": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+      "logo-institution-ddbid": "6GFV3I4ELFEEFQIN2WECOXMTI5FUWHCK"
+    },
+    "viewers": {
+      "viewer": [
+        {
+          "name": {
+            "value": [
+              "DFG-Viewer"
+            ],
+            "id": "dfgKey"
+          },
+          "url": "http://dfg-viewer.de/show/?tx_dlf[id]/tx_dlf[page]"
+        }
+      ]
+    },
+    "fields": [
+      {
+        "usage": "display",
+        "field": [
+          {
+            "id": "flex_bibl_003",
+            "name": "Dokumenttyp",
+            "value": [
+              {
+                "content": "Zeitungsausgabe",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "flex_bibl_004",
+            "name": "Erschienen in",
+            "value": [
+              {
+                "content": "Berliner Neueste Nachrichten",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "flex_bibl_008",
+            "name": "Sprache",
+            "value": [
+              {
+                "content": "Deutsch",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "flex_bibl_009",
+            "name": "Umfang",
+            "value": [
+              {
+                "content": "22 Seiten",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "flex_bibl_013a",
+            "name": "PURL",
+            "value": [
+              {
+                "content": "https://resolver.staatsbibliothek-berlin.de/SNP30740484-18900104-0-0-0-0",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "flex_bibl_014",
+            "name": "Standort",
+            "value": [
+              {
+                "content": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Berlin, Germany",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          }
+        ]
+      },
+      {
+        "usage": "index",
+        "field": [
+          {
+            "id": "title",
+            "name": "Title",
+            "value": [
+              {
+                "content": "Berliner Neueste Nachrichten",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "apd_document_type",
+            "name": "Archivalientyp",
+            "value": [
+              {
+                "content": "Zeitungsausgabe",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "objecttype_delivered",
+            "name": "Objekttyp aus Lieferdaten",
+            "value": [
+              {
+                "content": "http://ddb.vocnet.org/hierarchietyp/ht056",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "ranking",
+            "name": "Ranking",
+            "value": [
+              {
+                "content": "Zeitungsausgabe",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "begin_time",
+            "name": "Anfang",
+            "value": [
+              {
+                "content": "689948",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "end_time",
+            "name": "Ende",
+            "value": [
+              {
+                "content": "689948",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "license",
+            "name": "Lizenz",
+            "value": [
+              {
+                "content": "http://creativecommons.org/publicdomain/mark/1.0/",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "license_group",
+            "name": "Lizenzstatus",
+            "value": [
+              {
+                "content": "rights_001",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "digitalisat",
+            "name": "digitalisat",
+            "value": [
+              {
+                "content": "true",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "dataset_id",
+            "name": "dataset_id",
+            "value": [
+              {
+                "content": "806818223662571Wuyg",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "dataset_label",
+            "name": "dataset_label",
+            "value": [
+              {
+                "content": "Zeitungsportal: 1854g - DUMP- SBB Berlin (00008125) - METS/MODS",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "delivery_id",
+            "name": "delivery_id",
+            "value": [
+              {
+                "content": "807007915483285uWrV",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "supplier_id",
+            "name": "supplier_id",
+            "value": [
+              {
+                "content": "00008125",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "mapping_version",
+            "name": "mapping_version",
+            "value": [
+              {
+                "content": "6.25",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "md_format",
+            "name": "Metadata Format",
+            "value": [
+              {
+                "content": "newspaper-mets",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          },
+          {
+            "id": "source_format",
+            "name": "source_format",
+            "value": [
+              {
+                "content": "http://www.loc.gov/METS/",
+                "resource": null,
+                "rightsInfo": null,
+                "rightsHolder": null,
+                "creditLine": null
+              }
+            ],
+            "georeference": null
+          }
+        ]
+      }
+    ]
+  },
+  "cortex-institution": null
+}

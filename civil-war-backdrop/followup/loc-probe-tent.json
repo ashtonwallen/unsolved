@@ -1,0 +1,1011 @@
+{
+  "search": {
+    "field": null,
+    "hits": 132,
+    "sort_order": null,
+    "do_facets": true,
+    "focus_item": null,
+    "query": "tent",
+    "type": "search",
+    "sort_by": null
+  },
+  "focus": null,
+  "views": {
+    "current": "gallery",
+    "grid": "https://www.loc.gov/pictures/search/?q=tent&co=lilj&st=grid",
+    "list": "https://www.loc.gov/pictures/search/?q=tent&co=lilj",
+    "gallery": "https://www.loc.gov/pictures/search/?q=tent&co=lilj&st=gallery",
+    "slideshow": "https://www.loc.gov/pictures/search/?q=tent&co=lilj&st=slideshow"
+  },
+  "facets": [
+    {
+      "type": "displayed",
+      "filters": [
+        {
+          "count": 132,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=tent&fa=displayed%3Aanywhere&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=tent&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available anywhere"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=tent&fa=displayed%3Alc_only&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=tent&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available only at the Library of Congress"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=tent&fa=displayed%3Anot_digitized&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=tent&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Not Digitized"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=tent&fa=displayed%3Asurveys_only&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=tent&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Surveys only"
+        }
+      ],
+      "title": "displayed"
+    }
+  ],
+  "links": {
+    "json": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=tent&fo=json",
+    "html": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=tent",
+    "rss": "https://www.loc.gov/pictures/search/?co=lilj&q=tent&fo=rss"
+  },
+  "suggestions": {
+    "possible": []
+  },
+  "pages": {
+    "current": 1,
+    "next": "https://www.loc.gov/pictures/search/?q=tent&sp=2&co=lilj&st=gallery",
+    "perpage": 20,
+    "last": "https://www.loc.gov/pictures/search/?q=tent&sp=7&co=lilj&st=gallery",
+    "page_list": [
+      {
+        "url": null,
+        "number": 1
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=2&co=lilj&st=gallery",
+        "number": 2
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=3&co=lilj&st=gallery",
+        "number": 3
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=4&co=lilj&st=gallery",
+        "number": 4
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=5&co=lilj&st=gallery",
+        "number": 5
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=6&co=lilj&st=gallery",
+        "number": "..."
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=tent&sp=7&co=lilj&st=gallery",
+        "number": 7
+      }
+    ],
+    "previous": null,
+    "total": 7,
+    "results": "1 - 20",
+    "first": null
+  },
+  "collection": {
+    "digitized": "All",
+    "code": "lilj",
+    "display_offsite": "Yes",
+    "thumb_large_item": "",
+    "title": "Liljenquist Family Collection of Civil War Photographs",
+    "banner_item": "https://www.loc.gov/pictures/item/2010648814/",
+    "brief": "Close to 700 ambrotype and tintype photographs highlight both Union and Confederate soldiers during the American Civil War.",
+    "banner_title": "Unidentified soldier in Union uniform, betw. 1861 and 1865.",
+    "thumb_item": "",
+    "home_link": "https://www.loc.gov/pictures/collection/lilj/",
+    "from_date": "1860",
+    "view_all": "https://www.loc.gov/pictures/search?st=grid&co=lilj",
+    "link": "https://www.loc.gov/pictures/collection/lilj/",
+    "to_date": "1865",
+    "extent": "700.",
+    "thumb_featured": "https://www.loc.gov/pictures/static/data/lilj/featured.png",
+    "rights": "https://www.loc.gov/rr/print/res/636_lilj.html",
+    "thumb_large": "https://www.loc.gov/pictures/static/data/lilj/thumb_large.png",
+    "banner": "https://www.loc.gov/pictures/static/data/lilj/banner.jpg",
+    "thumb": "https://www.loc.gov/pictures/static/data/lilj/thumb.png"
+  },
+  "results": [
+    {
+      "source_created": "2019-01-17T00:00:00Z",
+      "index": 1,
+      "medium": "1 photograph : albumen print on card mount ; mount 10 x 6 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-57819 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2019630440/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2019630440/resource/"
+      },
+      "title": "[Three unidentified soldiers eating at table outside tent as an African American soldier sits by the tent with sword on his knee]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57819r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57819_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57819_150px.jpg"
+      },
+      "created": "2025-02-18T06:54:37Z",
+      "modified": "2025-02-18T06:55:07Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Gardner, Alexander, 1821-1882",
+      "call_number": "LOT 14043-2, no. 984 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T08:50:46Z",
+      "pk": "2019630440",
+      "created_published_date": "[1862]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "African Americans--Military service--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Tents--1860-1870.",
+        "Eating & drinking--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Military life--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2026-04-02T00:00:00Z",
+      "index": 2,
+      "medium": "1 photograph : albumen print on card mount ; mount 102 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmscd-05813 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2026161755/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2026161755/resource/"
+      },
+      "title": "[From left to right, 1st Lieutenant Charles B. Bostwick and 2nd Lieutenant Charles B. Babcock of Co. H, 7th New York Infantry Regiment in uniforms with swords standing in front of a tent with possibly a mail sack hanging on the tent pole at Camp Cameron, Washington, D.C.]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05800/05813r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05800/05813_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05800/05813_150px.jpg"
+      },
+      "created": "2026-04-07T06:09:25Z",
+      "modified": "2026-04-07T06:09:26Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 3372 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-04-02T15:28:30Z",
+      "pk": "2026161755",
+      "created_published_date": "[1861]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 7th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Tents--Washington (D.C.)--1860-1870.",
+        "Military camps--Union--Washington (D.C.)--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Military facilities--Union--Washington, D.C.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2018-07-18T00:00:00Z",
+      "index": 3,
+      "medium": "1 photograph : albumen print on card mount ; mount 6 x 10 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-56831 (digital file from original, front)\nLC-DIG-ppmsca-56832 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2018652240/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2018652240/resource/"
+      },
+      "title": "[Mobile photographic tent studio of Bonsall & Gibson in front of wagon studio of Charles Waldack]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56800/56831r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56800/56831_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56800/56831_150px.jpg"
+      },
+      "created": "2025-02-18T06:52:37Z",
+      "modified": "2025-02-18T06:54:19Z",
+      "collection": [
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Dewey & Gibson",
+      "call_number": "LOT 14043-2, no. 766 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-11T14:49:03Z",
+      "pk": "2018652240",
+      "created_published_date": "[ca. 1864]",
+      "subjects": [
+        "Waldack, Charles--Travel.",
+        "Bonsall & Gibson--Facilities--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military life.",
+        "Photographic studios--1860-1870.",
+        "Photographers--1860-1870.",
+        "Tents--1860-1870.",
+        "Carts & wagons--1860-1870.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2023-11-17T00:00:00Z",
+      "index": 4,
+      "medium": "1 photograph : albumen print on card mount ; mount 99 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-89597 (digital file from original, front)\nLC-DIG-ppmsca-89598 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2023632184/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2023632184/resource/"
+      },
+      "title": "[Seated from left to right: Captain George L. Remington of Co. C, 21st New York Infantry Regiment; Lieutenant Colonel William H. Drew, 21st New York Infantry Regiment and Captain Algar Monroe Wheeler of Co. B, 21st New York Infantry Regiment and 33rd New York Independent Battery Light Artillery and standing left to right: Captain William C. Alberger of Co. D, 21st New York Infantry Regiment, 49th New York Infantry Regiment and 19th U.S. Veteran Reserve Corps Infantry Regiment; Captain Jeremiah P. Washburn of Co. C, 21st New York Infantry Regiment and Captain Allen M. Adams of Co. C, 21st New York Infantry Regiment in uniforms with swords in front of tents]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/89500/89597r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/89500/89597_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/89500/89597_150px.jpg"
+      },
+      "created": "2025-06-24T06:41:22Z",
+      "modified": "2025-06-24T06:42:10Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 2493 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-06-20T11:50:47Z",
+      "pk": "2023632184",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Drew, William H.,--approximately 1818-1902.",
+        "Washburn, Jeremiah P.,--1828-1862.",
+        "Adams, Allen M.,--approximately 1833-1907.",
+        "Remington, George L.,--1838-1895.",
+        "Alberger, Willam C.,--approximately 1838-",
+        "Wheeler, Algar Monroe,--1841-1932.",
+        "United States.--Army.--New York Infantry Regiment, 21st (1861-1863)--People.",
+        "United States.--Army.--New York Infantry Regiment, 49th (1861-1865)--People.",
+        "United States.--Army.--Veteran Reserve Corps.--Regiment, 19th (1864-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2026-03-31T00:00:00Z",
+      "index": 5,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 63 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmscd-05790 (digital file from original, front)\nLC-DIG-ppmscd-05791 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2026161743/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2026161743/resource/"
+      },
+      "title": "[Group portrait of soldiers from the 7th New York State Militia, including Sergeant Major Robert Chesebrough Rathbone, in front of a tent at Camp Cameron, Washington, D.C.]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05700/05790r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05700/05790_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/05700/05790_150px.jpg"
+      },
+      "created": "2026-10-06T06:16:49Z",
+      "modified": "2026-10-06T06:16:51Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Barnard, George N., 1819-1902",
+      "call_number": "LOT 15158-1, no. 3360 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2026-10-01T19:43:22Z",
+      "pk": "2026161743",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 7th (1861-1863)--People.",
+        "African Americans--Employment--Virginia--Arlington--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Tents--Washington (D.C.)--1860-1870.",
+        "Military camps--Union--Washington (D.C.)--1860-1870.",
+        "Servants--Virginia--Arlington--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Military facilities--Union--Washington, D.C.",
+        "United States--History--Civil War, 1861-1865--African Americans.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2011-04-19T00:00:00Z",
+      "index": 6,
+      "medium": "1 photograph : sixth-plate tintype ; 9.5 x 8.5 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-31287 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2011645442/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2011645442/resource/"
+      },
+      "title": "[Unidentified soldier in infantry sergeant uniform with holster and musket in front of tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31200/31287r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31200/31287_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31200/31287_150px.jpg"
+      },
+      "created": "2016-04-21T00:00:00Z",
+      "modified": "2016-04-21T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2670 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2013-06-10T00:00:00Z",
+      "pk": "2011645442",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Soldiers--1860-1870.",
+        "Military uniforms--1860-1870.",
+        "Rifles--1860-1870.",
+        "Handguns--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2012-11-29T00:00:00Z",
+      "index": 7,
+      "medium": "1 photograph : quarter-plate ambrotype ; 11.8 x 9.3 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-34355 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2012649896/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2012649896/resource/"
+      },
+      "title": "[Seven unidentified soldiers in Union uniforms with drum and stacked rifles in front of tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34355r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34355_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34355_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3012 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2012649896",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Drums (Musical instruments)--1860-1870.",
+        "Musicians--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Ambrotypes--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2019-06-26T00:00:00Z",
+      "index": 8,
+      "medium": "1 print : woodcut on envelope ; sheet 8 x 13 cm.",
+      "reproduction_number": "LC-DIG-ppmsca-64827 (digital file from original)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2019635159/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2019635159/resource/"
+      },
+      "title": "[Civil War envelope showing Confederate stars and bars flag flying over tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64800/64827r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64800/64827_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/64800/64827_150px.jpg"
+      },
+      "created": "2020-06-24T00:00:00Z",
+      "modified": "2020-06-24T00:00:00Z",
+      "collection": [
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 14043-7, no. 17 [P&P]",
+      "medium_brief": "1 print :",
+      "source_modified": "2020-05-22T00:00:00Z",
+      "pk": "2019635159",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Flags--Confederate--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Social aspects.",
+        "Correspondence--1860-1870.",
+        "Manuscripts--1860-1870.",
+        "Patriotic envelopes--1860-1870.",
+        "Woodcuts--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2022-04-25T00:00:00Z",
+      "index": 9,
+      "medium": "1 photograph : albumen print on card mount ; mount 99 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-78795 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022630777/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022630777/resource/"
+      },
+      "title": "[Unidentified soldier with bayoneted musket, Colonel Andrew Elwell of 8th Massachusetts Infantry Regiment and 23rd Massachusetts Infantry Regiment; Major General Edward Winslow Hincks of 2nd U.S. Cavalry Regiment, 8th Massachusetts Infantry Regiment, and 19th Massachusetts Infantry Regiment; and Major Benjamin Perley Poore of 8th Massachusetts Infantry Regiment; all with swords and pistols, in uniform in front of tent at Camp Essex, Maryland]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78700/78795r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78700/78795_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78700/78795_150px.jpg"
+      },
+      "created": "2023-04-04T05:43:59Z",
+      "modified": "2023-04-04T05:44:00Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 1374 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-03-31T15:19:58Z",
+      "pk": "2022630777",
+      "created_published_date": "[1861]",
+      "subjects": [
+        "Elwell, Andrew,--1817-1903.",
+        "Hincks, Edward Winslow,--1830-1894.",
+        "Poore, Benjamin Perley,--1820-1887.",
+        "United States.--Army.--Massachusetts Infantry Regiment, 23rd (1861-1865)--People.",
+        "United States.--Army.--Massachusetts Infantry Regiment, 19th (1861-1865)--People.",
+        "United States.--Army.--Massachusetts Infantry Regiment, 8th (1861)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Handguns--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2022-06-06T00:00:00Z",
+      "index": 10,
+      "medium": "1 photograph : albumen print on card mount ; mount 63 x 100 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-80007 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022631018/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022631018/resource/"
+      },
+      "title": "[Brigadier General Michael Corcoran, in center, and Captain James Kavanaugh (Cavanaugh) of Co. C, on far right, with five unidentified officers of 69th New York Infantry Regiment in uniforms with swords in front of tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/80000/80007r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/80000/80007_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/80000/80007_150px.jpg"
+      },
+      "created": "2023-05-02T05:43:16Z",
+      "modified": "2023-05-02T05:43:17Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 1555 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-04-28T11:43:38Z",
+      "pk": "2022631018",
+      "created_published_date": "[between 1861 and 1863]",
+      "subjects": [
+        "Corcoran, Michael,--1827-1863.",
+        "Kavanaugh, James,--approximately 1827-",
+        "United States.--Army.--New York Infantry Regiment, 69th (1861-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Prisoners of war--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Military officers--1860-1870.",
+        "Tents--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-09-14T00:00:00Z",
+      "index": 11,
+      "medium": "1 photograph : tintype ; plate 82 x 108 mm (quarter plate format), case 98 x 124 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-71608 (digital file from original)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021647263/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021647263/resource/"
+      },
+      "title": "[Fourteen unidentified cavalry soldiers in Union uniforms with swords in front of American flag and Sibley tents in the woods]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71608r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71608_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71600/71608_150px.jpg"
+      },
+      "created": "2023-06-06T05:35:14Z",
+      "modified": "2023-06-06T05:35:15Z",
+      "collection": [
+        "01",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3568 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-06-02T14:47:17Z",
+      "pk": "2021647263",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Military camps--Union--1860-1870.",
+        "Flags--American--1860-1870.",
+        "Bell tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2022-10-25T00:00:00Z",
+      "index": 12,
+      "medium": "1 photograph : albumen print on card mount ; mount 61 x 94 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-84798 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022631889/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022631889/resource/"
+      },
+      "title": "[Unidentified Union soldiers outside the Chapel with white tents in background at the Officer's Division, U.S. General Hospital (Chesapeake Hospital), Fort Monroe, Virginia]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84798r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84798_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84798_150px.jpg"
+      },
+      "created": "2024-07-16T06:00:36Z",
+      "modified": "2024-07-16T06:00:37Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15559, no. 1 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2024-07-12T11:13:51Z",
+      "pk": "2022631889",
+      "created_published_date": "[between 1861 and 1864]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--Virginia--Hampton--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Hospitals--Virginia--Hampton--1860-1870.",
+        "Chapels--Virginia--Hampton--1860-1870.",
+        "Tents--Virginia--Hampton--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Medical aspects--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2022-10-25T00:00:00Z",
+      "index": 13,
+      "medium": "1 photograph : albumen print on card mount ; mount 58 x 94 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-84799 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022632240/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022632240/resource/"
+      },
+      "title": "[Officer's Division, U.S. General Hospital (Chesapeake Hospital) and white tents at Fort Monroe, Virginia]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84799r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84799_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/84700/84799_150px.jpg"
+      },
+      "created": "2024-07-16T06:00:37Z",
+      "modified": "2024-07-16T06:00:38Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15559, no. 2 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2024-07-09T15:38:15Z",
+      "pk": "2022632240",
+      "created_published_date": "[between 1861 and 1864]",
+      "subjects": [
+        "Hospitals--Virginia--Hampton--1860-1870.",
+        "Tents--Virginia--Hampton--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Medical aspects--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-06-04T00:00:00Z",
+      "index": 14,
+      "medium": "1 photograph : albumen print on card mount ; mount 61 x 99 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-72449 (digital file from original, front)\nLC-DIG-ppmsca-72450 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630225/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630225/resource/"
+      },
+      "title": "[Ira Harris General Hospital buildings and tents, Albany, New York]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72400/72449r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72400/72449_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/72400/72449_150px.jpg"
+      },
+      "created": "2025-01-14T05:40:44Z",
+      "modified": "2025-01-14T05:40:45Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Wood & Brother (Albany, N.Y.)",
+      "call_number": "LOT 15158-1, no. 386 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-01-08T15:39:17Z",
+      "pk": "2021630225",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Ira Harris General Hospital (Albany, N.Y.)--1860-1870.",
+        "Tents--New York (State)--Albany--1860-1870.",
+        "Hospitals--New York (State)--Albany--1860-1870.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2016-10-28T00:00:00Z",
+      "index": 15,
+      "medium": "1 photograph : albumen print on card mount ; mount 11 x 6 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-49750 (digital file from original, front)\nLC-DIG-ppmsca-49751 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2016652229/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2016652229/resource/"
+      },
+      "title": "[Major Luzerne Todd of Co. D, 23rd New York Infantry Regiment and Co. B, 86th New York Infantry Regiment in uniform with sword and unidentified young African American servant in front of tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/49700/49750r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/49700/49750_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/49700/49750_150px.jpg"
+      },
+      "created": "2025-02-11T05:53:13Z",
+      "modified": "2025-02-11T05:53:16Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 14043-2, no. 349 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-05T09:13:00Z",
+      "pk": "2016652229",
+      "created_published_date": "1861.",
+      "subjects": [
+        "Todd, Luzerne,--1822-1910.",
+        "United States.--Army.--New York Infantry Regiment, 23rd (1861-1863)--People.",
+        "United States.--Army.--New York Infantry Regiment, 86th (1861-1865)--People.",
+        "African Americans--Children--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Servants--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Tents--1860-1870.",
+        "Military life--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2017-07-27T00:00:00Z",
+      "index": 16,
+      "medium": "1 photograph : albumen print on card mount ; mount 11 x 7 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-53093 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2017659683/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2017659683/resource/"
+      },
+      "title": "[Major General Eugene Asa Carr of General Staff U.S. Volunteers Infantry Regiment, seated by a camp tent in uniform with sword]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/53000/53093r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/53000/53093_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/53000/53093_150px.jpg"
+      },
+      "created": "2025-02-11T05:35:38Z",
+      "modified": "2025-02-11T05:35:39Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "liljpaper",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 14043-2, no. 483 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-05T09:03:53Z",
+      "pk": "2017659683",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Carr, E. A.--(Eugene Asa),--1830-1910.",
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2020-02-25T00:00:00Z",
+      "index": 17,
+      "medium": "1 photograph : albumen print on card mount ; mount 10 x 6 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-68817 (digital file from original, front)\nLC-DIG-ppmsca-68818 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2020630926/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2020630926/resource/"
+      },
+      "title": "[Private Charles Ziegler of Co. H and Co. E and Private Abel of Co. E, 29th New York Infantry Regiment and three unidentified soldiers in uniform with bayoneted rifles and sword in front of tent]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68817r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68817_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/68800/68817_150px.jpg"
+      },
+      "created": "2025-02-11T05:33:34Z",
+      "modified": "2025-02-11T05:33:36Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 14043-2, no. 1336 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-05T09:59:41Z",
+      "pk": "2020630926",
+      "created_published_date": "[between 1861 and 1862]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 29th (1861-1863)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Drums (Musical instruments)--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-02-24T00:00:00Z",
+      "index": 18,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 65 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71734 (digital file from original, front)\nLC-DIG-ppmsca-71735 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021636792/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021636792/resource/"
+      },
+      "title": "[Unidentified surgeon and soldiers of the 74th New York Infantry Regiment performing an amputation outside the surgeon's tent at camp near Washington, D.C.]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71734r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71734_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71734_150px.jpg"
+      },
+      "created": "2025-02-11T06:03:57Z",
+      "modified": "2025-02-11T06:03:59Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-1, no. 135 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-07T11:20:33Z",
+      "pk": "2021636792",
+      "created_published_date": "[1861]",
+      "subjects": [
+        "United States.--Army.--New York Infantry Regiment, 74th (1861-1864)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Amputation--1860-1870.",
+        "Physicians--Union--1860-1870.",
+        "Tents--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "United States--History--Civil War, 1861-1865--Medical aspects.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-07-19T00:00:00Z",
+      "index": 19,
+      "medium": "1 photograph : albumen print ; sheet 50 x 82 mm, mount 124 x 148 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-73922 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021644152/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021644152/resource/"
+      },
+      "title": "[Tents at Fort (Battery) Robinett, Corinth, Mississippi, where Colonel William P. Rogers, 2nd Texas Infantry Regiment was killed on October 3, 1863]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73922r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73922_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73922_150px.jpg"
+      },
+      "created": "2025-02-11T06:24:48Z",
+      "modified": "2025-02-11T06:24:49Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "LOT 15158-2, no. 14 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-05T11:35:19Z",
+      "pk": "2021644152",
+      "created_published_date": "[between 1862 and 1865]",
+      "subjects": [
+        "Rogers, William P.,--1819-1862--Homes & haunts.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Tents--Mississippi--Corinth--1860-1870.",
+        "Forts & fortifications--Mississippi--Corinth--1860-1870.",
+        "Batteries (Weaponry)--Mississippi--Corinth--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military facilities--Union.",
+        "Albumen prints--1860-1870.",
+        "Photographic prints--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-07-20T00:00:00Z",
+      "index": 20,
+      "medium": "1 photograph : albumen print ; sheet 134 x 226 mm, mount 265 x 356 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-73923 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021644153/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021644153/resource/"
+      },
+      "title": "[Group of wounded soldiers with two female nurses in front of tents at General Hospital, near Gettysburg, Pennsylvania]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73923r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73923_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/73900/73923_150px.jpg"
+      },
+      "created": "2025-02-11T06:00:22Z",
+      "modified": "2025-02-11T06:00:23Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Tyson Brothers",
+      "call_number": "LOT 15158-2, no. 15 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-07T13:31:57Z",
+      "pk": "2021644153",
+      "created_published_date": "[July 1863]",
+      "subjects": [
+        "Tents--Union--Pennsylvania--Gettysburg--1860-1870.",
+        "Soldiers--Union--Pennsylvania--Gettysburg--1860-1870.",
+        "Hospitals--Pennsylvania--Gettysburg--1860-1870.",
+        "Nurses--Union--Pennsylvania--Gettysburg--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Medical aspects--Union.",
+        "Albumen prints--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Photographic prints--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    }
+  ]
+}

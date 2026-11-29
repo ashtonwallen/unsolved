@@ -1,0 +1,65 @@
+Tacianu quartet — Leipzig evidence and theatre trade sources
+28 November 2026
+
+Leipziger Tageblatt und Anzeiger, October 1889.
+
+Four original circus bills in the SLUB Dresden scans name the group:
+October 1, fourth supplement, PDF image 18, names “Geschw. Tacianu” and
+calls them an international women's quartet. This was a special evening show.
+October 3, third supplement, PDF image 15, lists “4 Geschw. Tacianu.”
+October 4, third supplement, PDF image 13, names the four sisters again.
+October 6, sixth supplement, PDF image 25, names the four sisters on the
+bill for afternoon and evening shows. These numbers refer to PDF image
+positions starting at 1. The bills name the accompanying venue orchestra,
+Hartmann's Capelle, and conductor E. Hartmann. They give no song titles and
+do not specify whether the orchestra accompanied the sisters themselves.
+
+October 1:
+https://digital.slub-dresden.de/data/kitodo/LeipTaunA_453042023-18891001/LeipTaunA_453042023-18891001_tif/jpegs/LeipTaunA_453042023-18891001.pdf#page=18
+October 3:
+https://digital.slub-dresden.de/data/kitodo/LeipTaunA_453042023-18891003/LeipTaunA_453042023-18891003_tif/jpegs/LeipTaunA_453042023-18891003.pdf#page=15
+October 4:
+https://digital.slub-dresden.de/data/kitodo/LeipTaunA_453042023-18891004/LeipTaunA_453042023-18891004_tif/jpegs/LeipTaunA_453042023-18891004.pdf#page=13
+October 6:
+https://digital.slub-dresden.de/data/kitodo/LeipTaunA_453042023-18891006/LeipTaunA_453042023-18891006_tif/jpegs/LeipTaunA_453042023-18891006.pdf#page=25
+
+October 12 and 15 ads for the circus name lecturer and animal trainer Bonetty
+and refer generically to the other acts. October 15's review of the October
+13 benefit distinguishes some of the circus performers but does not name
+the quartet. The benefit should not be treated as a confirmed performance.
+
+An OCR sweep recovered 348 pages from October 1–15, covering up to 25 PDF
+image numbers per date. The Tacianu display bills were missing from the OCR.
+The four bills listed here were found and checked directly in the images.
+The local directory holds the PDF issues, crop images and OCR-search output.
+
+German-language circus trade journals.
+
+Der Komet has 51 issues online for 1889. Queries Tacianu, Taciano, Tocianie,
+Statiano, Tacian and Tassini gave zero hits for 1886–1890 in its OCR index.
+Komet's index does find Ronacher items, for example an update on the house
+on September 21, 1889, and a tax story about French singer Paulus on
+December 14. These items do not identify the quartet's song.
+
+https://komet-archiv.de/jahrgang/1889
+https://komet-archiv.de/archive/235/3
+https://komet-archiv.de/archive/247/3
+
+The illustrated trade weekly Der Artist had a dedicated programme rubric.
+The German National Library identifies the serial under DNB 012173630,
+ZDB 400616-1 and ISSN 0004-3885. Switzerland's national library documents
+issue 212 for March 3, 1889. Projecting the weekly numbering gives
+nos. 237–239 for the Paris shows from August 25 through September 8,
+nos. 242–244 for the Leipzig shows from September 29 through October 13,
+and nos. 247–248 for the relevant Vienna dates November 3 and 10.
+These specific issues have not been inspected.
+
+https://d-nb.info/012173630
+https://www.helveticarchives.ch/detail.aspx?ID=1015125
+
+Two French circus trade papers for the right time are listed as digitized at BnF:
+Le Voyageur forain, JO-8942 (published twice monthly in 1889)
+https://gallica.bnf.fr/ark:/12148/cb32892559d/date/1889
+La Ligue foraine, FOL-PI-277 (weekly in 1889)
+https://gallica.bnf.fr/ark:/12148/cb32807826m/date/1889
+

@@ -1,0 +1,126 @@
+NLI 577.4/102 — erased writing beneath Hebrew correspondence
+Initial investigation for Ashton Allen, 2026-11-27
+
+Status
+------
+The erased text remains unidentified. The clearest new image result is the
+localization of several faint lines on the verso. In the best area, the
+faint marks lie between reflected recto lines of Hebrew. This distinguishes
+those particular traces from straight-through show-through. Folds and more
+recent ink obscure parts of the older marks. Neither independent image
+review obtained a secure continuous string or enough independent readings
+to test a candidate passage. This is an identification attempt and image
+audit, with candidate texts recorded as conditional comparisons.
+
+Object and source images
+------------------------
+The Princeton Geniza Project describes an unidentified Greek layer
+under three Hebrew letters sent from Crete to Egypt, possibly 15th century.
+Avraham David's 2012 article edits the upper text. The National Library of
+Israel describes the physical object as a damaged sheet of paper and
+allows Greek or Coptic for the erased writing. Princeton attributes its
+tentative Greek readings to Sergey Kim.
+
+Holding institution: The National Library of Israel. "Ktiv" Project.
+Shelfmark: Ms. Heb. 4°577.4.102
+Princeton Geniza Project: https://geniza.princeton.edu/en/documents/27443/
+Holding record: https://www.nli.org.il/en/discover/manuscripts/hebrew-manuscripts/itempage?docId=PNX_MANUSCRIPTS990025292170205171&scope=KTIV&vid=KTIV
+Avraham David (2012), Italia 21, pp. 7–32, note 46 and appendix C:
+https://www.academia.edu/39111212/Abraham_David_From_Candia_to_Egypt_during_the_Venetian_Period_in_Light_of_Documents_from_the_Cairo_Genizah_Italia_vol_21_2012_7_32_Hebrew_
+
+source/recto.jpg and source/verso.jpg are the two full-size 5428 × 7230
+color JPEGs served by the archive. Source URLs and SHA-256 hashes are in
+source/metadata.json. These are broadband color photographs. A separate
+alternate viewer is linked by the holding catalogue, but the viewer
+displayed an error and its manifest requests returned 403 in this session.
+No alternate capture was verified through that link.
+
+Image evidence
+--------------
+inspect_scans.py generates side-by-side ordinary color, local luminance,
+background-subtracted luminance, and color contrast crops. In the verso
+middle and lower crops, some faint runs become easier to see. This
+processing increases contrast in creases and stains as well as ink.
+
+check_showthrough.py estimates a reflected affine map of the two sides
+from four through-holes. A fifth hole, held out from the fit, fell 7 pixels
+from its predicted position in the 1550-pixel-high reference view. The
+whole-leaf map is only approximate because the sheet is distorted. A
+separate review used a local thin-plate fit anchored by holes and notches.
+Both comparisons place a distinct faint row at the same location between
+two mapped upper-text rows. A good region to revisit is verso source
+pixels x=2865–3393 and y=3248–3356, local reading V01. The clearest
+lines support the presence of writing but do not establish which
+orientation or Greek letters to use. See the following files:
+
+  analysis/verso-middle-2.jpg
+  analysis/verso-diagram-detail.jpg
+  blind_read/IMAGE_READINGS.txt
+  blind_read/face-comparison_890_1040_1280_1140.png
+
+Alternative reproduction
+------------------------
+Page 3 of the Maribor synagogue exhibition PDF contains the recto.
+Its embedded image no. 35 measures 603 × 803. The embedded image matches
+the ordinary recto after resizing to those dimensions with 3,072/3,139
+SIFT correspondence inliers (affine almost identity) and luminance
+correlation 0.950 over the overlapping ink and paper. The graph paper
+is also visible through holes in the same places. The verso control had
+only four geometric inliers. This is evidence of a derivative of the
+same photograph, so it does not supply an independent view.
+https://www.sinagogamaribor.si/wp-content/uploads/2023/12/Razstava-Spomin-Mamory-EDJK-2023.pdf
+Reproduction: compare_reproduction.py and analysis/exhibition-match.json.
+
+Greek corpus
+------------
+The catalogue's tentative readings, normalized without accents or spaces,
+are ΕΝΤΩΙΕΡΩ ('in the temple') and ΒΑΣΑΝΩ(Ν) ('of torments', if the letters
+and morphology are correct). The image reviews did not recover a new
+secure word. In the pinned Open Greek Corpus run (3,939 works, 65.27
+million eligible tokens), the two search strings by themselves are common.
+Proximity within 2,400 letters has a handful of matches. The closest
+exact pair printed under Nicolaus of Damascus joins separate excerpts in
+a modern edition. It cannot stand as continuous manuscript context.
+Iamblichus, Life of Pythagoras §§90–92 and 4 Maccabees 4–5 contain
+continuous pairs. Expanding letters/word endings added matches such as
+a commentary on Acts traditionally attributed to Theophylact. Because the known letter shapes have
+not selected any of these, the matches supply predictions but do not
+identify the erased text. See the corpus directory for exact loci,
+controls, scripts, and limits. A further check of 92 Dumbarton Oaks pages
+and 17 Greek hagiography files rejected all broadened hits as incidental
+letter sequences across word boundaries.
+
+Most useful additional evidence
+-------------------------------
+The decisive evidence would be an independent reading from a well-lit
+section such as V01, ideally from a different exposure or multispectral
+bands of this same folio. A candidate would need to predict a separately
+read line or fragment. Further corpus widening with the same two
+uncertain clues increases the number of coincidences.
+
+Follow-up stop point, November 27, 2026
+---------------------------------------
+Checked the linked alternate Ktiv viewer, the Friedberg and Dicta
+catalogue leads, and bibliographic routes to the 2012 appendix and
+2016 reprint. The original RGB pair remains the only independently
+usable image source verified for this investigation. We located the
+publication reproductions bibliographically, with their source pixels
+unavailable from the accessible versions.
+
+On the strongest verso mark, the proposed round letter's center was
+closed under only 1 of 66 correlated RGB processing settings. A nearby
+fold closed under 3, and a visibly closed letter-form control in the
+later writing under 31. This is an image consistency check rather
+than a statistical sample. Individual ink strokes remain visible,
+without a stable letter reading.
+
+Real Greek manuscript witnesses verified the two tentative catalogue
+phrases in Iamblichus and 4 Maccabees, and documented variants and line
+spacing. Twelve candidate-specific strings outside the two original
+clues were saved as predictions. The target supplied no independent
+run to test them. Use a genuinely different exposure or an archival
+edition plate that adds actual stroke information to reopen; ideally
+read an ordered group outside the catalogue clues and a second held
+back group. The present RGB pass has reached diminishing returns.
+
+See blind_read/ALTERNATE_SCANS.txt and corpus/FOLLOWUP.txt.

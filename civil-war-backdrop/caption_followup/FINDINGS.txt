@@ -1,0 +1,88 @@
+
+PAGE 32 OF MILITARY IMAGES
+Civil War backdrop research | November 27, 2026
+
+Exact source
+------------
+The Library of Congress records that its unidentified Zouave tintype (LCCN
+2010650353; AMB/TIN no. 2373; ppmsca.27235) appears on page 32 of the
+January–February 1999 issue of Military Images, volume 20, number 4.
+https://www.loc.gov/pictures/item/2010650353/
+
+JSTOR identifies the article containing the image as “Best of Show,” pp. 28–41.
+The issue's stable identifier is i40167582 and the article identifier is 44033601.
+Page 32 is the fifth consecutively numbered page of that article.
+https://www.jstor.org/stable/i40167582
+https://www.jstor.org/stable/44033601?seq=5
+
+The publisher's issue finding aid describes the gallery as a selection of 58
+photographs from the 1998 Gettysburg Show. Its description lists a 33rd New
+Jersey Infantry Zouave among the photographs. It gives no individual page for
+that description. The resemblance of the category "Zouave" alone does not
+establish that this is the Library's tintype.
+https://militaryimagesmagazine.com/2017/11/11/finding-aid-january-february-1999/
+
+What the publisher’s portrait index adds
+----------------------------------------
+The public index contains 9,303 listed portraits in the three exported tabs
+(6,706 USA, 1,910 CSA, 687 non-military) on this retrieval. Its welcome page
+advertises 9,305, so quoted totals here pertain to the exported records. Of the
+37 records coded 20-04 (24 USA, 12 CSA, 1 non-military), zero are on page 32. All
+three exports link to the same JSTOR issue. The index covers identified people,
+and does not provide captions or scans. A missing name in this index is
+compatible with a caption giving a regiment or collector without naming the
+sitter. The Kenosha Civil War Museum image index also did not yield a page-32
+record in the indexed scan.
+
+check_portrait_index.py reproduces the public index query. index-check.json
+records the screened issue entries and hyperlinks.
+https://docs.google.com/spreadsheets/d/1rOzMzEc2A6nCJc_4ATWOhpkkQE-gsAnjHHMRJTQrLX8/edit?usp=sharing
+https://museums.kenosha.org/wp-content/uploads/2024/03/Military-Images.index_.pdf
+
+Independent unit context
+------------------------
+The New Jersey Quartermaster General's 1863 report documents distinct issue of
+Zouave clothing to the 33rd, including forage caps, uniform jackets, vests, and
+trousers. Pages 3–4 place most of the regiment at Newark and companies F and G
+at Hudson City. Pages 71–72 and 76 record clothing issues and later shipments.
+These are authentic recruiting and supply locations but provide no link from
+the target portrait to the regiment or either town. Images associated with the
+33rd show its distinctive jacket and military cap. The Library describes the
+target as wearing a Zouave fez and a New York buckle; those clues preserve the
+need for a caption tied to this exact original rather than an assumed unit.
+https://dspace.njstatelib.org/server/api/core/bitstreams/f80661d8-41e2-464a-85d0-102128da5531/content
+https://sparedshared22.wordpress.com/2022/04/06/theodore-runyon-cadmus-33rd-new-jersey-infantry/
+https://palmettoriflemen.org/ZouaveArchive/Federal/NewJersey_33rdInfantryRegiment.html
+
+Original caption access
+-----------------------
+JSTOR issued a client verification challenge to the direct article request.
+The web index supplied metadata rather than page 32. The browser check could
+not continue because URL-policy enforcement is unavailable in the active
+Windows browser. Internet Archive’s identifiable serial collection has a
+1984–89 cumulative index and no 1999 issue in its search results. The public
+HathiTrust volume index returned no holdings for ISSNs 1040-4961 and 0193-9866.
+The publisher's own premium portal covers issues from 2015 forward.
+
+The most direct authorized route is the article through a subscribing library
+or a page request by interlibrary loan. A personal JSTOR account can read some
+non-open articles if the article displays the eligible “Read online” option;
+availability of this specific article under that program was not established.
+A 2009 ProQuest holdings list reports full-text coverage beginning July 1998
+under journal code MIIM, without promising page images. This is a secondary
+library lookup for the caption, not verified current availability.
+
+Page request citation
+Military Images, ISSN 1040-4961, v.20 no.4 (Jan.–Feb. 1999), “Best of Show,”
+pp.28–41, specifically p.32 and the image captions on that page. JSTOR 44033601.
+Compare by photograph against ppmsca.27235 before reading a name or regiment
+from the magazine into the Library of Congress record.
+
+https://support.jstor.org/hc/en-us/articles/360000585347-How-to-Use-Your-Free-Reads-with-a-Personal-Account
+https://archive.org/details/pub_military-images
+https://www.maine.gov/msl/services/borrow.shtml
+https://www.somerset.lib.nj.us/PDFs/ProQuest.pdf
+
+No photographer, studio, collector, or unit attribution for the specific
+Library plate was verified in this pass.
+

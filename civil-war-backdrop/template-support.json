@@ -1,0 +1,251 @@
+{
+  "processed": 6,
+  "ranked": [
+    {
+      "image": "support\\target-LC-Zouave.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.8317313194274902,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            270,
+            101,
+            95,
+            187
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.3224901854991913,
+          "scale": 0.9,
+          "mirrored": false,
+          "rectangle": [
+            281,
+            85,
+            108,
+            234
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.5834450721740723,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            283,
+            103,
+            88,
+            151
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "support\\cwtt133.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17827530205249786,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            252,
+            173,
+            50,
+            99
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "boy": {
+          "score": 0.1965540647506714,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            67,
+            328,
+            34,
+            73
+          ],
+          "resize_factor": 0.444624090541633
+        },
+        "cyrus": {
+          "score": 0.29355624318122864,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            56,
+            249,
+            56,
+            96
+          ],
+          "resize_factor": 0.444624090541633
+        }
+      }
+    },
+    {
+      "image": "support\\dealer-lookalikes.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17381392419338226,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            146,
+            45,
+            63,
+            123
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "boy": {
+          "score": 0.2104484587907791,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            161,
+            33,
+            34,
+            73
+          ],
+          "resize_factor": 0.4583333333333333
+        },
+        "cyrus": {
+          "score": 0.2599049508571625,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            269,
+            27,
+            56,
+            96
+          ],
+          "resize_factor": 0.4583333333333333
+        }
+      }
+    },
+    {
+      "image": "support\\cwtt133a.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17069710791110992,
+          "scale": 0.35,
+          "mirrored": true,
+          "rectangle": [
+            80,
+            248,
+            63,
+            123
+          ],
+          "resize_factor": 0.4032258064516129
+        },
+        "boy": {
+          "score": 0.19616053998470306,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            287,
+            246,
+            34,
+            73
+          ],
+          "resize_factor": 0.4032258064516129
+        },
+        "cyrus": {
+          "score": 0.25537580251693726,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            108,
+            290,
+            56,
+            96
+          ],
+          "resize_factor": 0.4032258064516129
+        }
+      }
+    },
+    {
+      "image": "support\\lehr-156.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.17531228065490723,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            6,
+            88,
+            50,
+            99
+          ],
+          "resize_factor": 0.275
+        },
+        "boy": {
+          "score": 0.20414495468139648,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            222,
+            129,
+            34,
+            73
+          ],
+          "resize_factor": 0.275
+        },
+        "cyrus": {
+          "score": 0.2355508655309677,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            129,
+            448,
+            56,
+            96
+          ],
+          "resize_factor": 0.275
+        }
+      }
+    },
+    {
+      "image": "support\\camp-michigan-27248.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1860109567642212,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            125,
+            355,
+            50,
+            99
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.22366195917129517,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            230,
+            163,
+            42,
+            91
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.2211824208498001,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            122,
+            331,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    }
+  ]
+}

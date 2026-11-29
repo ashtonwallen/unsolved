@@ -1,0 +1,45 @@
+{
+  "hitTime": 191,
+  "totalHits": 1,
+  "textQuery": "\"Tacianu\"",
+  "id": {
+    "acronym": "nwg",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-09-24"
+    }
+  },
+  "totalHitsInSnippets": 1,
+  "snippetPages": [
+    {
+      "page": 6,
+      "pageLabel": "6",
+      "openURL": "http://data.onb.ac.at/ANNO/nwg18890924?query=%22Tacianu%22&ref=anno-search&seite=6",
+      "snippets": [
+        {
+          "page": 6,
+          "pageLabel": "6",
+          "text": "...Mittwoch tritt in demselben Lokale die Singspiclhalle<br/>Kriebanrn und Nowak mit dem Damen-Jmitator <span class=\"snp_txt_hl\">Tacianu</span><br/>auf. &mdash; Hotel N a b l's Kalharinensaal, l. Bezirk, Fleisch&shy;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_nwg18890924/image/00000006.jpg?hash=5af078d39f168178542c8409b0bec13c59557c6cc26119236e3808fe2e928319329f9ab8be9a5ac9e0a4a1d67fd9&iiif=/ANNO_nwg18890924/00000006.jpg/383,1815,921,149/368,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/nwg18890924?query=%22Tacianu%22&ref=anno-search&seite=6",
+          "imageWidth": 3157,
+          "imageHeight": 4763,
+          "area": {
+            "left": 153,
+            "top": 726,
+            "right": 521,
+            "bottom": 785
+          },
+          "highlights": [
+            {
+              "left": 313,
+              "top": 23,
+              "right": 359,
+              "bottom": 34
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

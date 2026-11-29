@@ -1,0 +1,75 @@
+{
+  "hitTime": 483,
+  "totalHits": 2,
+  "textQuery": "\"Zirkus\"",
+  "id": {
+    "acronym": "pel",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-28"
+    }
+  },
+  "totalHitsInSnippets": 2,
+  "snippetPages": [
+    {
+      "page": 2,
+      "pageLabel": "2",
+      "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Zirkus%22&ref=anno-search&seite=2",
+      "snippets": [
+        {
+          "page": 2,
+          "pageLabel": "2",
+          "text": "...mehreren Tausend Menschen. Tausende von Personen, die nicht<br/>mehr Platz fanden, umstehen den <span class=\"snp_txt_hl\">Zirkus</span> unter endlosen<br/>Rufen auf Boulanger. Kavallerie mu&szlig;te mehrmals ein&shy;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_pel18890828/image/00000002.jp2?hash=5af078d69f1680792424f608b5bec13c59557c6cc26519236e6d08fe2e928319329f9ab8be9a5ac9e0a4544c2774&iiif=/ANNO_pel18890828/00000002.jpg/3558,6182,1098,184/439,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Zirkus%22&ref=anno-search&seite=2",
+          "imageWidth": 4852,
+          "imageHeight": 6636,
+          "area": {
+            "left": 1423,
+            "top": 2472,
+            "right": 1862,
+            "bottom": 2546
+          },
+          "highlights": [
+            {
+              "left": 278,
+              "top": 28,
+              "right": 322,
+              "bottom": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "pageLabel": "7",
+      "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Zirkus%22&ref=anno-search&seite=7",
+      "snippets": [
+        {
+          "page": 7,
+          "pageLabel": "7",
+          "text": "...der Kavallerie-Kaserne f&auml;hrt, von wo aus er sich in den Thiergarten<br/>und <span class=\"snp_txt_hl\">Zirkus</span> begibt. Die Abreise erfolgt heute Abends 8 Uhr mit der<br/>ungarischen Staatsbahn. In Woloichiska wartet ein Separatzug,...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_pel18890828/image/00000007.jp2?hash=5af078d69f1680792424f608b5bec13c59557c6cc26019236e6d08fe2e928319329f9ab8be9a5ac9e0a4aae7f9d3&iiif=/ANNO_pel18890828/00000007.jpg/3585,3391,1099,169/439,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Zirkus%22&ref=anno-search&seite=7",
+          "imageWidth": 4852,
+          "imageHeight": 6632,
+          "area": {
+            "left": 1434,
+            "top": 1356,
+            "right": 1873,
+            "bottom": 1424
+          },
+          "highlights": [
+            {
+              "left": 36,
+              "top": 26,
+              "right": 74,
+              "bottom": 39
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

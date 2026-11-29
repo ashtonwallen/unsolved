@@ -1,0 +1,251 @@
+{
+  "processed": 6,
+  "ranked": [
+    {
+      "image": "sources\\cyrus.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.23625437915325165,
+          "scale": 0.63,
+          "mirrored": false,
+          "rectangle": [
+            265,
+            109,
+            113,
+            222
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.4457399547100067,
+          "scale": 1.08,
+          "mirrored": false,
+          "rectangle": [
+            276,
+            91,
+            130,
+            281
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.9255284667015076,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            280,
+            111,
+            106,
+            182
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "sources\\zouave.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.8317313194274902,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            270,
+            101,
+            95,
+            187
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.3224901854991913,
+          "scale": 0.9,
+          "mirrored": false,
+          "rectangle": [
+            281,
+            85,
+            108,
+            234
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.5834450721740723,
+          "scale": 0.44,
+          "mirrored": false,
+          "rectangle": [
+            283,
+            103,
+            88,
+            151
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "sources\\boy.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.2858261168003082,
+          "scale": 0.35,
+          "mirrored": false,
+          "rectangle": [
+            415,
+            58,
+            63,
+            123
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.8164035677909851,
+          "scale": 0.53,
+          "mirrored": false,
+          "rectangle": [
+            425,
+            52,
+            64,
+            138
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.5743748545646667,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            424,
+            60,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "sources\\cyrus-note.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1975991576910019,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            385,
+            37,
+            50,
+            99
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.19551575183868408,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            83,
+            227,
+            34,
+            73
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.24397645890712738,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            123,
+            34,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "sources\\two-soldiers-37125.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.1562841385602951,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            288,
+            101,
+            50,
+            99
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.19969427585601807,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            135,
+            202,
+            34,
+            73
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.21648858487606049,
+          "scale": 0.28,
+          "mirrored": true,
+          "rectangle": [
+            492,
+            54,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    },
+    {
+      "image": "sources\\two-soldiers-37138.jpg",
+      "scores": {
+        "zouave": {
+          "score": 0.18163038790225983,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            411,
+            224,
+            50,
+            99
+          ],
+          "resize_factor": 0.537109375
+        },
+        "boy": {
+          "score": 0.1703055202960968,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            141,
+            266,
+            34,
+            73
+          ],
+          "resize_factor": 0.537109375
+        },
+        "cyrus": {
+          "score": 0.2094862312078476,
+          "scale": 0.28,
+          "mirrored": false,
+          "rectangle": [
+            476,
+            193,
+            56,
+            96
+          ],
+          "resize_factor": 0.537109375
+        }
+      }
+    }
+  ]
+}

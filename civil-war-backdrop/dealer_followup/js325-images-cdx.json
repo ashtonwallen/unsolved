@@ -1,0 +1,37 @@
+[
+  [
+    "timestamp",
+    "original",
+    "statuscode",
+    "mimetype",
+    "digest"
+  ],
+  [
+    "20060909104405",
+    "http://www.sharpsburg-arsenal.com:80/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "200",
+    "text/html",
+    "BYRTO5L3I3LIVSOWLJBUZFNEOWRTZ5WG"
+  ],
+  [
+    "20061102082325",
+    "http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "200",
+    "text/html",
+    "54HYFP3TFLSFGIV2PJELDDH23JPID74I"
+  ],
+  [
+    "20080517041035",
+    "http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "200",
+    "text/html",
+    "YYPCIIFBOYE2CJPIVN47TNY6LZTKAJTM"
+  ],
+  [
+    "20071107030236",
+    "http://www.sharpsburg-arsenal.com/Images/JS325__1.jpg",
+    "200",
+    "image/jpeg",
+    "WJ4TLCLJ4CBMPGRYQ3U24LADLYZV7CV6"
+  ]
+]

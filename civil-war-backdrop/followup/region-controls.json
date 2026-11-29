@@ -1,0 +1,2551 @@
+{
+  "processed": 16,
+  "rankings": {
+    "arch": [
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.6824657320976257,
+        "xy": [
+          88,
+          225
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.6824657320976257,
+        "xy": [
+          88,
+          225
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.5710176229476929,
+        "xy": [
+          176,
+          262
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.569670557975769,
+        "xy": [
+          182,
+          257
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.5585008263587952,
+        "xy": [
+          174,
+          357
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.5516529679298401,
+        "xy": [
+          289,
+          139
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.5253905653953552,
+        "xy": [
+          135,
+          440
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.5163441896438599,
+        "xy": [
+          345,
+          136
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.4990537762641907,
+        "xy": [
+          26,
+          317
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.49550580978393555,
+        "xy": [
+          13,
+          154
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.494342178106308,
+        "xy": [
+          266,
+          124
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.47111010551452637,
+        "xy": [
+          350,
+          78
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.46044251322746277,
+        "xy": [
+          345,
+          210
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.4595278799533844,
+        "xy": [
+          357,
+          159
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.44821786880493164,
+        "xy": [
+          293,
+          97
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.4258052706718445,
+        "xy": [
+          338,
+          100
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "flag": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.751583993434906,
+        "xy": [
+          378,
+          54
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.6261357665061951,
+        "xy": [
+          259,
+          94
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.6261357665061951,
+        "xy": [
+          259,
+          94
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.5394940972328186,
+        "xy": [
+          256,
+          98
+        ],
+        "scale": 0.62,
+        "mirrored": false
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.36555448174476624,
+        "xy": [
+          251,
+          176
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.3605656921863556,
+        "xy": [
+          351,
+          181
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.3497496545314789,
+        "xy": [
+          61,
+          136
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.34972602128982544,
+        "xy": [
+          184,
+          175
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.34484338760375977,
+        "xy": [
+          244,
+          381
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.3428516387939453,
+        "xy": [
+          143,
+          214
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.34160736203193665,
+        "xy": [
+          350,
+          178
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.3412739634513855,
+        "xy": [
+          196,
+          251
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.33918413519859314,
+        "xy": [
+          102,
+          293
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.3274197578430176,
+        "xy": [
+          141,
+          321
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.3143083155155182,
+        "xy": [
+          158,
+          240
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.30718517303466797,
+        "xy": [
+          257,
+          310
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "tent": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.7132233381271362,
+        "xy": [
+          376,
+          93
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.6849667429924011,
+        "xy": [
+          257,
+          158
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.6849667429924011,
+        "xy": [
+          257,
+          158
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.4672766625881195,
+        "xy": [
+          311,
+          234
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.41898831725120544,
+        "xy": [
+          332,
+          163
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.4045718014240265,
+        "xy": [
+          192,
+          252
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.38862308859825134,
+        "xy": [
+          86,
+          294
+        ],
+        "scale": 0.3,
+        "mirrored": true
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.38520148396492004,
+        "xy": [
+          216,
+          59
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.3819543719291687,
+        "xy": [
+          102,
+          338
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.3775726556777954,
+        "xy": [
+          44,
+          212
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.36950406432151794,
+        "xy": [
+          310,
+          195
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.35840538144111633,
+        "xy": [
+          51,
+          74
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.3573850393295288,
+        "xy": [
+          158,
+          219
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.3564210534095764,
+        "xy": [
+          291,
+          89
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.3496134877204895,
+        "xy": [
+          355,
+          33
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.3407416343688965,
+        "xy": [
+          264,
+          116
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "cannon": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.5070315599441528,
+        "xy": [
+          377,
+          173
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.4216189384460449,
+        "xy": [
+          266,
+          283
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.4216189384460449,
+        "xy": [
+          266,
+          283
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.3375173509120941,
+        "xy": [
+          2,
+          75
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.33337655663490295,
+        "xy": [
+          351,
+          1
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.3230460286140442,
+        "xy": [
+          111,
+          215
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.3188987076282501,
+        "xy": [
+          184,
+          132
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.3094339966773987,
+        "xy": [
+          257,
+          295
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.3070387840270996,
+        "xy": [
+          238,
+          179
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.3053051829338074,
+        "xy": [
+          221,
+          100
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.30123651027679443,
+        "xy": [
+          197,
+          137
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.30014869570732117,
+        "xy": [
+          61,
+          375
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.2979712188243866,
+        "xy": [
+          201,
+          146
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.2972091734409332,
+        "xy": [
+          190,
+          191
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.2923741638660431,
+        "xy": [
+          362,
+          61
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.28763362765312195,
+        "xy": [
+          229,
+          1
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "flag+tent": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.7132233381271362,
+        "xy": [
+          378,
+          54
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.4946894347667694,
+        "xy": [
+          258,
+          94
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.4946894347667694,
+        "xy": [
+          258,
+          94
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.34812575578689575,
+        "xy": [
+          121,
+          101
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.31837955117225647,
+        "xy": [
+          38,
+          145
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.3020046055316925,
+        "xy": [
+          136,
+          151
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.2857721447944641,
+        "xy": [
+          238,
+          244
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.26145219802856445,
+        "xy": [
+          185,
+          336
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.26009508967399597,
+        "xy": [
+          255,
+          143
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.25115811824798584,
+        "xy": [
+          330,
+          134
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.2478151172399521,
+        "xy": [
+          245,
+          86
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.247166708111763,
+        "xy": [
+          427,
+          30
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.24241481721401215,
+        "xy": [
+          74,
+          74
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.24143721163272858,
+        "xy": [
+          117,
+          149
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.23556390404701233,
+        "xy": [
+          390,
+          32
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.22319965064525604,
+        "xy": [
+          8,
+          32
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "arch+tent": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.5293946862220764,
+        "xy": [
+          289,
+          139
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.42899832129478455,
+        "xy": [
+          89,
+          224
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.42899832129478455,
+        "xy": [
+          89,
+          224
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.3583208918571472,
+        "xy": [
+          128,
+          269
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.35707712173461914,
+        "xy": [
+          337,
+          267
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.35464605689048767,
+        "xy": [
+          133,
+          90
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.3320774435997009,
+        "xy": [
+          215,
+          108
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.32647058367729187,
+        "xy": [
+          265,
+          109
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.3233553469181061,
+        "xy": [
+          358,
+          235
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.32330355048179626,
+        "xy": [
+          107,
+          280
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.3155365586280823,
+        "xy": [
+          12,
+          369
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.30665943026542664,
+        "xy": [
+          189,
+          335
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.2936696708202362,
+        "xy": [
+          230,
+          114
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.28328782320022583,
+        "xy": [
+          279,
+          98
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.2827579379081726,
+        "xy": [
+          371,
+          158
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.2757018804550171,
+        "xy": [
+          266,
+          192
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "arch+cannon": [
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.30014869570732117,
+        "xy": [
+          157,
+          348
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.2988615930080414,
+        "xy": [
+          90,
+          225
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.2988615930080414,
+        "xy": [
+          90,
+          225
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.2926430404186249,
+        "xy": [
+          288,
+          141
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.27754849195480347,
+        "xy": [
+          302,
+          257
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.27376386523246765,
+        "xy": [
+          57,
+          295
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.271648108959198,
+        "xy": [
+          314,
+          46
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.267744243144989,
+        "xy": [
+          197,
+          229
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.26665833592414856,
+        "xy": [
+          83,
+          275
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.26124101877212524,
+        "xy": [
+          221,
+          163
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.25543662905693054,
+        "xy": [
+          214,
+          107
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.2548929750919342,
+        "xy": [
+          115,
+          151
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.2530536949634552,
+        "xy": [
+          54,
+          199
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.24714511632919312,
+        "xy": [
+          328,
+          210
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.2354011833667755,
+        "xy": [
+          326,
+          124
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.22970812022686005,
+        "xy": [
+          334,
+          88
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "tent+cannon": [
+      {
+        "image": "sources\\boy.jpg",
+        "score": 0.5070315599441528,
+        "xy": [
+          376,
+          91
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\zouave.jpg",
+        "score": 0.4216189384460449,
+        "xy": [
+          256,
+          159
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\target-LC-Zouave.jpg",
+        "score": 0.4216189384460449,
+        "xy": [
+          256,
+          159
+        ],
+        "scale": 0.44,
+        "mirrored": false
+      },
+      {
+        "image": "support\\lehr-156.jpg",
+        "score": 0.2972091734409332,
+        "xy": [
+          204,
+          129
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133.jpg",
+        "score": 0.27146461606025696,
+        "xy": [
+          88,
+          207
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\dealer-lookalikes.jpg",
+        "score": 0.25543662905693054,
+        "xy": [
+          125,
+          73
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\lehr-four-way.jpg",
+        "score": 0.25214698910713196,
+        "xy": [
+          367,
+          102
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\camp-michigan-27248.jpg",
+        "score": 0.240371972322464,
+        "xy": [
+          201,
+          196
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\icp-sword.jpg",
+        "score": 0.23820622265338898,
+        "xy": [
+          80,
+          337
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\cwtt133a.jpg",
+        "score": 0.23575349152088165,
+        "xy": [
+          307,
+          213
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "sources\\two-soldiers-37125.jpg",
+        "score": 0.23533904552459717,
+        "xy": [
+          344,
+          201
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "support\\other-archives-review.jpg",
+        "score": 0.23490439355373383,
+        "xy": [
+          371,
+          35
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\cyrus.jpg",
+        "score": 0.23164856433868408,
+        "xy": [
+          293,
+          183
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\loc-price.jpg",
+        "score": 0.23089560866355896,
+        "xy": [
+          83,
+          256
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "sources\\two-soldiers-37138.jpg",
+        "score": 0.22096382081508636,
+        "xy": [
+          170,
+          81
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "support\\icp-seated.jpg",
+        "score": 0.2158598005771637,
+        "xy": [
+          371,
+          261
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ]
+  },
+  "rows": [
+    {
+      "image": "sources\\boy.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5516529679298401,
+          "xy": [
+            289,
+            139
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.751583993434906,
+          "xy": [
+            378,
+            54
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.7132233381271362,
+          "xy": [
+            376,
+            93
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.5070315599441528,
+          "xy": [
+            377,
+            173
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.7132233381271362,
+          "xy": [
+            378,
+            54
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.5293946862220764,
+          "xy": [
+            289,
+            139
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2926430404186249,
+          "xy": [
+            288,
+            141
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.5070315599441528,
+          "xy": [
+            376,
+            91
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "sources\\cyrus.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5585008263587952,
+          "xy": [
+            174,
+            357
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.5394940972328186,
+          "xy": [
+            256,
+            98
+          ],
+          "scale": 0.62,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.4672766625881195,
+          "xy": [
+            311,
+            234
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.3094339966773987,
+          "xy": [
+            257,
+            295
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.26009508967399597,
+          "xy": [
+            255,
+            143
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.30665943026542664,
+          "xy": [
+            189,
+            335
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.27754849195480347,
+          "xy": [
+            302,
+            257
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.23164856433868408,
+          "xy": [
+            293,
+            183
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "sources\\two-soldiers-37125.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.494342178106308,
+          "xy": [
+            266,
+            124
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.3274197578430176,
+          "xy": [
+            141,
+            321
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3407416343688965,
+          "xy": [
+            264,
+            116
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.3188987076282501,
+          "xy": [
+            184,
+            132
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.24143721163272858,
+          "xy": [
+            117,
+            149
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.32330355048179626,
+          "xy": [
+            107,
+            280
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.2548929750919342,
+          "xy": [
+            115,
+            151
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.23533904552459717,
+          "xy": [
+            344,
+            201
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "sources\\two-soldiers-37138.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4258052706718445,
+          "xy": [
+            338,
+            100
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3428516387939453,
+          "xy": [
+            143,
+            214
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.41898831725120544,
+          "xy": [
+            332,
+            163
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.3230460286140442,
+          "xy": [
+            111,
+            215
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.25115811824798584,
+          "xy": [
+            330,
+            134
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.2757018804550171,
+          "xy": [
+            266,
+            192
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2354011833667755,
+          "xy": [
+            326,
+            124
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.22096382081508636,
+          "xy": [
+            170,
+            81
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "sources\\zouave.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.6824657320976257,
+          "xy": [
+            88,
+            225
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.6261357665061951,
+          "xy": [
+            259,
+            94
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.6849667429924011,
+          "xy": [
+            257,
+            158
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.4216189384460449,
+          "xy": [
+            266,
+            283
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.4946894347667694,
+          "xy": [
+            258,
+            94
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.42899832129478455,
+          "xy": [
+            89,
+            224
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2988615930080414,
+          "xy": [
+            90,
+            225
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.4216189384460449,
+          "xy": [
+            256,
+            159
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "support\\camp-michigan-27248.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.49550580978393555,
+          "xy": [
+            13,
+            154
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.33918413519859314,
+          "xy": [
+            102,
+            293
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3819543719291687,
+          "xy": [
+            102,
+            338
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.3375173509120941,
+          "xy": [
+            2,
+            75
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.2478151172399521,
+          "xy": [
+            245,
+            86
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.3155365586280823,
+          "xy": [
+            12,
+            369
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.267744243144989,
+          "xy": [
+            197,
+            229
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.240371972322464,
+          "xy": [
+            201,
+            196
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "support\\cwtt133.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5710176229476929,
+          "xy": [
+            176,
+            262
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3497496545314789,
+          "xy": [
+            61,
+            136
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3775726556777954,
+          "xy": [
+            44,
+            212
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.30123651027679443,
+          "xy": [
+            197,
+            137
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.34812575578689575,
+          "xy": [
+            121,
+            101
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.35707712173461914,
+          "xy": [
+            337,
+            267
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.27376386523246765,
+          "xy": [
+            57,
+            295
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.27146461606025696,
+          "xy": [
+            88,
+            207
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.3880355699272433
+    },
+    {
+      "image": "support\\cwtt133a.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.569670557975769,
+          "xy": [
+            182,
+            257
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.30718517303466797,
+          "xy": [
+            257,
+            310
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.38862308859825134,
+          "xy": [
+            86,
+            294
+          ],
+          "scale": 0.3,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.2979712188243866,
+          "xy": [
+            201,
+            146
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.3020046055316925,
+          "xy": [
+            136,
+            151
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.3583208918571472,
+          "xy": [
+            128,
+            269
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.26665833592414856,
+          "xy": [
+            83,
+            275
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.23575349152088165,
+          "xy": [
+            307,
+            213
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.3519061583577713
+    },
+    {
+      "image": "support\\dealer-lookalikes.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4595278799533844,
+          "xy": [
+            357,
+            159
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3605656921863556,
+          "xy": [
+            351,
+            181
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.3564210534095764,
+          "xy": [
+            291,
+            89
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.28763362765312195,
+          "xy": [
+            229,
+            1
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.23556390404701233,
+          "xy": [
+            390,
+            32
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.3320774435997009,
+          "xy": [
+            215,
+            108
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.25543662905693054,
+          "xy": [
+            214,
+            107
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.25543662905693054,
+          "xy": [
+            125,
+            73
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.4
+    },
+    {
+      "image": "support\\icp-seated.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.47111010551452637,
+          "xy": [
+            350,
+            78
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.34972602128982544,
+          "xy": [
+            184,
+            175
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.36950406432151794,
+          "xy": [
+            310,
+            195
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.3053051829338074,
+          "xy": [
+            221,
+            100
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.31837955117225647,
+          "xy": [
+            38,
+            145
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.3233553469181061,
+          "xy": [
+            358,
+            235
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.2530536949634552,
+          "xy": [
+            54,
+            199
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.2158598005771637,
+          "xy": [
+            371,
+            261
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.6857142857142857
+    },
+    {
+      "image": "support\\icp-sword.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.46044251322746277,
+          "xy": [
+            345,
+            210
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.3143083155155182,
+          "xy": [
+            158,
+            240
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.3573850393295288,
+          "xy": [
+            158,
+            219
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.3070387840270996,
+          "xy": [
+            238,
+            179
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.22319965064525604,
+          "xy": [
+            8,
+            32
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.28328782320022583,
+          "xy": [
+            279,
+            98
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.24714511632919312,
+          "xy": [
+            328,
+            210
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.23820622265338898,
+          "xy": [
+            80,
+            337
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.6857142857142857
+    },
+    {
+      "image": "support\\lehr-156.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5253905653953552,
+          "xy": [
+            135,
+            440
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3412739634513855,
+          "xy": [
+            196,
+            251
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.4045718014240265,
+          "xy": [
+            192,
+            252
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.2972091734409332,
+          "xy": [
+            190,
+            191
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.26145219802856445,
+          "xy": [
+            185,
+            336
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.32647058367729187,
+          "xy": [
+            265,
+            109
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.26124101877212524,
+          "xy": [
+            221,
+            163
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.2972091734409332,
+          "xy": [
+            204,
+            129
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.24
+    },
+    {
+      "image": "support\\lehr-four-way.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.44821786880493164,
+          "xy": [
+            293,
+            97
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.34160736203193665,
+          "xy": [
+            350,
+            178
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.35840538144111633,
+          "xy": [
+            51,
+            74
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.33337655663490295,
+          "xy": [
+            351,
+            1
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.247166708111763,
+          "xy": [
+            427,
+            30
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.2936696708202362,
+          "xy": [
+            230,
+            114
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.22970812022686005,
+          "xy": [
+            334,
+            88
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.25214698910713196,
+          "xy": [
+            367,
+            102
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.3333333333333333
+    },
+    {
+      "image": "support\\loc-price.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4990537762641907,
+          "xy": [
+            26,
+            317
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.34484338760375977,
+          "xy": [
+            244,
+            381
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.38520148396492004,
+          "xy": [
+            216,
+            59
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.30014869570732117,
+          "xy": [
+            61,
+            375
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.2857721447944641,
+          "xy": [
+            238,
+            244
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.35464605689048767,
+          "xy": [
+            133,
+            90
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.30014869570732117,
+          "xy": [
+            157,
+            348
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.23089560866355896,
+          "xy": [
+            83,
+            256
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    },
+    {
+      "image": "support\\other-archives-review.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5163441896438599,
+          "xy": [
+            345,
+            136
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.36555448174476624,
+          "xy": [
+            251,
+            176
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3496134877204895,
+          "xy": [
+            355,
+            33
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.2923741638660431,
+          "xy": [
+            362,
+            61
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.24241481721401215,
+          "xy": [
+            74,
+            74
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.2827579379081726,
+          "xy": [
+            371,
+            158
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.271648108959198,
+          "xy": [
+            314,
+            46
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.23490439355373383,
+          "xy": [
+            371,
+            35
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        }
+      },
+      "factor": 0.4
+    },
+    {
+      "image": "support\\target-LC-Zouave.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.6824657320976257,
+          "xy": [
+            88,
+            225
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.6261357665061951,
+          "xy": [
+            259,
+            94
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.6849667429924011,
+          "xy": [
+            257,
+            158
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.4216189384460449,
+          "xy": [
+            266,
+            283
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.4946894347667694,
+          "xy": [
+            258,
+            94
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.42899832129478455,
+          "xy": [
+            89,
+            224
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2988615930080414,
+          "xy": [
+            90,
+            225
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.4216189384460449,
+          "xy": [
+            256,
+            159
+          ],
+          "scale": 0.44,
+          "mirrored": false
+        }
+      },
+      "factor": 0.46875
+    }
+  ]
+}

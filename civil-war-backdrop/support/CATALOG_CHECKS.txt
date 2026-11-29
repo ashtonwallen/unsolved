@@ -1,0 +1,56 @@
+Civil War backdrop: additional catalog checks
+2026-11-27
+
+Near-match: Michael Lehr, January 25, 2025, lot 156.
+https://auction.michaellehrantiques.com/online-auctions/michael-lehr-antiques/tintype-of-armed-civil-war-soldier-with-camp-backdrop-6971340
+https://s1.img.bidsquare.com/item/xl/2900/29001404.jpeg
+
+The uncased portrait has a painted tent, cannon, trees and arched bridge.
+Its composition draws attention to the similarity with the three LoC
+portraits, especially after reflection. Comparing the details in that
+orientation shows distinct placement of the muzzle relative to the
+wheel, tent folds and tree silhouettes. The independent masked comparison
+scored lot 156 0.2356, below the known same-canvas pairs. Reject this as an
+exact match. See lehr-four-way.jpg and lehr-contrast-review.png.
+
+Other views examined
+--------------------
+Jeffrey Kraus catalog CWTT133: two views of the same unidentified soldier
+on a different canvas, with one dominant tent and cannonball pile.
+https://antiquephotographics.com/tintypes/soldiers-tintypes/
+
+William and Philip Letsinger, LoC ppmsca.27248, with catalogued Camp
+Michigan backdrop: the visible foreground fence and flag differ from
+the target scene. This is a useful negative comparison for the Camp
+Michigan article listed in the same issue as the Zouave.
+https://www.loc.gov/item/2010650365/
+
+Two anonymous ICP tintypes (2007.14.7 and 2007.14.6) have a closely
+matching separate backdrop, with a row of small peaked tents beneath a
+distant ridge. It is visually different from the target. Adrian D.
+Price's carte de visite, LoC ppmsca.57087, uses an arched bridge in a
+simpler landscape with a column prop. It too differs from the target.
+See other-archives-review.jpg.
+https://www.icp.org/browse/archive/collections/america-and-the-tintype-september-19-2008-january-14-2009
+https://www.loc.gov/item/2018653901/
+
+1999 publication lead
+---------------------
+LoC cites Military Images, vol. XX no. 4, January/February 1999, p. 32 for
+ppmsca.27235. The publisher describes a 58-image gallery on pp.28–41
+that includes a Zouave from the 33rd New Jersey. The finding aid does not
+tie that mention to p.32 and I did not verify the original page. The LoC
+item describes a fez and a New York buckle; the 33rd's documented
+regimental headgear was a Chasseur-pattern cap. This is an additional
+reason not to infer the unit from the finding aid. The p.32 caption
+could establish provenance even if the New Jersey entry is a different
+portrait.
+https://www.loc.gov/item/2010650353/
+https://militaryimagesmagazine.com/2017/11/11/finding-aid-january-february-1999/
+https://palmettoriflemen.org/ZouaveArchive/Federal/NewJersey_33rdInfantryRegiment.html
+
+A follow-up if the 33rd is independently indicated: the New Jersey
+Historical Society lists the G.W. Mindil Civil War Album, MG 1364 PA 51,
+132 cartes de visite, including known portraits of officers and men of
+the regiment. The finding aid does not furnish digital images.
+https://jerseyhistory.org/manuscript-group-manuscript-group-1364-photograph-albums-collection-1860-1920s/

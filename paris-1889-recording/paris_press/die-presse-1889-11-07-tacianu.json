@@ -1,0 +1,45 @@
+{
+  "hitTime": 135,
+  "totalHits": 1,
+  "textQuery": "\"Tacianu\"",
+  "id": {
+    "acronym": "apr",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-11-07"
+    }
+  },
+  "totalHitsInSnippets": 1,
+  "snippetPages": [
+    {
+      "page": 10,
+      "pageLabel": "10",
+      "openURL": "http://data.onb.ac.at/ANNO/apr18891107?query=%22Tacianu%22&ref=anno-search&seite=10",
+      "snippets": [
+        {
+          "page": 10,
+          "pageLabel": "10",
+          "text": "...kraft. Eine reizende Programmnummer ist jene des aus vier jungen<br/>Damen bestehenden Gesangsquartetts <span class=\"snp_txt_hl\">Tacianu.</span> Dasselbe vereinigt<br/>decenten Vortrag mit gut geschulter stimmlicher Begabung, und der...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18891107/image/00000010.tif?hash=5af078d39f16820a222c8408c7bec13c59557c6cc367193d773908fe2e928319329f9ab8be9a5ac9e0a4d68973ca&iiif=/ANNO_apr18891107/00000010.tif/2232,3503,1071,157/428,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18891107?query=%22Tacianu%22&ref=anno-search&seite=10",
+          "imageWidth": 3374,
+          "imageHeight": 5102,
+          "area": {
+            "left": 892,
+            "top": 1401,
+            "right": 1321,
+            "bottom": 1464
+          },
+          "highlights": [
+            {
+              "left": 243,
+              "top": 22,
+              "right": 293,
+              "bottom": 34
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "data": [
+    {
+      "id": 235,
+      "title": "Der Komet 0235",
+      "date": "1889-09-21",
+      "year": 1889,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/235/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/235/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/235/pages/2",
+          "snippet": "… Nachsuchenden an die Behörde seines Wohnortes ver-\nsperrung des Feuerherdes beschränken mußte. der Michaelismesse zu Leipzig des Jahres\nDer bekannte Kunstschütze Jra Paine, 1689 wurde in …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "title": "Der Komet 0177",
+      "date": "1888-08-11",
+      "year": 1888,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/177/6",
+      "matching_pages": [
+        6
+      ],
+      "hits": [
+        {
+          "page": 6,
+          "url": "https://komet-archiv.de/archive/177/6",
+          "api_url": "https://komet-archiv.de/api/v1/issues/177/pages/6",
+          "snippet": "… Egenolf\n1858\nChr. Renz\nA. Scholz\n\"\nM. Leprince\n1860 A. Kallenberg\n1861\nMichaelismesse\nvan Dinter\nM. Zamboni\nF. Köll\nM. Zamboni\nJ. Scherer\nH. Schreyer …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "title": "Der Komet 0153",
+      "date": "1888-02-11",
+      "year": 1888,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/153/1",
+      "matching_pages": [
+        1
+      ],
+      "hits": [
+        {
+          "page": 1,
+          "url": "https://komet-archiv.de/archive/153/1",
+          "api_url": "https://komet-archiv.de/api/v1/issues/153/pages/1",
+          "snippet": "… schon Diodor, der dafür \nmit einem Faustschlag einem Pferde das\nFolgendes: Diese Michaelismesse hat sich ein griechische Geschichtsschreiber, nennt die Aethiopier \nBein brechen und Steine …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "title": "Der Komet 0140",
+      "date": "1887-10-01",
+      "year": 1887,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/140/3",
+      "matching_pages": [
+        3
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/140/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/140/pages/3",
+          "snippet": "… vor 12 Uhr zu be- den Verhältnissen auch nicht durchdringen konnte. jährigen Michaelismesse. Obwohl Leipzig drei\nlästigen.\nDer Herr hatte sich eben, da \ner erst …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "Der Komet 0138",
+      "date": "1887-09-11",
+      "year": 1887,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/138/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/138/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/138/pages/2",
+          "snippet": "Leipzig. Die Michaelismesse hierselbst\nZum Glück haben nicht alle Behörden Zeit gehabt, von dem Unsrigen …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Der Komet 0102",
+      "date": "1886-09-10",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/102/9",
+      "matching_pages": [
+        9
+      ],
+      "hits": [
+        {
+          "page": 9,
+          "url": "https://komet-archiv.de/archive/102/9",
+          "api_url": "https://komet-archiv.de/api/v1/issues/102/pages/9",
+          "snippet": "… Bayer,\nSchweiz.\nLeipzig. Es wird hierselbst\nBoltsmuseum und\nwieder auf die kommende Michaelismesse or\nJohann\nStarl Fröse, Schausteller, Elbing.\nmaier, Carouſſel, Shen, Gberstein.\ngearbeitet und …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Der Komet 0078",
+      "date": "1886-01-10",
+      "year": 1886,
+      "page_count": 12,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/78/9",
+      "matching_pages": [
+        9
+      ],
+      "hits": [
+        {
+          "page": 9,
+          "url": "https://komet-archiv.de/archive/78/9",
+          "api_url": "https://komet-archiv.de/api/v1/issues/78/pages/9",
+          "snippet": "… es natürlich, ihre kostbare\nWir befinden uns jetzt im Anfange des vergangenen Michaelismesse in Leipzig den Zeit mit dem Brüten zu vertändeln und so\nMonats …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Der Komet 0103",
+      "date": "1886-09-20",
+      "year": 1886,
+      "page_count": 12,
+      "score": 50,
+      "url": "https://komet-archiv.de/archive/103/6",
+      "matching_pages": [
+        6
+      ],
+      "hits": [
+        {
+          "page": 6,
+          "url": "https://komet-archiv.de/archive/103/6",
+          "api_url": "https://komet-archiv.de/api/v1/issues/103/pages/6",
+          "snippet": "… Menagerie und Riesenschwein,\nGeschw. Melich, Grand Salon,\nLunztig, Photograph.\nVermischtes.\nauf der Michaelimesse u. A. ein Mann sehen Füßen zu ersticken. Alles geschah so rasch …",
+          "match_type": "approximate"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "query": "Michaelismesse",
+    "total_issues": 8,
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 30,
+    "search_mode": "full_archive",
+    "snippet_pages_per_issue": 5,
+    "from_year": 1886,
+    "to_year": 1890,
+    "rights": {
+      "license_id": "KOMET-Archive-NC-1.0",
+      "license_url": "https://komet-archiv.de/lizenz",
+      "scope": "Only rights KOMET is entitled to grant; individual item rights are not automatically cleared.",
+      "permitted_uses": [
+        "private_noncommercial",
+        "scholarly_noncommercial"
+      ],
+      "commercial_use": "Separate permission where protected rights require it.",
+      "exceptions": "Public-domain material, statutory permissions and third-party rights remain unaffected."
+    },
+    "ocr_notice": "Automatische OCR kann Fehler enthalten. Fundstellen im Scan prüfen und die URL der jeweiligen Archivseite zitieren."
+  },
+  "links": {
+    "self": "https://komet-archiv.de/api/v1/search?q=Michaelismesse&from_year=1886&to_year=1890&page=1&sort=relevance&per_page=30",
+    "next": null,
+    "previous": null
+  }
+}

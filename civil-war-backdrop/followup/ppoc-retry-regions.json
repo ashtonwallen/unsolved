@@ -1,0 +1,971 @@
+{
+  "processed": 6,
+  "rankings": {
+    "arch": [
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.5337408185005188,
+        "xy": [
+          379,
+          218
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.4953225553035736,
+        "xy": [
+          355,
+          342
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.4848984181880951,
+        "xy": [
+          383,
+          258
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.4817236661911011,
+        "xy": [
+          71,
+          77
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.4815308749675751,
+        "xy": [
+          261,
+          301
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.46716153621673584,
+        "xy": [
+          20,
+          272
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "flag": [
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.3735983967781067,
+        "xy": [
+          141,
+          328
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.3560679256916046,
+        "xy": [
+          83,
+          164
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.35227978229522705,
+        "xy": [
+          432,
+          195
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.34391528367996216,
+        "xy": [
+          253,
+          114
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.3432445526123047,
+        "xy": [
+          215,
+          412
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.30777639150619507,
+        "xy": [
+          108,
+          234
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "tent": [
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.3838734030723572,
+        "xy": [
+          109,
+          216
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.38204601407051086,
+        "xy": [
+          0,
+          426
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.37852928042411804,
+        "xy": [
+          99,
+          263
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.36204248666763306,
+        "xy": [
+          14,
+          313
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.3469715714454651,
+        "xy": [
+          383,
+          305
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.26845595240592957,
+        "xy": [
+          395,
+          268
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "cannon": [
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.34575626254081726,
+        "xy": [
+          221,
+          120
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.31576597690582275,
+        "xy": [
+          257,
+          39
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.297284871339798,
+        "xy": [
+          278,
+          157
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.28837278485298157,
+        "xy": [
+          351,
+          8
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.25597065687179565,
+        "xy": [
+          13,
+          7
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.24413177371025085,
+        "xy": [
+          1,
+          5
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ],
+    "flag+tent": [
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.28644195199012756,
+        "xy": [
+          142,
+          328
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.2822275161743164,
+        "xy": [
+          212,
+          310
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.2622595727443695,
+        "xy": [
+          264,
+          203
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.2580493092536926,
+        "xy": [
+          104,
+          164
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.24246421456336975,
+        "xy": [
+          139,
+          342
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.23766613006591797,
+        "xy": [
+          173,
+          282
+        ],
+        "scale": 0.3,
+        "mirrored": false
+      }
+    ],
+    "arch+tent": [
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.35620972514152527,
+        "xy": [
+          127,
+          242
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.33506491780281067,
+        "xy": [
+          19,
+          253
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.3218578100204468,
+        "xy": [
+          384,
+          318
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.30064845085144043,
+        "xy": [
+          448,
+          209
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.2850898504257202,
+        "xy": [
+          276,
+          245
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.25494739413261414,
+        "xy": [
+          84,
+          396
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      }
+    ],
+    "arch+cannon": [
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.2612534761428833,
+        "xy": [
+          208,
+          229
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.2590470612049103,
+        "xy": [
+          101,
+          31
+        ],
+        "scale": 0.24,
+        "mirrored": false
+      },
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.25857242941856384,
+        "xy": [
+          127,
+          332
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.24058128893375397,
+        "xy": [
+          299,
+          206
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.2267601191997528,
+        "xy": [
+          148,
+          321
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.22412583231925964,
+        "xy": [
+          387,
+          274
+        ],
+        "scale": 0.3,
+        "mirrored": true
+      }
+    ],
+    "tent+cannon": [
+      {
+        "image": "followup\\ppoc-retries\\2026165954.jpg",
+        "score": 0.23443491756916046,
+        "xy": [
+          47,
+          303
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633533.jpg",
+        "score": 0.23152801394462585,
+        "xy": [
+          369,
+          129
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2023641383.jpg",
+        "score": 0.22822874784469604,
+        "xy": [
+          223,
+          234
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024634714.jpg",
+        "score": 0.2269703596830368,
+        "xy": [
+          436,
+          131
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2010650469.jpg",
+        "score": 0.21905414760112762,
+        "xy": [
+          398,
+          93
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      },
+      {
+        "image": "followup\\ppoc-retries\\2024633043.jpg",
+        "score": 0.1890174150466919,
+        "xy": [
+          408,
+          108
+        ],
+        "scale": 0.24,
+        "mirrored": true
+      }
+    ]
+  },
+  "rows": [
+    {
+      "image": "followup\\ppoc-retries\\2010650469.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4848984181880951,
+          "xy": [
+            383,
+            258
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3560679256916046,
+          "xy": [
+            83,
+            164
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent": {
+          "score": 0.37852928042411804,
+          "xy": [
+            99,
+            263
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.34575626254081726,
+          "xy": [
+            221,
+            120
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.2580493092536926,
+          "xy": [
+            104,
+            164
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.3218578100204468,
+          "xy": [
+            384,
+            318
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.24058128893375397,
+          "xy": [
+            299,
+            206
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.21905414760112762,
+          "xy": [
+            398,
+            93
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    },
+    {
+      "image": "followup\\ppoc-retries\\2023641383.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4953225553035736,
+          "xy": [
+            355,
+            342
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.30777639150619507,
+          "xy": [
+            108,
+            234
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3838734030723572,
+          "xy": [
+            109,
+            216
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.28837278485298157,
+          "xy": [
+            351,
+            8
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.2822275161743164,
+          "xy": [
+            212,
+            310
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+tent": {
+          "score": 0.33506491780281067,
+          "xy": [
+            19,
+            253
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2590470612049103,
+          "xy": [
+            101,
+            31
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.22822874784469604,
+          "xy": [
+            223,
+            234
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    },
+    {
+      "image": "followup\\ppoc-retries\\2024633043.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4815308749675751,
+          "xy": [
+            261,
+            301
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.35227978229522705,
+          "xy": [
+            432,
+            195
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.26845595240592957,
+          "xy": [
+            395,
+            268
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.25597065687179565,
+          "xy": [
+            13,
+            7
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.23766613006591797,
+          "xy": [
+            173,
+            282
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.25494739413261414,
+          "xy": [
+            84,
+            396
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2267601191997528,
+          "xy": [
+            148,
+            321
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.1890174150466919,
+          "xy": [
+            408,
+            108
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    },
+    {
+      "image": "followup\\ppoc-retries\\2024633533.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.5337408185005188,
+          "xy": [
+            379,
+            218
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3735983967781067,
+          "xy": [
+            141,
+            328
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.38204601407051086,
+          "xy": [
+            0,
+            426
+          ],
+          "scale": 0.3,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.297284871339798,
+          "xy": [
+            278,
+            157
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.28644195199012756,
+          "xy": [
+            142,
+            328
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.35620972514152527,
+          "xy": [
+            127,
+            242
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+cannon": {
+          "score": 0.2612534761428833,
+          "xy": [
+            208,
+            229
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent+cannon": {
+          "score": 0.23152801394462585,
+          "xy": [
+            369,
+            129
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    },
+    {
+      "image": "followup\\ppoc-retries\\2024634714.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.4817236661911011,
+          "xy": [
+            71,
+            77
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag": {
+          "score": 0.34391528367996216,
+          "xy": [
+            253,
+            114
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.3469715714454651,
+          "xy": [
+            383,
+            305
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "cannon": {
+          "score": 0.24413177371025085,
+          "xy": [
+            1,
+            5
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag+tent": {
+          "score": 0.2622595727443695,
+          "xy": [
+            264,
+            203
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.30064845085144043,
+          "xy": [
+            448,
+            209
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.22412583231925964,
+          "xy": [
+            387,
+            274
+          ],
+          "scale": 0.3,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.2269703596830368,
+          "xy": [
+            436,
+            131
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    },
+    {
+      "image": "followup\\ppoc-retries\\2026165954.jpg",
+      "scores": {
+        "arch": {
+          "score": 0.46716153621673584,
+          "xy": [
+            20,
+            272
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "flag": {
+          "score": 0.3432445526123047,
+          "xy": [
+            215,
+            412
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "tent": {
+          "score": 0.36204248666763306,
+          "xy": [
+            14,
+            313
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "cannon": {
+          "score": 0.31576597690582275,
+          "xy": [
+            257,
+            39
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "flag+tent": {
+          "score": 0.24246421456336975,
+          "xy": [
+            139,
+            342
+          ],
+          "scale": 0.24,
+          "mirrored": false
+        },
+        "arch+tent": {
+          "score": 0.2850898504257202,
+          "xy": [
+            276,
+            245
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "arch+cannon": {
+          "score": 0.25857242941856384,
+          "xy": [
+            127,
+            332
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        },
+        "tent+cannon": {
+          "score": 0.23443491756916046,
+          "xy": [
+            47,
+            303
+          ],
+          "scale": 0.24,
+          "mirrored": true
+        }
+      },
+      "factor": 0.75
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+Fourth portrait using the Library of Congress camp backdrop
+Follow-up for Ashton Allen | November 27, 2026
+
+Identification
+--------------
+The right-hand photograph in Library of Congress item 2023641385 uses
+the same painted camp backdrop that the Library linked across three
+other portraits in its 2021 investigation. The new match is ppmsca.88917,
+AMB/TIN no. 3715. It shows a man holding a musket. The open case
+(ppmsca.88915) also contains a portrait of a woman. The catalog describes
+the two sitters as probably spouses. It gives no name for either sitter
+or the photographer.
+
+This is a different photographic exposure, with a different man, pose,
+framing and visibility of the canvas. It is not a duplicate digital scan
+of one of the known three. The Library entry for 3715 lacks a reference
+to any of the three earlier items. The records for the boy, the Zouave,
+and the soldier who wrote to Cyrus list each other under their AMB/TIN
+numbers. The 2021 article predates the 2022 acquisition of item 3715.
+The match has been independently inspected in this investigation.
+A public search by the exact item number and image number did not
+turn up a prior published connection. That check does not establish
+whether it was known privately.
+
+Evidence
+--------
+The original automated hit used a small patch of the Zouave portrait's
+flag and ranked the fourth case preview first for that patch (0.700).
+The three known portraits followed. The discovery was then checked on
+the separate scan of the right plate at 890 by 1024 pixels. Three
+discriminating areas line up, including the unequal curving flag
+stripes, a kink and dark fold in a tent panel, and a small pail with
+an irregular rim. The tree, crossed tent support, and stone arch also
+agree visually. The earlier auction lookalike has a different tent
+and cannon composition.
+
+We used the centers of the matched flag and tent patches to fit a
+scale and rotation between the Zouave photograph and the fourth
+portrait. The pail was excluded from the fit. Its measured center
+fell 4.41 pixels from the prediction at the fourth portrait's scan
+size. The tree and crossed support, also held out, fell 2.17 and
+3.78 pixels from their predictions. The local match scores from
+the original grayscale pixel data were 0.834 for the flag, 0.737 for
+the tent folds and 0.780 for the pail (normalized correlations).
+
+  four-matching-portraits.png       View of all four distinct sitters.
+  matched-backdrop-details.png      Flag, tent and pail side by side.
+  fourth-portrait-88917.jpg         Library's large scan of the right plate.
+  fourth-case-88915.jpg             Library's large scan of the open case.
+  fourth-patch-comparison.json      Original image coordinates and scores.
+  fourth-registration.json         Predicted and measured patch positions.
+
+Reproduce: in ../CivilWarBackdrop run
+  .\.venv\Scripts\python.exe .\followup\verify_fourth.py
+
+Search coverage
+---------------
+The original pass screened 552 preview files. This follow-up queries the
+Library's public Prints and Photographs Online Catalog directly. It reads
+all pages from seven collection queries (backdrop, the Backdrops subject,
+bridge, tent, Zouave, cannon, landscape). Their union has 862 distinct
+item records. The main batch obtained 856 files and a separate retry
+obtained the six remaining previews. The two feature-based search scripts
+compare multiple scales and both orientations. The primary large-mask
+method is retained as a separate check. Counts describe the filtered
+collection, not all Library of Congress Civil War photographs.
+
+The fourth also ranked immediately after the three known records by the
+large-mask method (best score 0.4849, next unrelated result 0.3441).
+The top 24 large-mask images and the top 41 distinct region-shortlist
+images were visually reviewed. One additional exact canvas match was
+confirmed in this audit. The high-resolution master shows possible
+insignia detail, but it does not supply a reliably readable regiment
+or company number. No unit is assigned here.
+
+  collect_ppoc.py
+  ppoc-catalog.json
+  diagnostic_regions.py
+  ppoc-regions.json
+  ppoc-retry-regions.json
+
+Provenance and remaining attribution question
+---------------------------------------------
+The Library's record lists The Union Drummer Boy as the seller, in
+Gettysburg, Pennsylvania, for a September 2022 purchase. The case was donated to the Library in 2022.
+The earlier image of a boy has a separate useful correction: the
+photograph and the Lincoln–Johnson button came from different dealers
+in 2007. The badge supplies no date for the boy's sitting.
+See BOY_AND_BADGE.txt.
+
+The best specific documentary lead on the Zouave remains the caption
+on page 32 of Military Images, vol. 20 no. 4, Jan.–Feb. 1999, in the
+gallery "Best of Show." Article ID 44033601. No freely readable copy
+of the caption was recovered in this pass. The case purchase history
+and caption are follow-up routes for the studio, separate from the
+already verified visual match.
+
+Library catalogue entries and digitized scans
+----------------------------------------------
+Fourth case: https://www.loc.gov/pictures/collection/lilj/item/2023641385/
+Right plate: https://hdl.loc.gov/loc.pnp/ppmsca.88917
+Open case: https://hdl.loc.gov/loc.pnp/ppmsca.88915
+Zouave: https://www.loc.gov/item/2010650353/
+Boy: https://www.loc.gov/item/2010648377/
+Cyrus portrait: https://hdl.loc.gov/loc.pnp/ppmsca.32077
+Original 2021 Library account:
+https://blogs.loc.gov/picturethis/2021/08/finding-clues-in-civil-war-photographs/
+1999 caption source: https://www.jstor.org/stable/44033601

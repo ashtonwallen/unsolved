@@ -1,0 +1,45 @@
+{
+  "hitTime": 149,
+  "totalHits": 1,
+  "textQuery": "\"Edison\"",
+  "id": {
+    "acronym": "gre",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-29"
+    }
+  },
+  "totalHitsInSnippets": 1,
+  "snippetPages": [
+    {
+      "page": 3,
+      "pageLabel": "3",
+      "openURL": "http://data.onb.ac.at/ANNO/gre18890829?query=%22Edison%22&ref=anno-search&seite=3",
+      "snippets": [
+        {
+          "page": 3,
+          "pageLabel": "3",
+          "text": "...* (EdisonS Di&auml;t.) Der gro&szlig;e amerikanische<br/>Erfinder Thomas <span class=\"snp_txt_hl\">Edison</span> hat sich kurz vor seiner<br/>Abreise nach Europa &uuml;ber seine Lebensweise einem...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_gre18890829/image/00000003.jpg?hash=5af078d39f168178512ff77fbbbec13c59557c6cc26419236e3808fe2e928319329f9ab8be9a5ac9e0a40eff4874&iiif=/ANNO_gre18890829/00000003.jpg/1944,3799,913,184/365,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/gre18890829?query=%22Edison%22&ref=anno-search&seite=3",
+          "imageWidth": 3044,
+          "imageHeight": 4512,
+          "area": {
+            "left": 777,
+            "top": 1519,
+            "right": 1142,
+            "bottom": 1593
+          },
+          "highlights": [
+            {
+              "left": 138,
+              "top": 28,
+              "right": 183,
+              "bottom": 44
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

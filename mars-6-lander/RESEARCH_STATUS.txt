@@ -1,0 +1,175 @@
+MARS 6 LANDER SEARCH
+Started November 28, 2026
+Result: no hardware identification. The current public-image pass is complete.
+
+Question
+Can public orbital images identify the Mars 6 lander or its separated
+descent hardware? The spacecraft transmitted during descent on March 12,
+1974 and went silent close to the surface.
+
+1975 coordinates
+The scanned original of Zezin et al., p. 99, gives 23 degrees 54 minutes S
+and 19 degrees 25 minutes W, or 23.9000 S and 340.583333 E. The apparent
+alternate solution 23.54 S, 19.25 W in some references reads the minutes as
+decimal digits. Interpreted in the same frame, that shifts the nominal point
+roughly 23 km northeast. A prior web overview suspected the parsing error.
+We verified the printed symbols in the original scan. NASA's usual decimal
+location already agrees after rounding. This corrects a coordinate
+transcription. It does not locate the lander or resolve the legacy latitude
+datum or the actual position within the mission uncertainty.
+
+The same paper reports a three-sigma spread of about 6 degrees along the
+track and 0.1 degrees across. The original axes and covariance must be
+established before using these figures for a probability map. The preflight
+target near 24 S, 25 W is a separate location. See mission/MISSION_GEOMETRY.md
+for original excerpts, data and constraints.
+
+Image and position evidence
+ESP_093497_1560, acquired July 7, 2026, is a targeted HiRISE strip northeast
+of the commonly cited point near Samara Valles. The map-projected image
+samples the surface at 0.25 m/pixel, with 0.26 m native RED sampling. Its
+projected bounds do not overlap the 2018 Gromov candidate frame
+ESP_056982_1560. Source labels and RED images are in inputs.
+
+The July bounding box spans 23.60277 to 23.72945 degrees S and 340.76755
+to 340.86880 degrees E. The center is about 19 km northeast of the common
+nominal 23.90 S, 340.58 E point if both are interpreted as planetocentric.
+The public spacecraft position is approximate. Distinguish old latitude
+conventions, entry geometry and a final position inferred from descent data.
+
+Method
+Screen the July RED strip in overlapping tiles, keeping independent ranks
+for compact bright objects, dark features and small light-dark pairs at
+box widths of 5, 11, 21 and 33 pixels. Require valid image data in a 101-pixel
+square around each center. Scores divide local band contrast by a small-scale
+texture estimate. They support triage and have no detection probability
+interpretation. Preserve the strongest local peaks and review close and
+context crops. Compare against known Schiaparelli components on the same
+sensor. Review earlier published candidates using available repeat images.
+
+July 2026 image screen
+Screened 513,776,876 eligible pixels, or 32.1111 square km at the image's
+map scale after excluding pixels near missing data. Retained 3,888 bright,
+3,888 dark and 3,887 dipole peaks across tiles. Reviewed the top 48 rows
+in each family, with repeats across ranks. Most were bright bedding
+edges, crater walls, small ordinary-looking pits or isolated pixel-scale
+contrast. The screen yielded no convincing cluster of hardware or crater
+and debris. Unresolved compact points in a single image remain ambiguous.
+Rank tables and paired close/context images are under results/july2026.
+
+2014 and 2018 repeat-image check
+Screened 792,814,058 eligible pixels in the 2018 QLOOK image, or 49.5509
+square km at the projected scale. Retained 5,724 peaks per family. Matched
+and visually reviewed 24 bright, 24 dark and 24 dipole features from the
+higher ranks within the 2014 repeat image. Median surrounding-terrain
+correlation was 0.72. Bright points typically resolved into rock or
+ridge edges, and dark points into small pits and their changing shadows.
+No feature showed a persuasive second piece of hardware or an independent
+impact signature. The aligned pairs and table are in
+results/nominal-repeat-offset. These are targeted review samples drawn
+from the screen, and they do not establish a detection limit for the area.
+
+Known hardware control
+In the December 2019 Schiaparelli image, the first bright feature in each
+64 m square matched the published lander impact debris, parachute or heat
+shield at visual inspection. The bright scores were 5.74, 10.50 and 15.87.
+The features were 34-37 m from the 2016 published map coordinates in the
+2019 image geometry. The first 40 m squares missed those offsets. The wider
+window results are in results/control2019_wide. This local control does not
+calibrate whole-strip recall or the detectability of hardware exposed for
+over 50 years.
+
+Independent checks
+coverage contains the HiRISE catalog inventory and map. No earlier image
+footprint in the regional inventory intersects the July 2026 strip even
+at its bounding box. Its USGS valid-data footprint is 32.72 square km.
+A 2014/2018 pair near the nominal location shares about 33 square km at
+25 cm projected sampling. Use repeat-context registration before comparing
+any ranked features in that area.
+
+mission contains the original descent constraints and a comparison of
+the published 3388.9 +/- 0.4 km terminal radius estimate with actual
+MOLA shot cells. Neither the July strip nor any of 39,253 measured cells
+in the checked region of 21.7-24.65 S, 339.3-342.1 E fits that band.
+The lowest measured cell is 3391.116 km. Both the earlier search area and
+July strip are affected. The team's earlier 1975 atmospheric reconstruction
+instead implies a surface radius of about 3392.4 km based on a Mariner
+reference and a modeled +400 m touchdown offset. That falls within the
+measured regional range. The two published analyses use different
+assumptions. Neither provides a stand-alone filter for the image search
+or a constraint on jettisoned hardware.
+
+Earlier candidate
+Registered the published Gromov crop to PSP_003894_1560 from May 2007,
+placing the central pit at 23.822816 S, 340.560678 E in that image's
+projection. The 2013 object and 2018 crater reports show the same features.
+Three later images confirm that the features are on the ground. They have
+no clearly identifiable hardware morphology. The brightest point shows
+an unusual band ratio within some individual views, but the same ratio
+does not persist across all views. The effect may depend on local slope,
+shadow and band alignment. See history/gromov-registered-red.png,
+history/gromov-registered-color.png and history/gromov_color_comparison.json.
+Another published candidate, credited to Konkov, is a different crop.
+Matching against three plausible source images yielded no reliable parent,
+so it remains unlocated. Sources and diagnostics are in history.
+
+The strongest remaining lead is Figure 6 of Zezin et al. The authors say
+they reconstructed about 3 km of terrain along the parachute track from
+radar altitude measurements and trajectory models. The public partial scan
+omits the figure. The full issue is Cosmic Research 13(1), January-February
+1975, English article starting on p. 86. NASA's history references its
+technical translation as TTF-16349. Registering the original profile
+against modern elevation data could constrain the landing corridor.
+  https://archive.org/details/sim_cosmic-research_january-february-1975_13_1
+
+Reproduce
+From this directory, run the strip searches using the Python environment
+from ExoplanetWorkbench (numpy, Pillow with OpenJPEG and scipy).
+
+  $py = '../ExoplanetWorkbench/.venv/Scripts/python.exe'
+  & $py screen_strip.py inputs/ESP_093497_1560_RED.JP2 results/july2026
+  & $py screen_strip.py inputs/ESP_062731_1780_RED.JP2 results/control2019_wide --control 'impact,-2.0524,353.7924' --control 'parachute,-2.0673,353.7950' --control 'heat-shield,-2.0428,353.8128'
+  & $py screen_strip.py inputs/ESP_056982_1560_RED.QLOOK.JP2 results/nominal2018 --label inputs/ESP_056982_1560_RED.LBL
+
+The repeat matcher also requires OpenCV. The Surveyor4Search environment
+has it installed. From this directory:
+
+  $cv = '../Surveyor4Search/.venv/Scripts/python.exe'
+  & $cv compare_repeats.py inputs/ESP_056982_1560_RED.QLOOK.JP2 inputs/ESP_037703_1560_RED.QLOOK.JP2 inputs/ESP_056982_1560_RED.LBL inputs/ESP_037703_1560_RED.LBL results/nominal2018 results/nominal-repeat-offset --offset -300 82
+
+The first repeat pass using label coordinates alone hit its search boundary.
+The approximate offset in the second pass comes from the separate Gromov
+registration. The matcher excludes the target center when aligning
+surrounding texture, rejects search-edge solutions, and requires both a
+correlation of 0.45 and a lead of 0.05 over a peak at least 13 pixels away.
+
+Use the instrument catalog's map-projected black-and-white QLOOK products
+and associated RED labels. QLOOK data are 8-bit and have different DN
+stretches from the calibrated 16-bit July and Schiaparelli products.
+  https://www.uahirise.org/ESP_056982_1560
+  https://www.uahirise.org/ESP_037703_1560
+
+Data and provenance
+July projected RED PDS. SHA256 D6FE8032B196C49E0AD166C4D3AA1EA1ECCB18DCD968185DB84D24636C6B6533
+  https://hirise-pds.lpl.arizona.edu/PDS/RDR/ESP/ORB_093400_093499/ESP_093497_1560/ESP_093497_1560_RED.JP2
+Schiaparelli December 2019 projected RED PDS. SHA256 5D050518B2FAA11DE2917A2B7AB8CBD8E5D88B4DBFFA5382326AF23F18D8DDD7
+  https://hirise-pds.lpl.arizona.edu/PDS/RDR/ESP/ORB_062700_062799/ESP_062731_1780/ESP_062731_1780_RED.JP2
+The associated labels use the same URLs with suffix .LBL.
+HiRISE credit NASA/JPL-Caltech/UArizona.
+  https://www.uahirise.org/ESP_093497_1560
+  https://www.uahirise.org/ESP_056982_1560
+  https://www.uahirise.org/ESP_062731_1780
+  https://www.uahirise.org/ESP_048120_1780
+Schiaparelli component coordinates from Aboudan et al. Table 5.
+  https://publi2-as.oma.be/record/4192/files/aboudan2018.pdf
+Approximate Mars 6 terminal location and mission background.
+  https://www.giss.nasa.gov/tools/mars24/help/landers.html
+  https://www.jpl.nasa.gov/news/press_kits/insight/landing/appendix/history/
+1975 primary paper, partial scan including p. 99 and p. 107.
+  https://sovams.narod.ru/Mars/1973/DjV/KI-XIII-1_rest.djvu
+1975 preliminary atmospheric model and 1977 reanalysis.
+  https://sovams.narod.ru/Mars/1973/DjV/KI-XIII-1_4.djvu
+  https://www.sciencedirect.com/science/article/pii/0019103577901178
+References that print the incorrect decimal form and a prior inference about it.
+  https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D1%81-6
+  https://azmth.space/mars/missions/mars-4-7

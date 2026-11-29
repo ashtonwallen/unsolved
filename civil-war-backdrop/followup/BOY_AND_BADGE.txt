@@ -1,0 +1,22 @@
+Boy's tintype and campaign badge
+November 27, 2026
+
+The Library of Congress item record for LCCN 2010648377 gives two
+independent acquisitions by source and year:
+
+  Photograph: Sharpsburg Arsenal, Sharpsburg, Maryland, 2007.
+  Lincoln–Johnson campaign button: Iron Gate Antiques, Turnersville,
+  New Jersey, 2007.
+
+The badge is currently fitted inside the cover. The acquisition record
+gives no period association with the boy or an independent date for the
+sitting. The 1864 election belongs to the history of the button, and
+gives no usable lower bound on the date the photograph was taken. The
+Sharpsburg sale is modern dealer provenance. It provides an archive
+lead rather than evidence for an Antietam-area photographer.
+
+Source: https://www.loc.gov/item/2010648377/
+Machine-readable item record: https://www.loc.gov/pictures/item/2010648377/?fo=json
+Preserved response: anchor-boy.json, item.notes.
+Library of Congress 2021 research post:
+https://blogs.loc.gov/picturethis/2021/08/finding-clues-in-civil-war-photographs/

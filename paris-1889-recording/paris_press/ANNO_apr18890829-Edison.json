@@ -1,0 +1,167 @@
+{
+  "hitTime": 83,
+  "totalHits": 7,
+  "textQuery": "\"Edison\"",
+  "id": {
+    "acronym": "apr",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-29"
+    }
+  },
+  "totalHitsInSnippets": 7,
+  "snippetPages": [
+    {
+      "page": 15,
+      "pageLabel": "15",
+      "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=15",
+      "snippets": [
+        {
+          "page": 15,
+          "pageLabel": "15",
+          "text": "...ernannt.<br/>(Ein Fest zu Ehre&raquo; <span class=\"snp_txt_hl\">Edison's.^</span> Der Pariser<br/>&bdquo;Figaro&quot; veranstaltete vor einigen Tagen in dem Redactions&shy;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000015.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc362193d773908fe2e928319329f9ab8be9a5ac9e0a437e7ef3e&iiif=/ANNO_apr18890829/00000015.tif/1164,3812,1064,155/425,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=15",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 465,
+            "top": 1524,
+            "right": 891,
+            "bottom": 1586
+          },
+          "highlights": [
+            {
+              "left": 206,
+              "top": 21,
+              "right": 284,
+              "bottom": 37
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "pageLabel": "15",
+          "text": "...Palais zu Ehre&raquo; <span class=\"snp_txt_hl\">Edison's</span> eine Soiree, zu der sich die Spitzen<br/>der Pariser Gesellschaft einsanden. Die Productionen der...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000015.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc362193d773908fe2e928319329f9ab8be9a5ac9e0a437e7ef3e&iiif=/ANNO_apr18890829/00000015.tif/1165,3912,1064,129/425,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=15",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 466,
+            "top": 1564,
+            "right": 891,
+            "bottom": 1616
+          },
+          "highlights": [
+            {
+              "left": 128,
+              "top": 12,
+              "right": 180,
+              "bottom": 27
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "pageLabel": "15",
+          "text": "...Phonographen, der sich in den Zwischenpausen vernehmen lie&szlig;<br/>Der Phonograph richtete an <span class=\"snp_txt_hl\">Edison</span> namens der Redaction<br/>des Boulevardblattes eine l&auml;ngere Ansprache, in welcher die...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000015.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc362193d773908fe2e928319329f9ab8be9a5ac9e0a437e7ef3e&iiif=/ANNO_apr18890829/00000015.tif/1165,4101,1064,167/425,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=15",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 466,
+            "top": 1640,
+            "right": 891,
+            "bottom": 1707
+          },
+          "highlights": [
+            {
+              "left": 207,
+              "top": 27,
+              "right": 249,
+              "bottom": 42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "pageLabel": "11",
+      "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=11",
+      "snippets": [
+        {
+          "page": 11,
+          "pageLabel": "11",
+          "text": "...&mdash; Der gegenw&auml;rtig in Paris weilende Erfinder Thomas<br/><span class=\"snp_txt_hl\">Edison</span> wohnte vor einigen Tagen in Begleitung seiner Gemalin<br/>einer Vorstellung in der Gro&szlig;en Oper bei. Die Sympathien,...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000011.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc366193d773908fe2e928319329f9ab8be9a5ac9e0a4215ba138&iiif=/ANNO_apr18890829/00000011.tif/2220,3125,1069,145/427,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=11",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 888,
+            "top": 1250,
+            "right": 1315,
+            "bottom": 1308
+          },
+          "highlights": [
+            {
+              "left": 8,
+              "top": 23,
+              "right": 63,
+              "bottom": 34
+            }
+          ]
+        },
+        {
+          "page": 11,
+          "pageLabel": "11",
+          "text": "...erfreut, traten hiebei deutlich zu Tage. Die Loge des Pr&auml;sidenten<br/>der R'cpublik, welche <span class=\"snp_txt_hl\">Edison</span> angewiesen wurde, war mit Gew&auml;chsen.<br/>Teppiche&raquo; und mit franz&ouml;sischen und amerikanischen Fahnen auf das...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000011.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc366193d773908fe2e928319329f9ab8be9a5ac9e0a4215ba138&iiif=/ANNO_apr18890829/00000011.tif/2218,3260,1072,148/428,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=11",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 887,
+            "top": 1304,
+            "right": 1316,
+            "bottom": 1363
+          },
+          "highlights": [
+            {
+              "left": 134,
+              "top": 22,
+              "right": 170,
+              "bottom": 36
+            }
+          ]
+        },
+        {
+          "page": 11,
+          "pageLabel": "11",
+          "text": "...Gefchmackvollstc drapirl. In einem Zwischenacte spielte das Orchester<br/>zu Ehren <span class=\"snp_txt_hl\">Edison's</span> die amerikanische Nationalhymne und das.<br/>Publicum bereitete dem Erfinder des Telephons und des Phono-...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_apr18890829/image/00000011.tif?hash=5af078d39f16820a5629ff08c1bec13c59557c6cc366193d773908fe2e928319329f9ab8be9a5ac9e0a4215ba138&iiif=/ANNO_apr18890829/00000011.tif/2218,3361,1079,148/431,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/apr18890829?query=%22Edison%22&ref=anno-search&seite=11",
+          "imageWidth": 3403,
+          "imageHeight": 5164,
+          "area": {
+            "left": 887,
+            "top": 1344,
+            "right": 1318,
+            "bottom": 1403
+          },
+          "highlights": [
+            {
+              "left": 80,
+              "top": 23,
+              "right": 127,
+              "bottom": 35
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+ISSUE apr18890825 16
+ISSUE nfp18890825 20
+ISSUE nwg18890825 28
+ISSUE wrz18890825 20
+ISSUE waz18890825 12
+ISSUE apr18890826 8
+ISSUE nfp18890826 8
+ISSUE nwg18890826 10
+ISSUE wrz18890826 4
+ISSUE apr18890827 16
+ISSUE nfp18890827 20
+ISSUE nwg18890827 20
+ISSUE wrz18890827 24
+ISSUE waz18890827 12
+ISSUE apr18890828 16
+ISSUE nfp18890828 20
+ISSUE nwg18890828 20
+ISSUE wrz18890828 16
+ISSUE waz18890828 8
+ISSUE apr18890829 16
+ISSUE nfp18890829 20
+ISSUE nwg18890829 24
+ISSUE wrz18890829 24
+ISSUE waz18890829 8
+ISSUE apr18890830 16
+ISSUE nfp18890830 20
+ISSUE nwg18890830 20
+ISSUE wrz18890830 18
+ISSUE waz18890830 8
+ISSUE apr18890831 16
+ISSUE nfp18890831 20
+ISSUE nwg18890831 24
+ISSUE wrz18890831 20
+ISSUE waz18890831 8
+MATCH ('nfp18890825', '13', [(102, '»Die Hochzeit de« Figaro." Ansang halb 8 Uhr. Freitag den SO.: »Bfcdftor."')])
+MATCH ('wrz18890825', '4', [(74, '7\'/, Uhr.)— Donnerstag, 29., „Die Hochzeit des Figaro".')])
+MATCH ('apr18890826', '7', [(564, 'halb 8 lchr.) Donnerstag: „Tie Hochzeit des Figaro". (Ansang halb 8 Uhr>')])
+MATCH ('nfp18890826', '7', [(31, 'Ansang halb 3 llstr. Donnerstag de» r».„Die Hochzeit Pt» Figaro.» Ansang')])
+MATCH ('nwg18890826', '7', [(38, 'T°une:stug Äst.: „Di- Hochzeit dcs Figaro,"')])
+MATCH ('apr18890827', '2', [(319, 'Generals Boulanger" im „Figaro" auf. Daß der')])
+MATCH ('apr18890827', '9', [(141, 'Pompadour. 1 Wie der Pariser „Figaro" meldet, hot')])
+MATCH ('apr18890827', '12', [(532, 'Löll >Aniau.s .\'Qib^ Tvuueisrag: „Tie Hochzeit des Figaro". «.Alsiaug')])
+MATCH ('apr18890827', '13', [(82, 'Der „Figaro" schreibt, Bocher sei nach England'), (88, 'wäre auch nicht unmöglich, wie man dem „Figaro" ver\xad')])
+MATCH ('nfp18890827', '4', [(238, '„Figaro" auf. Daß der General gegen die Republik Anschläge')])
+MATCH ('nfp18890827', '12', [(729, 'Figaro» Ansang hald 8 Uhr. Freitag den 30.: „Excetsior." Aniang halb 8 Uhr.')])
+MATCH ('nfp18890827', '17', [(176, 'zustellen und, wie der „Figaro" glaubt, auch ein Manifest')])
+MATCH ('nwg18890827', '4', [(43, 'Pariser „Figaro". Kapitalisten ans Berlin und Hannover')])
+MATCH ('nwg18890827', '12', [(51, 'Donnerstag 29.: „Die Hochzeit des Figaro."')])
+MATCH ('wrz18890827', '5', [(57, '7 7, Uhr.)— Donnerstag, 29., „Die Hochzeit des Figaro".')])
+MATCH ('wrz18890827', '16', [(58, 'Figaro" unter Mitwirkung von Frau Papier, Frl. Beeth,')])
+MATCH ('waz18890827', '10', [(66, 'Hochzeit des Figaro"; Freitag den 39.: „Excclsior": Samstag')])
+MATCH ('waz18890827', '11', [(157, 'SS. August: „Wilhelm Test."— Donnerstag de» S9.: „Die Hochzeit des Figaro."')])
+MATCH ('apr18890828', '11', [(111, '(Donnerstag) die Mozart\'sche Oper „Die Hochzeit des Figaro"')])
+MATCH ('apr18890828', '12', [(31, 'Hochzeit des Figaro". (Anfang halb 8 Uhr,) Freitag: „Excelstor". (Ansang halb')])
+MATCH ('nfp18890828', '12', [(238, '»Die Hochzeit de» Figaro." Ansang hold 8 Uhr. Freitag den 80.: »Excelstor."')])
+MATCH ('nwg18890828', '1', [(271, 'Boulevardwitz, den er zuvor im „Tintamarre" und „Figaro"')])
+MATCH ('nwg18890828', '6', [(63, 'die Mozart\'sche Oper „Die Hochzeit des Figaro"')])
+MATCH ('nwg18890828', '12', [(38, 'Donnerstag 29.: „Die Hochzeit des Figaro."')])
+MATCH ('nwg18890828', '20', [(214, 'Hofopernthcatcr: „Die Hochzeit des Figaro."— Fürst-')])
+MATCH ('wrz18890828', '2', [(153, 'Donnerstag, den 29. August, „Die Hochzeit des Figaro".')])
+MATCH ('waz18890828', '7', [(199, '29. August: „Die Hochzeit des Figaro."— Freitag den 30.: „Excelsior."— Samstag')])
+MATCH ('apr18890829', '12', [(128, 'Die Hochzeit dee Figaro.'), (136, 'Figaro..')])
+MATCH ('apr18890829', '14', [(214, '„Figaro" einen längeren Artikel über die Romanciers und'), (219, '„Figaro" und den Verfasser des ehrenrührigen Aufsatzes Auguste')])
+MATCH ('apr18890829', '15', [(276, '„Figaro" veranstaltete vor einigen Tagen in dem Redactions\xad'), (279, 'Schauspieler Monnet-Sully, Coquelin und Berr vom Theätre'), (281, "Paulus fanden ebensoviel Beifall, wie die des Edisoii'schen")])
+MATCH ('apr18890829', '16', [(466, 'Die Hochzeit des Figaro.')])
+MATCH ('nfp18890829', '1', [(214, "Sie nur einmal im Figaro, Gaulois, Gil BlaS, L'Evenemeut,")])
+MATCH ('nfp18890829', '12', [(680, '»Sie Hochreit de« Figaro."')])
+MATCH ('nfp18890829', '19', [(387, 'K. k. Hof-Operntheater: „Die Hochzeit d« Figaro." Anfang')])
+MATCH ('nwg18890829', '17', [(30, 'D>e Hochzeit des Figaro.')])
+MATCH ('nwg18890829', '24', [(173, 'Hofoperntheater: „Die Hochzeit des Figaro."— Fürst-')])
+MATCH ('wrz18890829', '8', [(36, 'Die Hochzeit des Figaro.'), (71, 'Figaro')])
+MATCH ('wrz18890829', '16', [(204, 'Figaro", Oper in drei Acten von Mozart. (Ansang 7% Uhr.)')])
+MATCH ('waz18890829', '7', [(135, 'Figaro Hr. Grengg.')])
+MATCH ('nfp18890830', '6', [(183, 'sEdison iu Pari»! Der „Figaro" gab am 27. d. m'), (185, 'Paris einfanden. Die Produktionen der Schauspieler Mounet-Sully»'), (186, 'Coquelin cackot und Bcrr vom Theütre Fronyai«, de« Fräulein«'), (190, 'folgende-, ihm vom Chef-Redacteur des „Figaro" dictirte« Compli«'), (191, 'ment: „DaS Journal „Figaro", sowie seine Freunde, Schrift,'), (199, 'Complimentc Edison\'« für de» „Figaro", »vrlcher mit eine»')])
+MATCH ('wrz18890830', '12', [(28, 'Wie man dem Pariser „Figaro" aus Mentone meldet, be\xad')])
+MATCH ('waz18890830', '7', [(143, 'Die Hochzeit des Figaro.'), (150, 'Figaro Hr. Grengg.')])
+MATCH ('apr18890831', '11', [(330, '„Figaro" und den Autor des diffamirenden Artikels Auguste'), (355, '— Wie man dem Pariser „Figaro" aus Mentone meldet, be\xad')])
+MATCH ('apr18890831', '14', [(90, 'Int „Figaro" geht der Royalist Philippe')])
+MATCH ('nfp18890831', '18', [(39, 'Im „Figaro" geht der Royalist Philipp de G tr o n d l i««')])
+MATCH ('wrz18890831', '11', [(33, 'Kaiserreich— ruft der „Figaro" aus— und drei\xad')])

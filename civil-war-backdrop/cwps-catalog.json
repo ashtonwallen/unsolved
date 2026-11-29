@@ -1,0 +1,531 @@
+{
+  "regiments": [
+    [
+      "NJ",
+      33,
+      9,
+      9
+    ],
+    [
+      "NJ",
+      35,
+      3,
+      4
+    ],
+    [
+      "NY",
+      5,
+      10,
+      65
+    ],
+    [
+      "NY",
+      9,
+      12,
+      38
+    ],
+    [
+      "NY",
+      17,
+      10,
+      22
+    ],
+    [
+      "NY",
+      146,
+      9,
+      25
+    ],
+    [
+      "NY",
+      165,
+      10,
+      26
+    ],
+    [
+      "NY",
+      178,
+      8,
+      8
+    ],
+    [
+      "PA",
+      114,
+      12,
+      14
+    ],
+    [
+      "MI",
+      5,
+      10,
+      20
+    ]
+  ],
+  "images": [
+    {
+      "id": "12258-1",
+      "photo_id": "12258",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12258/"
+    },
+    {
+      "id": "35905-1",
+      "photo_id": "35905",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/35905/"
+    },
+    {
+      "id": "47399-1",
+      "photo_id": "47399",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47399/"
+    },
+    {
+      "id": "10161-1",
+      "photo_id": "10161",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/10161/"
+    },
+    {
+      "id": "12250-1",
+      "photo_id": "12250",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12250/"
+    },
+    {
+      "id": "12285-1",
+      "photo_id": "12285",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12285/"
+    },
+    {
+      "id": "32270-1",
+      "photo_id": "32270",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/32270/"
+    },
+    {
+      "id": "12278-1",
+      "photo_id": "12278",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12278/"
+    },
+    {
+      "id": "12251-1",
+      "photo_id": "12251",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12251/"
+    },
+    {
+      "id": "62601-1",
+      "photo_id": "62601",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62601/"
+    },
+    {
+      "id": "12271-1",
+      "photo_id": "12271",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12271/"
+    },
+    {
+      "id": "47875-1",
+      "photo_id": "47875",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47875/"
+    },
+    {
+      "id": "13672-1",
+      "photo_id": "13672",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/13672/"
+    },
+    {
+      "id": "13964-1",
+      "photo_id": "13964",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/13964/"
+    },
+    {
+      "id": "15711-1",
+      "photo_id": "15711",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15711/"
+    },
+    {
+      "id": "14600-1",
+      "photo_id": "14600",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/14600/"
+    },
+    {
+      "id": "12708-1",
+      "photo_id": "12708",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12708/"
+    },
+    {
+      "id": "1848-1",
+      "photo_id": "1848",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/1848/"
+    },
+    {
+      "id": "15952-1",
+      "photo_id": "15952",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15952/"
+    },
+    {
+      "id": "22574-1",
+      "photo_id": "22574",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22574/"
+    },
+    {
+      "id": "47291-1",
+      "photo_id": "47291",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47291/"
+    },
+    {
+      "id": "15245-1",
+      "photo_id": "15245",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15245/"
+    },
+    {
+      "id": "12854-1",
+      "photo_id": "12854",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12854/"
+    },
+    {
+      "id": "11443-1",
+      "photo_id": "11443",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/11443/"
+    },
+    {
+      "id": "47492-1",
+      "photo_id": "47492",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47492/"
+    },
+    {
+      "id": "27527-1",
+      "photo_id": "27527",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/27527/"
+    },
+    {
+      "id": "12969-1",
+      "photo_id": "12969",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12969/"
+    },
+    {
+      "id": "13571-1",
+      "photo_id": "13571",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/13571/"
+    },
+    {
+      "id": "16542-1",
+      "photo_id": "16542",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/16542/"
+    },
+    {
+      "id": "65843-1",
+      "photo_id": "65843",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/65843/"
+    },
+    {
+      "id": "11670-1",
+      "photo_id": "11670",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/11670/"
+    },
+    {
+      "id": "50200-1",
+      "photo_id": "50200",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/50200/"
+    },
+    {
+      "id": "32431-1",
+      "photo_id": "32431",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/32431/"
+    },
+    {
+      "id": "47294-1",
+      "photo_id": "47294",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47294/"
+    },
+    {
+      "id": "15589-1",
+      "photo_id": "15589",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15589/"
+    },
+    {
+      "id": "49658-1",
+      "photo_id": "49658",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/49658/"
+    },
+    {
+      "id": "15585-1",
+      "photo_id": "15585",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15585/"
+    },
+    {
+      "id": "47091-1",
+      "photo_id": "47091",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47091/"
+    },
+    {
+      "id": "15619-1",
+      "photo_id": "15619",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15619/"
+    },
+    {
+      "id": "15613-1",
+      "photo_id": "15613",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15613/"
+    },
+    {
+      "id": "22732-1",
+      "photo_id": "22732",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22732/"
+    },
+    {
+      "id": "15579-1",
+      "photo_id": "15579",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15579/"
+    },
+    {
+      "id": "49659-1",
+      "photo_id": "49659",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/49659/"
+    },
+    {
+      "id": "15256-1",
+      "photo_id": "15256",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15256/"
+    },
+    {
+      "id": "22637-1",
+      "photo_id": "22637",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22637/"
+    },
+    {
+      "id": "15603-1",
+      "photo_id": "15603",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15603/"
+    },
+    {
+      "id": "3635-1",
+      "photo_id": "3635",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/3635/"
+    },
+    {
+      "id": "27751-1",
+      "photo_id": "27751",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/27751/"
+    },
+    {
+      "id": "12827-1",
+      "photo_id": "12827",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12827/"
+    },
+    {
+      "id": "14064-1",
+      "photo_id": "14064",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/14064/"
+    },
+    {
+      "id": "53793-1",
+      "photo_id": "53793",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/53793/"
+    },
+    {
+      "id": "12644-1",
+      "photo_id": "12644",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12644/"
+    },
+    {
+      "id": "18699-1",
+      "photo_id": "18699",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/18699/"
+    },
+    {
+      "id": "62620-1",
+      "photo_id": "62620",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62620/"
+    },
+    {
+      "id": "62489-1",
+      "photo_id": "62489",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62489/"
+    },
+    {
+      "id": "62618-1",
+      "photo_id": "62618",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62618/"
+    },
+    {
+      "id": "62484-1",
+      "photo_id": "62484",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62484/"
+    },
+    {
+      "id": "22701-1",
+      "photo_id": "22701",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22701/"
+    },
+    {
+      "id": "62486-1",
+      "photo_id": "62486",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62486/"
+    },
+    {
+      "id": "62616-1",
+      "photo_id": "62616",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62616/"
+    },
+    {
+      "id": "62619-1",
+      "photo_id": "62619",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62619/"
+    },
+    {
+      "id": "62490-1",
+      "photo_id": "62490",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/62490/"
+    },
+    {
+      "id": "676-1",
+      "photo_id": "676",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/676/"
+    },
+    {
+      "id": "22718-1",
+      "photo_id": "22718",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22718/"
+    },
+    {
+      "id": "15779-1",
+      "photo_id": "15779",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15779/"
+    },
+    {
+      "id": "16524-1",
+      "photo_id": "16524",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/16524/"
+    },
+    {
+      "id": "15776-1",
+      "photo_id": "15776",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15776/"
+    },
+    {
+      "id": "12881-1",
+      "photo_id": "12881",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/12881/"
+    },
+    {
+      "id": "15781-1",
+      "photo_id": "15781",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15781/"
+    },
+    {
+      "id": "15772-1",
+      "photo_id": "15772",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/15772/"
+    },
+    {
+      "id": "56957-1",
+      "photo_id": "56957",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/56957/"
+    },
+    {
+      "id": "21272-1",
+      "photo_id": "21272",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/21272/"
+    },
+    {
+      "id": "41900-1",
+      "photo_id": "41900",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/41900/"
+    },
+    {
+      "id": "9378-1",
+      "photo_id": "9378",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/9378/"
+    },
+    {
+      "id": "9397-1",
+      "photo_id": "9397",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/9397/"
+    },
+    {
+      "id": "42333-1",
+      "photo_id": "42333",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/42333/"
+    },
+    {
+      "id": "41634-1",
+      "photo_id": "41634",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/41634/"
+    },
+    {
+      "id": "42334-1",
+      "photo_id": "42334",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/42334/"
+    },
+    {
+      "id": "52602-1",
+      "photo_id": "52602",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/52602/"
+    },
+    {
+      "id": "47285-1",
+      "photo_id": "47285",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/47285/"
+    },
+    {
+      "id": "9350-1",
+      "photo_id": "9350",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/9350/"
+    },
+    {
+      "id": "34917-1",
+      "photo_id": "34917",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/34917/"
+    },
+    {
+      "id": "9659-1",
+      "photo_id": "9659",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/9659/"
+    },
+    {
+      "id": "4831-1",
+      "photo_id": "4831",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/4831/"
+    },
+    {
+      "id": "22008-1",
+      "photo_id": "22008",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/22008/"
+    },
+    {
+      "id": "48881-1",
+      "photo_id": "48881",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/48881/"
+    },
+    {
+      "id": "5123-1",
+      "photo_id": "5123",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/5123/"
+    },
+    {
+      "id": "2927-1",
+      "photo_id": "2927",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/2927/"
+    },
+    {
+      "id": "48811-1",
+      "photo_id": "48811",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/48811/"
+    },
+    {
+      "id": "3904-1",
+      "photo_id": "3904",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/3904/"
+    },
+    {
+      "id": "3934-1",
+      "photo_id": "3934",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/3934/"
+    },
+    {
+      "id": "65136-1",
+      "photo_id": "65136",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/65136/"
+    },
+    {
+      "id": "2831-1",
+      "photo_id": "2831",
+      "source": "https://www.civilwarphotosleuth.com/photos/view/2831/"
+    }
+  ]
+}

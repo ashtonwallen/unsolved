@@ -1,0 +1,45 @@
+{
+  "hitTime": 112,
+  "totalHits": 1,
+  "textQuery": "\"Mounet\"",
+  "id": {
+    "acronym": "nfp",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-30"
+    }
+  },
+  "totalHitsInSnippets": 1,
+  "snippetPages": [
+    {
+      "page": 6,
+      "pageLabel": "6",
+      "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Mounet%22&ref=anno-search&seite=6",
+      "snippets": [
+        {
+          "page": 6,
+          "pageLabel": "6",
+          "text": "...Ehren Edison'&laquo; eine Soiree, zu der sich die Spitzen de&laquo; Tont-<br/>Paris einfanden. Die Produktionen der Schauspieler <span class=\"snp_txt_hl\">Mounet-Sully&raquo;</span><br/>Coquelin cackot und Bcrr vom The&uuml;tre Fronyai&laquo;, de&laquo; Fr&auml;ulein&laquo;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_nfp18890830/image/00000006.tif?hash=5af078d39f1681795824f47dbbbec13c59557c6cc261193d773908fe2e928319329f9ab8be9a5ac9e0a43bf1345a&iiif=/ANNO_nfp18890830/00000006.tif/2234,861,1060,158/424,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Mounet%22&ref=anno-search&seite=6",
+          "imageWidth": 3386,
+          "imageHeight": 5212,
+          "area": {
+            "left": 893,
+            "top": 344,
+            "right": 1317,
+            "bottom": 407
+          },
+          "highlights": [
+            {
+              "left": 322,
+              "top": 24,
+              "right": 416,
+              "bottom": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

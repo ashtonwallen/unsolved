@@ -1,0 +1,187 @@
+{
+  "item": {
+    "source_created": "2011-11-21T00:00:00Z",
+    "restriction": "Use digital images. Original served only by appointment because material requires special handling. For more information see: (http://www.loc.gov/rr/print/info/617_apptonly.html)",
+    "other_number": "",
+    "resource_links": [
+      "https://hdl.loc.gov/loc.pnp/ppmsca.32077",
+      "https://hdl.loc.gov/loc.pnp/ppmsca.32078"
+    ],
+    "title": "[Unidentified soldier in Union uniform with two Colt revolvers and cavalry sword in front of painted backdrop showing encampment]",
+    "related_items": [],
+    "medium_brief": "1 photograph :",
+    "service_medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077r.jpg",
+    "collections": [
+      {
+        "code": "civwar",
+        "link": "https://www.loc.gov/pictures/collection/civwar/",
+        "title": "Civil War"
+      },
+      {
+        "code": "lilj",
+        "link": "https://www.loc.gov/pictures/collection/lilj/",
+        "title": "Liljenquist Family Collection of Civil War Photographs"
+      }
+    ],
+    "part_of_group": null,
+    "stmt_of_responsibility": "",
+    "other_titles": "",
+    "link": "https://www.loc.gov/pictures/item/2011661470/",
+    "other_control_numbers": [
+      "17052436"
+    ],
+    "notes": [
+      {
+        "note": "Title devised by Library staff.",
+        "label": null
+      },
+      {
+        "note": "Handwritten note in case: \"Cyrus hear i will send you my likeness to remember me dear brother.\"",
+        "label": null
+      },
+      {
+        "note": "Case: Berg, no. 3-67.",
+        "label": null
+      },
+      {
+        "note": "Same backdrop used in photographs processed as AMB/TIN no. 2178 and AMB/TIN no. 2373.",
+        "label": null
+      },
+      {
+        "note": "Gift; Tom Liljenquist; 2011; (DLC/PP-2012:127).",
+        "label": null
+      },
+      {
+        "note": "More information about this collection is available at http://hdl.loc.gov/loc.pnp/pp.lilj",
+        "label": null
+      },
+      {
+        "note": "Forms part of: Liljenquist Family Collection of Civil War Photographs (Library of Congress).",
+        "label": null
+      },
+      {
+        "note": "NewsetLilj02",
+        "label": null
+      },
+      {
+        "note": "pp/liljunion",
+        "label": null
+      }
+    ],
+    "modified": "2021-08-05T17:26:50Z",
+    "summary": "",
+    "formats": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Ambrotypes--1860-1870.",
+        "title": "Ambrotypes--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Manuscripts--1860-1870.",
+        "title": "Manuscripts--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=format&q=Portrait%20photographs--1860-1870.",
+        "title": "Portrait photographs--1860-1870."
+      }
+    ],
+    "marc": "https://www.loc.gov/pictures/item/2011661470/marc/",
+    "mediums": [
+      {
+        "medium": "1 photograph : sixth-plate ambrotype ; 9.4 x 8.3 cm (case)",
+        "label": null
+      }
+    ],
+    "group_has_items": false,
+    "thumb_gallery": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077_150px.jpg",
+    "rights_information": "No known restrictions on publication.",
+    "display_offsite": true,
+    "related_names": [],
+    "created_published": "[between 1861 and 1865]",
+    "title_translation": "",
+    "id": "2011661470",
+    "contents": "",
+    "raw_collections": [
+      "ambtin",
+      "civwar",
+      "diof",
+      "flickrlilj",
+      "lilj",
+      "pp"
+    ],
+    "call_number": "AMB/TIN no. 2774 [P&P]",
+    "sort_date": "1861",
+    "subjects": [
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States.--Army--People--1860-1870.",
+        "title": "United States.--Army--People--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Soldiers--Union--1860-1870.",
+        "title": "Soldiers--Union--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Military%20uniforms--Union--1860-1870.",
+        "title": "Military uniforms--Union--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Daggers%20%26%20swords--1860-1870.",
+        "title": "Daggers & swords--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Handguns--1860-1870.",
+        "title": "Handguns--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=Backdrops--1860-1870.",
+        "title": "Backdrops--1860-1870."
+      },
+      {
+        "link": "https://www.loc.gov/pictures/related/?fi=subject&q=United%20States--History--Civil%20War%2C%201861-1865--Military%20personnel--Union.",
+        "title": "United States--History--Civil War, 1861-1865--Military personnel--Union."
+      }
+    ],
+    "source_modified": "2021-07-21T10:15:36Z",
+    "part_of": "Ambrotype/Tintype filing series (Library of Congress)\nLiljenquist Family collection (Library of Congress)",
+    "terms": [],
+    "reproduction_number": "LC-DIG-ppmsca-32077 (digital file from original item, photo)\nLC-DIG-ppmsca-32078 (digital file from original item, manuscript)",
+    "repository": "Library of Congress Prints and Photographs Division Washington, D.C. 20540 USA http://hdl.loc.gov/loc.pnp/pp.print",
+    "service_low": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077_150px.jpg",
+    "date": "[between 1861 and 1865]",
+    "created": "2021-08-05T17:26:46Z",
+    "control_number": "2011661470",
+    "place": [
+      {
+        "latitude": "",
+        "link": "https://www.loc.gov/pictures/related/?fi=place&q=United%20States",
+        "longitude": "",
+        "title": "United States"
+      }
+    ],
+    "creators": [],
+    "created_published_date": "[between 1861 and 1865]"
+  },
+  "links": {
+    "json": "https://www.loc.gov/pictures/resource/ppmsca.32077/?fo=json",
+    "html": "https://www.loc.gov/pictures/resource/ppmsca.32077/"
+  },
+  "resource": {
+    "note": "digital file from original item, photo",
+    "medium": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077r.jpg",
+    "largest": "https://memory.loc.gov/pp/notdig.gif",
+    "largest_s": 0,
+    "url": "https://hdl.loc.gov/loc.pnp/ppmsca.32077",
+    "medium_s": 91337,
+    "small_s": 18481,
+    "large": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077v.jpg",
+    "item": "32077",
+    "larger_s": 99990328,
+    "large_s": 435644,
+    "external": null,
+    "larger": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/32000/32077u.tif",
+    "aggregate": "ppmsca",
+    "small": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077_150px.jpg",
+    "id": "ppmsca.32077",
+    "link": "https://www.loc.gov/pictures/resource/ppmsca.32077/"
+  },
+  "collection": null
+}

@@ -1,0 +1,90 @@
+[
+  [
+    "52376-03",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/adlytle2-1615251985-2.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53887-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/table-1605618034-20.png']' returned non-zero exit status 60."
+  ],
+  [
+    "53711-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/29pp6366j-1590664962-47.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "54304-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/masterpnpc-1605668815-43.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "54304-02",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/img746-1605668875-16.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "54304-03",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/img744-1605669002-57.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "54304-04",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/31pp7072a-1605669074-80.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm54acdv-1449027594-98.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-02",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm04acdv-1449027692-10.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-03",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm60acdv-1449027765-29.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-04",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm11half-1449027900-5.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-05",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm15quar-1449027978-79.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-06",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm56cqua-1449028278-21.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "53937-07",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/palm59aqua-1449028349-2.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56301-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/01-1598281262-71.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56301-02",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/02-1598281287-58.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56301-03",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/03-1598281346-34.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56301-04",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/04-1598281377-19.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56554-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/artisthw18-1574690351-28.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56153-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/badgeimg93-1536410044-31.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56202-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/pottsdamambr-1511568893-10.jpg']' returned non-zero exit status 60."
+  ],
+  [
+    "56625-01",
+    "Command '['curl.exe', '-fsSL', '--retry', '1', '--max-time', '25', '-A', 'CivilWarBackdropResearch/1.0 (independent historical catalog image research)', 'https://atavist-migration-2.newspackstaging.com/wp-content/uploads/2015/09/ps02-1465081285-86.jpg']' returned non-zero exit status 60."
+  ]
+]

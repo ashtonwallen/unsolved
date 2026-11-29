@@ -1,0 +1,397 @@
+{
+  "data": [
+    {
+      "id": 295,
+      "title": "Der Komet 0295",
+      "date": "1890-11-15",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/295/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/295/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/295/pages/2",
+          "snippet": "… beitragen.\nEine Katze für 240,000 Gulden.\nLondon wurde dieser Tage im Krystallpalast die\n22. National-Kazenschau abgehalten. Es waren\nnahezu 600 Razen ausgestellt. Bei …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 294,
+      "title": "Der Komet 0294",
+      "date": "1890-11-08",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/294/9",
+      "matching_pages": [
+        9
+      ],
+      "hits": [
+        {
+          "page": 9,
+          "url": "https://komet-archiv.de/archive/294/9",
+          "api_url": "https://komet-archiv.de/api/v1/issues/294/pages/9",
+          "snippet": "… der Truppe\nweiden.\nParis, 29.\nUnglücksfall auf der Bühne.\nOktober. Im Marseiller Krystallpalast, wo gestern\nein Militär-Spektakelstück Formosa\" aufgeführt\nwurde, wälzten sich nach einem …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "title": "Der Komet 0270",
+      "date": "1890-05-24",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/270/3",
+      "matching_pages": [
+        3
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/270/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/270/pages/3",
+          "snippet": "… Lang, Bolzenschießen,\nViele Handelsleute.\nVermischtes.\nDer Entwurf des Prospekts der neuen\nBerliner Krystallpalast-Gesellschaft, der demnächst\nzur Veröffentlichung gelangen soll, liegt vor: Die\nGesellschaft will …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "title": "Der Komet 0189",
+      "date": "1888-11-03",
+      "year": 1888,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/189/15",
+      "matching_pages": [
+        15
+      ],
+      "hits": [
+        {
+          "page": 15,
+          "url": "https://komet-archiv.de/archive/189/15",
+          "api_url": "https://komet-archiv.de/api/v1/issues/189/pages/15",
+          "snippet": "… als Erfindungen erwiesen.\nEine Katzen-Ausstellung wird gegen\nwärtig in London im Krystallpalast abge-\nhalten. 524 Kazen aller verschiedenen Arten\nrepräsentiren sich dort den Freunden des …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "title": "Der Komet 0159",
+      "date": "1888-04-07",
+      "year": 1888,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/159/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/159/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/159/pages/2",
+          "snippet": "… Caroussel.\neines seiner Mitglieder, Herrn Panorama-\nMünchen, 23. März. Seltener Thier-\nIm Krystallpalast:\nBesizer Georg Freund aus Fürth, verloren. transport. Den hiesigen Centralbahnhof passirte\nTroßdem …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "Der Komet 0127",
+      "date": "1887-05-21",
+      "year": 1887,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/127/9",
+      "matching_pages": [
+        9,
+        7
+      ],
+      "hits": [
+        {
+          "page": 9,
+          "url": "https://komet-archiv.de/archive/127/9",
+          "api_url": "https://komet-archiv.de/api/v1/issues/127/pages/9",
+          "snippet": "… zahlen sei. Uebrigens könne man in der großen Kellerhalle des Franziskanerkellers\nDer Krystallpalast mit dem Circus absorbirt ja einen kleinen Theil versichern, ein Viertel seine …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 7,
+          "url": "https://komet-archiv.de/archive/127/7",
+          "api_url": "https://komet-archiv.de/api/v1/issues/127/pages/7",
+          "snippet": "… Anfragen ſende\nohne Bude wird sofort zu kaufen\ngesucht.\n[540\nF. Graeber, Crystallpalast, Leipzig.\nZu verkaufen\neine elegant eingerichtete russische\nSchaukel mit besonderen Sicherheits-\nvorrichtungen, enthaltend …",
+          "match_type": "approximate"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Der Komet 0114",
+      "date": "1887-01-11",
+      "year": 1887,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/114/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/114/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/114/pages/2",
+          "snippet": "… tritt Internationalen Artisten-Genossenschaft, im\nder Bajazzo herein mit einer Guitarre, singt Krystall-\nPalast, das auf den 13. Januar fest-\nund tanzt in einer schrecklichen Weise …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Der Komet 0097",
+      "date": "1886-07-20",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/97/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/97/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/97/pages/2",
+          "snippet": "… Circus bildet.\nmeister Herrn Kaufmann ein oder eine Ab- Vergnügungs-Etablissement den \nKrystallpalast,\nschrift und behalte das Original. Man bittet\num Resultat der Sache, wie …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Der Komet 0096",
+      "date": "1886-07-10",
+      "year": 1886,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/96/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/96/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/96/pages/2",
+          "snippet": "… gymnastischen Produktionen\naller Art giebt es bei Barnum eine Reichhal- Circus im Krystallpalast wächst von Tag zu\ntigkeit, die unmöglich übertroffen werden kann, Tag und …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Der Komet 0095",
+      "date": "1886-07-01",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/95/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/95/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/95/pages/2",
+          "snippet": "… nicht zu sehr vom Publikum be-\nbaten und die japanischen Jongleure und das Kryſtallpalaſt \ndas Däumlings-Ehepaar General läftigt und ausgezeichnet verpflegt werden solle.\nMädchen am …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Der Komet 0091",
+      "date": "1886-05-20",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/91/3",
+      "matching_pages": [
+        3
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/91/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/91/pages/3",
+          "snippet": "… noch mit Gasvorrichtung, wie das=\njenige, was zur Zeit in London\nim Krystallpalast, in Paris im\ngroßen Hypodrom, in Brüssel, in\nKöln und in Berlin …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Der Komet 0090",
+      "date": "1886-05-10",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/90/5",
+      "matching_pages": [
+        5
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/90/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/90/pages/5",
+          "snippet": "… Stadt Augsburg, Mark- wiederholt gesehen worden, \nberuht also auf\ndoch ist im Krystallpalast, der Centralhalle und cransstädter Bierhalle, Kändlers Restaurant, \nreinen Vermuthungen bezw. auf Erfindung …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Der Komet 0083",
+      "date": "1886-03-01",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/83/9",
+      "matching_pages": [
+        9
+      ],
+      "hits": [
+        {
+          "page": 9,
+          "url": "https://komet-archiv.de/archive/83/9",
+          "api_url": "https://komet-archiv.de/api/v1/issues/83/pages/9",
+          "snippet": "… neu engagirten Kräfte, detselbigte Haus \nsind?\nwelche vom 1. März an im Krystallpalast außer dem Vicewirth einen gänzlich unpartei- nich sehre scheene gedhan haben: aber …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Der Komet 0079",
+      "date": "1886-01-20",
+      "year": 1886,
+      "page_count": 12,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/79/5",
+      "matching_pages": [
+        5
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/79/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/79/pages/5",
+          "snippet": "… glänzen, nämlich die Damen der angesehene Leipziger Sportsleute und Hunde-\nFaschingszeit. Im Krystallpalast fand am Demimonde, welche es besonders lieben, halb liebhaber bereit erklärt, zum …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "Der Komet 0078",
+      "date": "1886-01-10",
+      "year": 1886,
+      "page_count": 12,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/78/5",
+      "matching_pages": [
+        5
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/78/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/78/pages/5",
+          "snippet": "… Hannover. Café Köster (Reichsstraße) Da finden wir im Affenhause den ebenso\nim Krystallpalast ein zweites „Populäres\nKünstler - Concert\" veranstaltet unter Mit- Concertfänger-Gesellschaft Christoph aus …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Der Komet 0077",
+      "date": "1886-01-01",
+      "year": 1886,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/77/5",
+      "matching_pages": [
+        5
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/77/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/77/pages/5",
+          "snippet": "… aufgenommen, ganz Europa. \nist \nnicht erfüllt worden; wohl so mancher lerpersonal im Krystallpalast betreffend, so sind\nDurch einen Zufall sollte er seine jetzige Kunst, Traum …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "title": "Der Komet 0157",
+      "date": "1888-03-21",
+      "year": 1888,
+      "page_count": 18,
+      "score": 50,
+      "url": "https://komet-archiv.de/archive/157/5",
+      "matching_pages": [
+        5
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/157/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/157/pages/5",
+          "snippet": "… Mark zu zahlen, für den Fall, auch ganz vorzüglich zu so einem Crystallpalast, \nPappfiguren, ohne jeden charakteristischen Aus-\ndaß er auf dem hiesigen Meßplaze \nallein …",
+          "match_type": "approximate"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "query": "Krystallpalast",
+    "total_issues": 17,
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 30,
+    "search_mode": "full_archive",
+    "snippet_pages_per_issue": 5,
+    "from_year": 1886,
+    "to_year": 1890,
+    "rights": {
+      "license_id": "KOMET-Archive-NC-1.0",
+      "license_url": "https://komet-archiv.de/lizenz",
+      "scope": "Only rights KOMET is entitled to grant; individual item rights are not automatically cleared.",
+      "permitted_uses": [
+        "private_noncommercial",
+        "scholarly_noncommercial"
+      ],
+      "commercial_use": "Separate permission where protected rights require it.",
+      "exceptions": "Public-domain material, statutory permissions and third-party rights remain unaffected."
+    },
+    "ocr_notice": "Automatische OCR kann Fehler enthalten. Fundstellen im Scan prüfen und die URL der jeweiligen Archivseite zitieren."
+  },
+  "links": {
+    "self": "https://komet-archiv.de/api/v1/search?q=Krystallpalast&from_year=1886&to_year=1890&page=1&sort=relevance&per_page=30",
+    "next": null,
+    "previous": null
+  }
+}

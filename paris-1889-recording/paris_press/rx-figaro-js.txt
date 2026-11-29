@@ -1,0 +1,8 @@
+/_next/static/chunks/4bd1b696-7e26c7a17cd7f157.js
+/_next/static/chunks/3794-82f63f30e84b9773.js
+/_next/static/chunks/main-app-d5cd289a26844830.js
+/_next/static/chunks/app/loading-1d329c80d1f33f88.js
+/_next/static/chunks/1569-e30fe07e0f1f1ad9.js
+/_next/static/chunks/app/global-error-255217eeb549a004.js
+/_next/static/chunks/polyfills-42372ed130431b0a.js
+/_next/static/chunks/webpack-c90ecd699874b7e2.js

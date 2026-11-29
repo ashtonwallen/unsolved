@@ -1,0 +1,2238 @@
+{
+  "commons": {
+    "processed": 321,
+    "ranked": 321,
+    "valid": 321,
+    "entries": [
+      {
+        "image": "image-cache\\66498121.jpg",
+        "max_score": 0.9235579371452332
+      },
+      {
+        "image": "image-cache\\66458488.jpg",
+        "max_score": 0.8768320679664612
+      },
+      {
+        "image": "image-cache\\66488837.jpg",
+        "max_score": 0.3277931213378906
+      },
+      {
+        "image": "image-cache\\66613045.jpg",
+        "max_score": 0.30137836933135986
+      },
+      {
+        "image": "image-cache\\66614189.jpg",
+        "max_score": 0.29871243238449097
+      },
+      {
+        "image": "image-cache\\66614150.jpg",
+        "max_score": 0.2977781891822815
+      },
+      {
+        "image": "image-cache\\66620266.jpg",
+        "max_score": 0.2974981665611267
+      },
+      {
+        "image": "image-cache\\66603997.jpg",
+        "max_score": 0.29336118698120117
+      },
+      {
+        "image": "image-cache\\90101720.jpg",
+        "max_score": 0.2915218472480774
+      },
+      {
+        "image": "image-cache\\66619345.jpg",
+        "max_score": 0.2912389934062958
+      },
+      {
+        "image": "image-cache\\66611392.jpg",
+        "max_score": 0.2898527979850769
+      },
+      {
+        "image": "image-cache\\66462933.jpg",
+        "max_score": 0.2870372235774994
+      },
+      {
+        "image": "image-cache\\66608237.jpg",
+        "max_score": 0.2861686646938324
+      },
+      {
+        "image": "image-cache\\66599956.jpg",
+        "max_score": 0.2854993939399719
+      },
+      {
+        "image": "image-cache\\66621273.jpg",
+        "max_score": 0.28462356328964233
+      },
+      {
+        "image": "image-cache\\66469344.jpg",
+        "max_score": 0.28433412313461304
+      },
+      {
+        "image": "image-cache\\66601537.jpg",
+        "max_score": 0.28301745653152466
+      },
+      {
+        "image": "image-cache\\117541209.jpg",
+        "max_score": 0.28129246830940247
+      },
+      {
+        "image": "image-cache\\66615375.jpg",
+        "max_score": 0.27952226996421814
+      },
+      {
+        "image": "image-cache\\66618288.jpg",
+        "max_score": 0.2779214680194855
+      },
+      {
+        "image": "image-cache\\66483848.jpg",
+        "max_score": 0.2774399220943451
+      },
+      {
+        "image": "image-cache\\66620991.jpg",
+        "max_score": 0.2768242359161377
+      },
+      {
+        "image": "image-cache\\66613165.jpg",
+        "max_score": 0.2756281793117523
+      },
+      {
+        "image": "image-cache\\66505504.jpg",
+        "max_score": 0.27517077326774597
+      },
+      {
+        "image": "image-cache\\66490277.jpg",
+        "max_score": 0.2729043662548065
+      },
+      {
+        "image": "image-cache\\66486529.jpg",
+        "max_score": 0.27094921469688416
+      },
+      {
+        "image": "image-cache\\66618982.jpg",
+        "max_score": 0.2673989236354828
+      },
+      {
+        "image": "image-cache\\66621356.jpg",
+        "max_score": 0.26730474829673767
+      },
+      {
+        "image": "image-cache\\66486071.jpg",
+        "max_score": 0.2668941915035248
+      },
+      {
+        "image": "image-cache\\66608630.jpg",
+        "max_score": 0.2665793299674988
+      },
+      {
+        "image": "image-cache\\66619807.jpg",
+        "max_score": 0.26624494791030884
+      },
+      {
+        "image": "image-cache\\66603830.jpg",
+        "max_score": 0.2652894854545593
+      },
+      {
+        "image": "image-cache\\66484893.jpg",
+        "max_score": 0.26514384150505066
+      },
+      {
+        "image": "image-cache\\66620391.jpg",
+        "max_score": 0.2649460434913635
+      },
+      {
+        "image": "image-cache\\66458780.jpg",
+        "max_score": 0.26487722992897034
+      },
+      {
+        "image": "image-cache\\66599853.jpg",
+        "max_score": 0.26470717787742615
+      },
+      {
+        "image": "image-cache\\66488762.jpg",
+        "max_score": 0.26406872272491455
+      },
+      {
+        "image": "image-cache\\66619071.jpg",
+        "max_score": 0.26371297240257263
+      },
+      {
+        "image": "image-cache\\66603805.jpg",
+        "max_score": 0.2635840177536011
+      },
+      {
+        "image": "image-cache\\66492323.jpg",
+        "max_score": 0.26357996463775635
+      },
+      {
+        "image": "image-cache\\66612969.jpg",
+        "max_score": 0.26294437050819397
+      },
+      {
+        "image": "image-cache\\93608510.jpg",
+        "max_score": 0.2627587914466858
+      },
+      {
+        "image": "image-cache\\66487842.jpg",
+        "max_score": 0.2625032365322113
+      },
+      {
+        "image": "image-cache\\66457935.jpg",
+        "max_score": 0.26210466027259827
+      },
+      {
+        "image": "image-cache\\66620150.jpg",
+        "max_score": 0.261586993932724
+      },
+      {
+        "image": "image-cache\\66461513.jpg",
+        "max_score": 0.2614820599555969
+      },
+      {
+        "image": "image-cache\\66611358.jpg",
+        "max_score": 0.26116546988487244
+      },
+      {
+        "image": "image-cache\\66608205.jpg",
+        "max_score": 0.2609463334083557
+      },
+      {
+        "image": "image-cache\\66621218.jpg",
+        "max_score": 0.2597889006137848
+      },
+      {
+        "image": "image-cache\\66620730.jpg",
+        "max_score": 0.25920620560646057
+      },
+      {
+        "image": "image-cache\\66620437.jpg",
+        "max_score": 0.2590968906879425
+      },
+      {
+        "image": "image-cache\\66618327.jpg",
+        "max_score": 0.2589651048183441
+      },
+      {
+        "image": "image-cache\\66482114.jpg",
+        "max_score": 0.2589639723300934
+      },
+      {
+        "image": "image-cache\\66504813.jpg",
+        "max_score": 0.2585815489292145
+      },
+      {
+        "image": "image-cache\\66472731.jpg",
+        "max_score": 0.2584388256072998
+      },
+      {
+        "image": "image-cache\\66492916.jpg",
+        "max_score": 0.25756388902664185
+      },
+      {
+        "image": "image-cache\\66616429.jpg",
+        "max_score": 0.25710317492485046
+      },
+      {
+        "image": "image-cache\\66619534.jpg",
+        "max_score": 0.2570877969264984
+      },
+      {
+        "image": "image-cache\\66493994.jpg",
+        "max_score": 0.25629332661628723
+      },
+      {
+        "image": "image-cache\\66485758.jpg",
+        "max_score": 0.2560265362262726
+      },
+      {
+        "image": "image-cache\\66501994.jpg",
+        "max_score": 0.25525036454200745
+      },
+      {
+        "image": "image-cache\\66616913.jpg",
+        "max_score": 0.2552184462547302
+      },
+      {
+        "image": "image-cache\\66467103.jpg",
+        "max_score": 0.25477901101112366
+      },
+      {
+        "image": "image-cache\\66458874.jpg",
+        "max_score": 0.25435298681259155
+      },
+      {
+        "image": "image-cache\\89489852.jpg",
+        "max_score": 0.2538678050041199
+      },
+      {
+        "image": "image-cache\\66619439.jpg",
+        "max_score": 0.25373178720474243
+      },
+      {
+        "image": "image-cache\\66505571.jpg",
+        "max_score": 0.25321924686431885
+      },
+      {
+        "image": "image-cache\\66493595.jpg",
+        "max_score": 0.2531130313873291
+      },
+      {
+        "image": "image-cache\\66469180.jpg",
+        "max_score": 0.25301966071128845
+      },
+      {
+        "image": "image-cache\\66608290.jpg",
+        "max_score": 0.2529016435146332
+      },
+      {
+        "image": "image-cache\\66621194.jpg",
+        "max_score": 0.25288426876068115
+      },
+      {
+        "image": "image-cache\\66620337.jpg",
+        "max_score": 0.2526966631412506
+      },
+      {
+        "image": "image-cache\\66468998.jpg",
+        "max_score": 0.252672016620636
+      },
+      {
+        "image": "image-cache\\66472901.jpg",
+        "max_score": 0.2525354325771332
+      },
+      {
+        "image": "image-cache\\66613226.jpg",
+        "max_score": 0.2522055506706238
+      },
+      {
+        "image": "image-cache\\66467234.jpg",
+        "max_score": 0.2521802484989166
+      },
+      {
+        "image": "image-cache\\66488197.jpg",
+        "max_score": 0.252079576253891
+      },
+      {
+        "image": "image-cache\\66470067.jpg",
+        "max_score": 0.25205469131469727
+      },
+      {
+        "image": "image-cache\\66620892.jpg",
+        "max_score": 0.25174304842948914
+      },
+      {
+        "image": "image-cache\\66618893.jpg",
+        "max_score": 0.25151240825653076
+      },
+      {
+        "image": "image-cache\\66608352.jpg",
+        "max_score": 0.2512971758842468
+      },
+      {
+        "image": "image-cache\\66496354.jpg",
+        "max_score": 0.251260370016098
+      },
+      {
+        "image": "image-cache\\66618672.jpg",
+        "max_score": 0.251254677772522
+      },
+      {
+        "image": "image-cache\\66613173.jpg",
+        "max_score": 0.25122812390327454
+      },
+      {
+        "image": "image-cache\\66620466.jpg",
+        "max_score": 0.25075164437294006
+      },
+      {
+        "image": "image-cache\\66620710.jpg",
+        "max_score": 0.2503601610660553
+      },
+      {
+        "image": "image-cache\\66502442.jpg",
+        "max_score": 0.2497754842042923
+      },
+      {
+        "image": "image-cache\\66482874.jpg",
+        "max_score": 0.249213308095932
+      },
+      {
+        "image": "image-cache\\66601100.jpg",
+        "max_score": 0.24918368458747864
+      },
+      {
+        "image": "image-cache\\66620425.jpg",
+        "max_score": 0.24911285936832428
+      },
+      {
+        "image": "image-cache\\66617995.jpg",
+        "max_score": 0.24897103011608124
+      },
+      {
+        "image": "image-cache\\66487203.jpg",
+        "max_score": 0.24887622892856598
+      },
+      {
+        "image": "image-cache\\66619382.jpg",
+        "max_score": 0.24879711866378784
+      },
+      {
+        "image": "image-cache\\66483130.jpg",
+        "max_score": 0.2482079416513443
+      },
+      {
+        "image": "image-cache\\66617398.jpg",
+        "max_score": 0.2481672614812851
+      },
+      {
+        "image": "image-cache\\118563771.jpg",
+        "max_score": 0.24800413846969604
+      },
+      {
+        "image": "image-cache\\66472811.jpg",
+        "max_score": 0.24785557389259338
+      },
+      {
+        "image": "image-cache\\66617467.jpg",
+        "max_score": 0.2475639283657074
+      },
+      {
+        "image": "image-cache\\66606695.jpg",
+        "max_score": 0.24753375351428986
+      },
+      {
+        "image": "image-cache\\66474128.jpg",
+        "max_score": 0.24735483527183533
+      },
+      {
+        "image": "image-cache\\66612593.jpg",
+        "max_score": 0.24708087742328644
+      },
+      {
+        "image": "image-cache\\66615462.jpg",
+        "max_score": 0.2469276636838913
+      },
+      {
+        "image": "image-cache\\66486108.jpg",
+        "max_score": 0.24691899120807648
+      },
+      {
+        "image": "image-cache\\66620757.jpg",
+        "max_score": 0.2464011311531067
+      },
+      {
+        "image": "image-cache\\66604148.jpg",
+        "max_score": 0.24604995548725128
+      },
+      {
+        "image": "image-cache\\66612891.jpg",
+        "max_score": 0.2455713152885437
+      },
+      {
+        "image": "image-cache\\66492528.jpg",
+        "max_score": 0.2454681247472763
+      },
+      {
+        "image": "image-cache\\66601758.jpg",
+        "max_score": 0.24515284597873688
+      },
+      {
+        "image": "image-cache\\66619883.jpg",
+        "max_score": 0.24457772076129913
+      },
+      {
+        "image": "image-cache\\66493304.jpg",
+        "max_score": 0.24436944723129272
+      },
+      {
+        "image": "image-cache\\66501944.jpg",
+        "max_score": 0.24421757459640503
+      },
+      {
+        "image": "image-cache\\66471535.jpg",
+        "max_score": 0.2439221292734146
+      },
+      {
+        "image": "image-cache\\66601963.jpg",
+        "max_score": 0.24373237788677216
+      },
+      {
+        "image": "image-cache\\66497482.jpg",
+        "max_score": 0.2437056452035904
+      },
+      {
+        "image": "image-cache\\66499641.jpg",
+        "max_score": 0.24318702518939972
+      },
+      {
+        "image": "image-cache\\66461064.jpg",
+        "max_score": 0.2429036945104599
+      },
+      {
+        "image": "image-cache\\66618299.jpg",
+        "max_score": 0.2426358163356781
+      },
+      {
+        "image": "image-cache\\66464688.jpg",
+        "max_score": 0.24257944524288177
+      },
+      {
+        "image": "image-cache\\66503134.jpg",
+        "max_score": 0.24257434904575348
+      },
+      {
+        "image": "image-cache\\66494083.jpg",
+        "max_score": 0.24236340820789337
+      },
+      {
+        "image": "image-cache\\66607041.jpg",
+        "max_score": 0.24194903671741486
+      },
+      {
+        "image": "image-cache\\66620355.jpg",
+        "max_score": 0.24180640280246735
+      },
+      {
+        "image": "image-cache\\66473030.jpg",
+        "max_score": 0.24166232347488403
+      },
+      {
+        "image": "image-cache\\66603540.jpg",
+        "max_score": 0.24099025130271912
+      },
+      {
+        "image": "image-cache\\66610687.jpg",
+        "max_score": 0.24079900979995728
+      },
+      {
+        "image": "image-cache\\66492272.jpg",
+        "max_score": 0.2401902973651886
+      },
+      {
+        "image": "image-cache\\66497290.jpg",
+        "max_score": 0.2400156557559967
+      },
+      {
+        "image": "image-cache\\66621290.jpg",
+        "max_score": 0.23993948101997375
+      },
+      {
+        "image": "image-cache\\66469411.jpg",
+        "max_score": 0.2397664487361908
+      },
+      {
+        "image": "image-cache\\66612873.jpg",
+        "max_score": 0.23972618579864502
+      },
+      {
+        "image": "image-cache\\66502562.jpg",
+        "max_score": 0.23960267007350922
+      },
+      {
+        "image": "image-cache\\66493750.jpg",
+        "max_score": 0.23903600871562958
+      },
+      {
+        "image": "image-cache\\66457879.jpg",
+        "max_score": 0.23900897800922394
+      },
+      {
+        "image": "image-cache\\66465650.jpg",
+        "max_score": 0.23891597986221313
+      },
+      {
+        "image": "image-cache\\66492653.jpg",
+        "max_score": 0.23784950375556946
+      },
+      {
+        "image": "image-cache\\66488734.jpg",
+        "max_score": 0.23764149844646454
+      },
+      {
+        "image": "image-cache\\66601747.jpg",
+        "max_score": 0.23762144148349762
+      },
+      {
+        "image": "image-cache\\66487239.jpg",
+        "max_score": 0.2376166433095932
+      },
+      {
+        "image": "image-cache\\66620489.jpg",
+        "max_score": 0.2376161366701126
+      },
+      {
+        "image": "image-cache\\66482224.jpg",
+        "max_score": 0.23755721747875214
+      },
+      {
+        "image": "image-cache\\66469995.jpg",
+        "max_score": 0.2374098300933838
+      },
+      {
+        "image": "image-cache\\66614324.jpg",
+        "max_score": 0.2370995581150055
+      },
+      {
+        "image": "image-cache\\66601869.jpg",
+        "max_score": 0.23669886589050293
+      },
+      {
+        "image": "image-cache\\66609302.jpg",
+        "max_score": 0.2361529916524887
+      },
+      {
+        "image": "image-cache\\66501824.jpg",
+        "max_score": 0.23592039942741394
+      },
+      {
+        "image": "image-cache\\66471429.jpg",
+        "max_score": 0.23574061691761017
+      },
+      {
+        "image": "image-cache\\66486207.jpg",
+        "max_score": 0.2355218231678009
+      },
+      {
+        "image": "image-cache\\66602056.jpg",
+        "max_score": 0.23537182807922363
+      },
+      {
+        "image": "image-cache\\66465850.jpg",
+        "max_score": 0.23526854813098907
+      },
+      {
+        "image": "image-cache\\66615264.jpg",
+        "max_score": 0.23519298434257507
+      },
+      {
+        "image": "image-cache\\66497052.jpg",
+        "max_score": 0.2350836545228958
+      },
+      {
+        "image": "image-cache\\66612036.jpg",
+        "max_score": 0.2345283180475235
+      },
+      {
+        "image": "image-cache\\66486373.jpg",
+        "max_score": 0.2342347800731659
+      },
+      {
+        "image": "image-cache\\66492574.jpg",
+        "max_score": 0.23420575261116028
+      },
+      {
+        "image": "image-cache\\66497330.jpg",
+        "max_score": 0.23406276106834412
+      },
+      {
+        "image": "image-cache\\66619843.jpg",
+        "max_score": 0.2337169051170349
+      },
+      {
+        "image": "image-cache\\66496825.jpg",
+        "max_score": 0.23353935778141022
+      },
+      {
+        "image": "image-cache\\66492509.jpg",
+        "max_score": 0.23312097787857056
+      },
+      {
+        "image": "image-cache\\66601562.jpg",
+        "max_score": 0.2322753369808197
+      },
+      {
+        "image": "image-cache\\66613095.jpg",
+        "max_score": 0.2321583330631256
+      },
+      {
+        "image": "image-cache\\66471210.jpg",
+        "max_score": 0.23172499239444733
+      },
+      {
+        "image": "image-cache\\66496921.jpg",
+        "max_score": 0.23160846531391144
+      },
+      {
+        "image": "image-cache\\66613759.jpg",
+        "max_score": 0.23141562938690186
+      },
+      {
+        "image": "image-cache\\66459648.jpg",
+        "max_score": 0.23129111528396606
+      },
+      {
+        "image": "image-cache\\66482894.jpg",
+        "max_score": 0.23128126561641693
+      },
+      {
+        "image": "image-cache\\66483700.jpg",
+        "max_score": 0.23114930093288422
+      },
+      {
+        "image": "image-cache\\66602178.jpg",
+        "max_score": 0.23063544929027557
+      },
+      {
+        "image": "image-cache\\66493171.jpg",
+        "max_score": 0.2304825633764267
+      },
+      {
+        "image": "image-cache\\66484955.jpg",
+        "max_score": 0.23047897219657898
+      },
+      {
+        "image": "image-cache\\66612776.jpg",
+        "max_score": 0.23007945716381073
+      },
+      {
+        "image": "image-cache\\66614922.jpg",
+        "max_score": 0.2299213409423828
+      },
+      {
+        "image": "image-cache\\66616709.jpg",
+        "max_score": 0.22988925874233246
+      },
+      {
+        "image": "image-cache\\66485632.jpg",
+        "max_score": 0.22978539764881134
+      },
+      {
+        "image": "image-cache\\66610463.jpg",
+        "max_score": 0.22975756227970123
+      },
+      {
+        "image": "image-cache\\66493128.jpg",
+        "max_score": 0.22973647713661194
+      },
+      {
+        "image": "image-cache\\66487990.jpg",
+        "max_score": 0.22964535653591156
+      },
+      {
+        "image": "image-cache\\66614111.jpg",
+        "max_score": 0.22957563400268555
+      },
+      {
+        "image": "image-cache\\66493150.jpg",
+        "max_score": 0.22951601445674896
+      },
+      {
+        "image": "image-cache\\66610666.jpg",
+        "max_score": 0.22946986556053162
+      },
+      {
+        "image": "image-cache\\66603909.jpg",
+        "max_score": 0.229204460978508
+      },
+      {
+        "image": "image-cache\\66470041.jpg",
+        "max_score": 0.22848303616046906
+      },
+      {
+        "image": "image-cache\\66601794.jpg",
+        "max_score": 0.22829821705818176
+      },
+      {
+        "image": "image-cache\\66472346.jpg",
+        "max_score": 0.22825433313846588
+      },
+      {
+        "image": "image-cache\\66486549.jpg",
+        "max_score": 0.22792914509773254
+      },
+      {
+        "image": "image-cache\\66485364.jpg",
+        "max_score": 0.22782082855701447
+      },
+      {
+        "image": "image-cache\\66496697.jpg",
+        "max_score": 0.22768819332122803
+      },
+      {
+        "image": "image-cache\\66497266.jpg",
+        "max_score": 0.22762656211853027
+      },
+      {
+        "image": "image-cache\\66603849.jpg",
+        "max_score": 0.22711673378944397
+      },
+      {
+        "image": "image-cache\\66498245.jpg",
+        "max_score": 0.2267683744430542
+      },
+      {
+        "image": "image-cache\\66492707.jpg",
+        "max_score": 0.22657999396324158
+      },
+      {
+        "image": "image-cache\\66496860.jpg",
+        "max_score": 0.22645047307014465
+      },
+      {
+        "image": "image-cache\\66620406.jpg",
+        "max_score": 0.22621439397335052
+      },
+      {
+        "image": "image-cache\\66620513.jpg",
+        "max_score": 0.2260306477546692
+      },
+      {
+        "image": "image-cache\\66604457.jpg",
+        "max_score": 0.2259550541639328
+      },
+      {
+        "image": "image-cache\\66497133.jpg",
+        "max_score": 0.22561496496200562
+      },
+      {
+        "image": "image-cache\\66492213.jpg",
+        "max_score": 0.22549861669540405
+      },
+      {
+        "image": "image-cache\\66503014.jpg",
+        "max_score": 0.22544348239898682
+      },
+      {
+        "image": "image-cache\\66601602.jpg",
+        "max_score": 0.22497016191482544
+      },
+      {
+        "image": "image-cache\\66492865.jpg",
+        "max_score": 0.22475367784500122
+      },
+      {
+        "image": "image-cache\\66604449.jpg",
+        "max_score": 0.22461917996406555
+      },
+      {
+        "image": "image-cache\\66611599.jpg",
+        "max_score": 0.22424624860286713
+      },
+      {
+        "image": "image-cache\\66604343.jpg",
+        "max_score": 0.22391800582408905
+      },
+      {
+        "image": "image-cache\\66486239.jpg",
+        "max_score": 0.22376224398612976
+      },
+      {
+        "image": "image-cache\\66493510.jpg",
+        "max_score": 0.2237595170736313
+      },
+      {
+        "image": "image-cache\\66621379.jpg",
+        "max_score": 0.22345301508903503
+      },
+      {
+        "image": "image-cache\\66604222.jpg",
+        "max_score": 0.22340579330921173
+      },
+      {
+        "image": "image-cache\\66604354.jpg",
+        "max_score": 0.2233116179704666
+      },
+      {
+        "image": "image-cache\\66505678.jpg",
+        "max_score": 0.2228877991437912
+      },
+      {
+        "image": "image-cache\\66606495.jpg",
+        "max_score": 0.22272546589374542
+      },
+      {
+        "image": "image-cache\\66502132.jpg",
+        "max_score": 0.2227213978767395
+      },
+      {
+        "image": "image-cache\\66492384.jpg",
+        "max_score": 0.2224792093038559
+      },
+      {
+        "image": "image-cache\\118563906.jpg",
+        "max_score": 0.22243669629096985
+      },
+      {
+        "image": "image-cache\\66492291.jpg",
+        "max_score": 0.22214041650295258
+      },
+      {
+        "image": "image-cache\\66497179.jpg",
+        "max_score": 0.2218327820301056
+      },
+      {
+        "image": "image-cache\\66601658.jpg",
+        "max_score": 0.2218075692653656
+      },
+      {
+        "image": "image-cache\\66493244.jpg",
+        "max_score": 0.22178401052951813
+      },
+      {
+        "image": "image-cache\\66473898.jpg",
+        "max_score": 0.221226304769516
+      },
+      {
+        "image": "image-cache\\66619790.jpg",
+        "max_score": 0.22069355845451355
+      },
+      {
+        "image": "image-cache\\66466708.jpg",
+        "max_score": 0.2205711305141449
+      },
+      {
+        "image": "image-cache\\66604297.jpg",
+        "max_score": 0.22049471735954285
+      },
+      {
+        "image": "image-cache\\66492205.jpg",
+        "max_score": 0.2202044278383255
+      },
+      {
+        "image": "image-cache\\66493549.jpg",
+        "max_score": 0.2201089859008789
+      },
+      {
+        "image": "image-cache\\66492284.jpg",
+        "max_score": 0.21947887539863586
+      },
+      {
+        "image": "image-cache\\66603514.jpg",
+        "max_score": 0.21916905045509338
+      },
+      {
+        "image": "image-cache\\66493410.jpg",
+        "max_score": 0.21882052719593048
+      },
+      {
+        "image": "image-cache\\66610145.jpg",
+        "max_score": 0.21872423589229584
+      },
+      {
+        "image": "image-cache\\66492466.jpg",
+        "max_score": 0.21850945055484772
+      },
+      {
+        "image": "image-cache\\66502632.jpg",
+        "max_score": 0.21843886375427246
+      },
+      {
+        "image": "image-cache\\66603943.jpg",
+        "max_score": 0.21790440380573273
+      },
+      {
+        "image": "image-cache\\66601783.jpg",
+        "max_score": 0.2177204042673111
+      },
+      {
+        "image": "image-cache\\66467379.jpg",
+        "max_score": 0.2175196260213852
+      },
+      {
+        "image": "image-cache\\66620045.jpg",
+        "max_score": 0.21742776036262512
+      },
+      {
+        "image": "image-cache\\66497223.jpg",
+        "max_score": 0.21710100769996643
+      },
+      {
+        "image": "image-cache\\66470598.jpg",
+        "max_score": 0.21709643304347992
+      },
+      {
+        "image": "image-cache\\66604311.jpg",
+        "max_score": 0.21698755025863647
+      },
+      {
+        "image": "image-cache\\66493860.jpg",
+        "max_score": 0.21672312915325165
+      },
+      {
+        "image": "image-cache\\66601646.jpg",
+        "max_score": 0.21648727357387543
+      },
+      {
+        "image": "image-cache\\66611432.jpg",
+        "max_score": 0.2163478285074234
+      },
+      {
+        "image": "image-cache\\66602119.jpg",
+        "max_score": 0.21634778380393982
+      },
+      {
+        "image": "image-cache\\66458275.jpg",
+        "max_score": 0.2160099744796753
+      },
+      {
+        "image": "image-cache\\66609800.jpg",
+        "max_score": 0.2158411145210266
+      },
+      {
+        "image": "image-cache\\66604206.jpg",
+        "max_score": 0.2156571000814438
+      },
+      {
+        "image": "image-cache\\66601821.jpg",
+        "max_score": 0.21545100212097168
+      },
+      {
+        "image": "image-cache\\66496730.jpg",
+        "max_score": 0.21513885259628296
+      },
+      {
+        "image": "image-cache\\66601812.jpg",
+        "max_score": 0.21499347686767578
+      },
+      {
+        "image": "image-cache\\66603759.jpg",
+        "max_score": 0.21496030688285828
+      },
+      {
+        "image": "image-cache\\66602639.jpg",
+        "max_score": 0.21475748717784882
+      },
+      {
+        "image": "image-cache\\66602094.jpg",
+        "max_score": 0.214725524187088
+      },
+      {
+        "image": "image-cache\\66476374.jpg",
+        "max_score": 0.21449702978134155
+      },
+      {
+        "image": "image-cache\\66492357.jpg",
+        "max_score": 0.2143712192773819
+      },
+      {
+        "image": "image-cache\\66604418.jpg",
+        "max_score": 0.21430440247058868
+      },
+      {
+        "image": "image-cache\\66497087.jpg",
+        "max_score": 0.21427644789218903
+      },
+      {
+        "image": "image-cache\\66492304.jpg",
+        "max_score": 0.2133750170469284
+      },
+      {
+        "image": "image-cache\\66483438.jpg",
+        "max_score": 0.21320770680904388
+      },
+      {
+        "image": "image-cache\\66496961.jpg",
+        "max_score": 0.21306779980659485
+      },
+      {
+        "image": "image-cache\\66617846.jpg",
+        "max_score": 0.2128901332616806
+      },
+      {
+        "image": "image-cache\\66479554.jpg",
+        "max_score": 0.2125014364719391
+      },
+      {
+        "image": "image-cache\\66604370.jpg",
+        "max_score": 0.21246087551116943
+      },
+      {
+        "image": "image-cache\\66602029.jpg",
+        "max_score": 0.21117782592773438
+      },
+      {
+        "image": "image-cache\\66482369.jpg",
+        "max_score": 0.2111104279756546
+      },
+      {
+        "image": "image-cache\\66604326.jpg",
+        "max_score": 0.21105827391147614
+      },
+      {
+        "image": "image-cache\\66485971.jpg",
+        "max_score": 0.21062977612018585
+      },
+      {
+        "image": "image-cache\\66601905.jpg",
+        "max_score": 0.21031640470027924
+      },
+      {
+        "image": "image-cache\\66492471.jpg",
+        "max_score": 0.21020467579364777
+      },
+      {
+        "image": "image-cache\\66493002.jpg",
+        "max_score": 0.21005986630916595
+      },
+      {
+        "image": "image-cache\\66493819.jpg",
+        "max_score": 0.20968344807624817
+      },
+      {
+        "image": "image-cache\\66459753.jpg",
+        "max_score": 0.2092442512512207
+      },
+      {
+        "image": "image-cache\\66604667.jpg",
+        "max_score": 0.2090650200843811
+      },
+      {
+        "image": "image-cache\\66601545.jpg",
+        "max_score": 0.20903007686138153
+      },
+      {
+        "image": "image-cache\\66495569.jpg",
+        "max_score": 0.2082364708185196
+      },
+      {
+        "image": "image-cache\\66603641.jpg",
+        "max_score": 0.20813293755054474
+      },
+      {
+        "image": "image-cache\\66485376.jpg",
+        "max_score": 0.2081182599067688
+      },
+      {
+        "image": "image-cache\\66604508.jpg",
+        "max_score": 0.20786680281162262
+      },
+      {
+        "image": "image-cache\\66493706.jpg",
+        "max_score": 0.2070503532886505
+      },
+      {
+        "image": "image-cache\\66502929.jpg",
+        "max_score": 0.20675645768642426
+      },
+      {
+        "image": "image-cache\\66602162.jpg",
+        "max_score": 0.20675384998321533
+      },
+      {
+        "image": "image-cache\\66492599.jpg",
+        "max_score": 0.20671319961547852
+      },
+      {
+        "image": "image-cache\\66497016.jpg",
+        "max_score": 0.20623213052749634
+      },
+      {
+        "image": "image-cache\\66494162.jpg",
+        "max_score": 0.2055208832025528
+      },
+      {
+        "image": "image-cache\\66601511.jpg",
+        "max_score": 0.20543794333934784
+      },
+      {
+        "image": "image-cache\\66497372.jpg",
+        "max_score": 0.2045557200908661
+      },
+      {
+        "image": "image-cache\\66604524.jpg",
+        "max_score": 0.2044742852449417
+      },
+      {
+        "image": "image-cache\\66496654.jpg",
+        "max_score": 0.20399491488933563
+      },
+      {
+        "image": "image-cache\\66616928.jpg",
+        "max_score": 0.20352725684642792
+      },
+      {
+        "image": "image-cache\\66615978.jpg",
+        "max_score": 0.20296847820281982
+      },
+      {
+        "image": "image-cache\\66492399.jpg",
+        "max_score": 0.2028866857290268
+      },
+      {
+        "image": "image-cache\\66492964.jpg",
+        "max_score": 0.20242281258106232
+      },
+      {
+        "image": "image-cache\\66494340.jpg",
+        "max_score": 0.20226427912712097
+      },
+      {
+        "image": "image-cache\\66604399.jpg",
+        "max_score": 0.20214517414569855
+      },
+      {
+        "image": "image-cache\\66492412.jpg",
+        "max_score": 0.20195303857326508
+      },
+      {
+        "image": "image-cache\\66497442.jpg",
+        "max_score": 0.20180480182170868
+      },
+      {
+        "image": "image-cache\\66604490.jpg",
+        "max_score": 0.20171180367469788
+      },
+      {
+        "image": "image-cache\\66604532.jpg",
+        "max_score": 0.20158971846103668
+      },
+      {
+        "image": "image-cache\\66492753.jpg",
+        "max_score": 0.20158013701438904
+      },
+      {
+        "image": "image-cache\\66602138.jpg",
+        "max_score": 0.2009502798318863
+      },
+      {
+        "image": "image-cache\\66492310.jpg",
+        "max_score": 0.2007783055305481
+      },
+      {
+        "image": "image-cache\\66492327.jpg",
+        "max_score": 0.19902214407920837
+      },
+      {
+        "image": "image-cache\\66601918.jpg",
+        "max_score": 0.1989656686782837
+      },
+      {
+        "image": "image-cache\\66603451.jpg",
+        "max_score": 0.19885733723640442
+      },
+      {
+        "image": "image-cache\\66493099.jpg",
+        "max_score": 0.19846628606319427
+      },
+      {
+        "image": "image-cache\\66493473.jpg",
+        "max_score": 0.19825060665607452
+      },
+      {
+        "image": "image-cache\\66492344.jpg",
+        "max_score": 0.19756977260112762
+      },
+      {
+        "image": "image-cache\\66604238.jpg",
+        "max_score": 0.19734704494476318
+      },
+      {
+        "image": "image-cache\\66603431.jpg",
+        "max_score": 0.197212815284729
+      },
+      {
+        "image": "image-cache\\66492432.jpg",
+        "max_score": 0.19683349132537842
+      },
+      {
+        "image": "image-cache\\66492248.jpg",
+        "max_score": 0.19617526233196259
+      },
+      {
+        "image": "image-cache\\66492809.jpg",
+        "max_score": 0.19576029479503632
+      },
+      {
+        "image": "image-cache\\66602129.jpg",
+        "max_score": 0.19546066224575043
+      },
+      {
+        "image": "image-cache\\66604258.jpg",
+        "max_score": 0.19505316019058228
+      },
+      {
+        "image": "image-cache\\66601629.jpg",
+        "max_score": 0.19503584504127502
+      },
+      {
+        "image": "image-cache\\66495107.jpg",
+        "max_score": 0.194742813706398
+      },
+      {
+        "image": "image-cache\\66603008.jpg",
+        "max_score": 0.19412992894649506
+      },
+      {
+        "image": "image-cache\\66603088.jpg",
+        "max_score": 0.19224591553211212
+      },
+      {
+        "image": "image-cache\\66497404.jpg",
+        "max_score": 0.191645085811615
+      },
+      {
+        "image": "image-cache\\66604622.jpg",
+        "max_score": 0.18746960163116455
+      },
+      {
+        "image": "image-cache\\66601847.jpg",
+        "max_score": 0.18731790781021118
+      },
+      {
+        "image": "image-cache\\66493786.jpg",
+        "max_score": 0.1858413815498352
+      },
+      {
+        "image": "image-cache\\66604387.jpg",
+        "max_score": 0.18421334028244019
+      },
+      {
+        "image": "image-cache\\66493036.jpg",
+        "max_score": 0.18229883909225464
+      },
+      {
+        "image": "image-cache\\66602217.jpg",
+        "max_score": 0.17879748344421387
+      },
+      {
+        "image": "image-cache\\66493642.jpg",
+        "max_score": 0.1740901917219162
+      }
+    ]
+  },
+  "loc-supplement": {
+    "processed": 8,
+    "ranked": 8,
+    "valid": 8,
+    "entries": [
+      {
+        "image": "loc-supplement\\66468137.jpg",
+        "max_score": 0.24688385426998138
+      },
+      {
+        "image": "loc-supplement\\66457958.jpg",
+        "max_score": 0.2417992353439331
+      },
+      {
+        "image": "loc-supplement\\66486117.jpg",
+        "max_score": 0.24100376665592194
+      },
+      {
+        "image": "loc-supplement\\66483045.jpg",
+        "max_score": 0.24032579362392426
+      },
+      {
+        "image": "loc-supplement\\66483907.jpg",
+        "max_score": 0.23529963195323944
+      },
+      {
+        "image": "loc-supplement\\66485262.jpg",
+        "max_score": 0.23308797180652618
+      },
+      {
+        "image": "loc-supplement\\66486233.jpg",
+        "max_score": 0.23241686820983887
+      },
+      {
+        "image": "loc-supplement\\66472130.jpg",
+        "max_score": 0.21178704500198364
+      }
+    ]
+  },
+  "trade": {
+    "processed": 130,
+    "ranked": 130,
+    "valid": 130,
+    "entries": [
+      {
+        "image": "trade-cache\\59642-01.jpg",
+        "max_score": 0.3129362165927887
+      },
+      {
+        "image": "trade-cache\\75198-04.jpg",
+        "max_score": 0.3074803352355957
+      },
+      {
+        "image": "trade-cache\\62033-01.jpg",
+        "max_score": 0.29866310954093933
+      },
+      {
+        "image": "trade-cache\\61395-05.jpg",
+        "max_score": 0.2945703864097595
+      },
+      {
+        "image": "trade-cache\\59642-16.jpg",
+        "max_score": 0.2944936454296112
+      },
+      {
+        "image": "trade-cache\\59642-20.jpg",
+        "max_score": 0.2939091622829437
+      },
+      {
+        "image": "trade-cache\\53521-01.jpg",
+        "max_score": 0.2916472852230072
+      },
+      {
+        "image": "trade-cache\\61650-02.jpg",
+        "max_score": 0.28612059354782104
+      },
+      {
+        "image": "trade-cache\\62284-05.jpg",
+        "max_score": 0.28265148401260376
+      },
+      {
+        "image": "trade-cache\\52277-07.jpg",
+        "max_score": 0.28167569637298584
+      },
+      {
+        "image": "trade-cache\\75198-01.jpg",
+        "max_score": 0.27866891026496887
+      },
+      {
+        "image": "trade-cache\\59642-14.jpg",
+        "max_score": 0.27865859866142273
+      },
+      {
+        "image": "trade-cache\\59642-24.jpg",
+        "max_score": 0.2784304618835449
+      },
+      {
+        "image": "trade-cache\\59642-17.jpg",
+        "max_score": 0.2783816158771515
+      },
+      {
+        "image": "trade-cache\\62284-03.jpg",
+        "max_score": 0.27740055322647095
+      },
+      {
+        "image": "trade-cache\\59642-18.jpg",
+        "max_score": 0.2765149176120758
+      },
+      {
+        "image": "trade-cache\\56186-02.jpg",
+        "max_score": 0.2749308943748474
+      },
+      {
+        "image": "trade-cache\\52277-06.jpg",
+        "max_score": 0.2742287516593933
+      },
+      {
+        "image": "trade-cache\\61579-05.jpg",
+        "max_score": 0.27340254187583923
+      },
+      {
+        "image": "trade-cache\\59642-29.jpg",
+        "max_score": 0.2731141149997711
+      },
+      {
+        "image": "trade-cache\\59642-31.jpg",
+        "max_score": 0.27291929721832275
+      },
+      {
+        "image": "trade-cache\\62284-02.jpg",
+        "max_score": 0.2722971439361572
+      },
+      {
+        "image": "trade-cache\\52277-18.jpg",
+        "max_score": 0.27200835943222046
+      },
+      {
+        "image": "trade-cache\\76770-01.jpg",
+        "max_score": 0.27173227071762085
+      },
+      {
+        "image": "trade-cache\\61418-01.jpg",
+        "max_score": 0.2713121175765991
+      },
+      {
+        "image": "trade-cache\\76516-01.jpg",
+        "max_score": 0.27107417583465576
+      },
+      {
+        "image": "trade-cache\\61650-01.jpg",
+        "max_score": 0.2707045376300812
+      },
+      {
+        "image": "trade-cache\\56186-01.jpg",
+        "max_score": 0.2703309953212738
+      },
+      {
+        "image": "trade-cache\\52277-19.jpg",
+        "max_score": 0.2700813412666321
+      },
+      {
+        "image": "trade-cache\\59642-11.jpg",
+        "max_score": 0.27000874280929565
+      },
+      {
+        "image": "trade-cache\\76600-01.jpg",
+        "max_score": 0.2699911892414093
+      },
+      {
+        "image": "trade-cache\\52277-15.jpg",
+        "max_score": 0.2686535120010376
+      },
+      {
+        "image": "trade-cache\\61579-04.jpg",
+        "max_score": 0.26858600974082947
+      },
+      {
+        "image": "trade-cache\\52277-04.jpg",
+        "max_score": 0.2681955099105835
+      },
+      {
+        "image": "trade-cache\\62033-03.jpg",
+        "max_score": 0.2678491771221161
+      },
+      {
+        "image": "trade-cache\\59642-02.jpg",
+        "max_score": 0.26762303709983826
+      },
+      {
+        "image": "trade-cache\\56518-01.jpg",
+        "max_score": 0.2668219804763794
+      },
+      {
+        "image": "trade-cache\\59642-06.jpg",
+        "max_score": 0.26585736870765686
+      },
+      {
+        "image": "trade-cache\\59642-09.jpg",
+        "max_score": 0.26574671268463135
+      },
+      {
+        "image": "trade-cache\\59642-03.jpg",
+        "max_score": 0.2655279040336609
+      },
+      {
+        "image": "trade-cache\\61695-02.jpg",
+        "max_score": 0.2622099816799164
+      },
+      {
+        "image": "trade-cache\\52277-03.jpg",
+        "max_score": 0.2614322900772095
+      },
+      {
+        "image": "trade-cache\\52277-21.jpg",
+        "max_score": 0.2609434127807617
+      },
+      {
+        "image": "trade-cache\\61579-02.jpg",
+        "max_score": 0.26071494817733765
+      },
+      {
+        "image": "trade-cache\\76600-02.jpg",
+        "max_score": 0.2604738771915436
+      },
+      {
+        "image": "trade-cache\\59642-27.jpg",
+        "max_score": 0.2598910927772522
+      },
+      {
+        "image": "trade-cache\\59642-10.jpg",
+        "max_score": 0.259258508682251
+      },
+      {
+        "image": "trade-cache\\59642-08.jpg",
+        "max_score": 0.25921276211738586
+      },
+      {
+        "image": "trade-cache\\61906-01.jpg",
+        "max_score": 0.25879377126693726
+      },
+      {
+        "image": "trade-cache\\59642-05.jpg",
+        "max_score": 0.25831326842308044
+      },
+      {
+        "image": "trade-cache\\52277-08.jpg",
+        "max_score": 0.2576996684074402
+      },
+      {
+        "image": "trade-cache\\59642-15.jpg",
+        "max_score": 0.25554677844047546
+      },
+      {
+        "image": "trade-cache\\59642-04.jpg",
+        "max_score": 0.2554764747619629
+      },
+      {
+        "image": "trade-cache\\52277-25.jpg",
+        "max_score": 0.25496530532836914
+      },
+      {
+        "image": "trade-cache\\61579-09.jpg",
+        "max_score": 0.2547803223133087
+      },
+      {
+        "image": "trade-cache\\62033-02.jpg",
+        "max_score": 0.25471851229667664
+      },
+      {
+        "image": "trade-cache\\59642-30.jpg",
+        "max_score": 0.25421378016471863
+      },
+      {
+        "image": "trade-cache\\52277-10.jpg",
+        "max_score": 0.2531985938549042
+      },
+      {
+        "image": "trade-cache\\59642-22.jpg",
+        "max_score": 0.2529734969139099
+      },
+      {
+        "image": "trade-cache\\52277-20.jpg",
+        "max_score": 0.25285473465919495
+      },
+      {
+        "image": "trade-cache\\59642-19.jpg",
+        "max_score": 0.2524971067905426
+      },
+      {
+        "image": "trade-cache\\59642-25.jpg",
+        "max_score": 0.2516940236091614
+      },
+      {
+        "image": "trade-cache\\52376-02.jpg",
+        "max_score": 0.2516862452030182
+      },
+      {
+        "image": "trade-cache\\75198-02.jpg",
+        "max_score": 0.2516242265701294
+      },
+      {
+        "image": "trade-cache\\52277-01.jpg",
+        "max_score": 0.250849187374115
+      },
+      {
+        "image": "trade-cache\\52277-24.jpg",
+        "max_score": 0.2505980134010315
+      },
+      {
+        "image": "trade-cache\\59642-13.jpg",
+        "max_score": 0.25033578276634216
+      },
+      {
+        "image": "trade-cache\\59642-21.jpg",
+        "max_score": 0.2501959502696991
+      },
+      {
+        "image": "trade-cache\\59642-23.jpg",
+        "max_score": 0.24963003396987915
+      },
+      {
+        "image": "trade-cache\\52277-05.jpg",
+        "max_score": 0.2485239952802658
+      },
+      {
+        "image": "trade-cache\\76282-01.jpg",
+        "max_score": 0.2483292818069458
+      },
+      {
+        "image": "trade-cache\\59998-01.jpg",
+        "max_score": 0.24826644361019135
+      },
+      {
+        "image": "trade-cache\\52277-12.jpg",
+        "max_score": 0.2481311857700348
+      },
+      {
+        "image": "trade-cache\\75895-02.jpg",
+        "max_score": 0.2471274733543396
+      },
+      {
+        "image": "trade-cache\\62284-01.jpg",
+        "max_score": 0.24637329578399658
+      },
+      {
+        "image": "trade-cache\\61579-07.jpg",
+        "max_score": 0.24606816470623016
+      },
+      {
+        "image": "trade-cache\\74908-01.jpg",
+        "max_score": 0.24461746215820312
+      },
+      {
+        "image": "trade-cache\\52277-14.jpg",
+        "max_score": 0.24409319460391998
+      },
+      {
+        "image": "trade-cache\\59642-28.jpg",
+        "max_score": 0.24344560503959656
+      },
+      {
+        "image": "trade-cache\\52277-22.jpg",
+        "max_score": 0.2434433251619339
+      },
+      {
+        "image": "trade-cache\\75221-02.jpg",
+        "max_score": 0.243343323469162
+      },
+      {
+        "image": "trade-cache\\77191-06.jpg",
+        "max_score": 0.2431403547525406
+      },
+      {
+        "image": "trade-cache\\75378-01.jpg",
+        "max_score": 0.24261696636676788
+      },
+      {
+        "image": "trade-cache\\75895-01.jpg",
+        "max_score": 0.2419845312833786
+      },
+      {
+        "image": "trade-cache\\75221-03.jpg",
+        "max_score": 0.24144315719604492
+      },
+      {
+        "image": "trade-cache\\52376-01.jpg",
+        "max_score": 0.24078352749347687
+      },
+      {
+        "image": "trade-cache\\61395-02.jpg",
+        "max_score": 0.24077539145946503
+      },
+      {
+        "image": "trade-cache\\52277-02.jpg",
+        "max_score": 0.24059198796749115
+      },
+      {
+        "image": "trade-cache\\52277-13.jpg",
+        "max_score": 0.2404932975769043
+      },
+      {
+        "image": "trade-cache\\61395-04.jpg",
+        "max_score": 0.24040313065052032
+      },
+      {
+        "image": "trade-cache\\61395-03.jpg",
+        "max_score": 0.23951074481010437
+      },
+      {
+        "image": "trade-cache\\77191-01.jpg",
+        "max_score": 0.23927725851535797
+      },
+      {
+        "image": "trade-cache\\61579-06.jpg",
+        "max_score": 0.23880185186862946
+      },
+      {
+        "image": "trade-cache\\75221-04.jpg",
+        "max_score": 0.23760299384593964
+      },
+      {
+        "image": "trade-cache\\61579-01.jpg",
+        "max_score": 0.2374124526977539
+      },
+      {
+        "image": "trade-cache\\76971-01.jpg",
+        "max_score": 0.23740918934345245
+      },
+      {
+        "image": "trade-cache\\52277-17.jpg",
+        "max_score": 0.2369299679994583
+      },
+      {
+        "image": "trade-cache\\61579-03.jpg",
+        "max_score": 0.23685495555400848
+      },
+      {
+        "image": "trade-cache\\75221-01.jpg",
+        "max_score": 0.23518268764019012
+      },
+      {
+        "image": "trade-cache\\52277-09.jpg",
+        "max_score": 0.2349812537431717
+      },
+      {
+        "image": "trade-cache\\61579-08.jpg",
+        "max_score": 0.2347422093153
+      },
+      {
+        "image": "trade-cache\\61418-02.jpg",
+        "max_score": 0.23437157273292542
+      },
+      {
+        "image": "trade-cache\\77211-01.jpg",
+        "max_score": 0.2323969155550003
+      },
+      {
+        "image": "trade-cache\\61395-01.jpg",
+        "max_score": 0.23196767270565033
+      },
+      {
+        "image": "trade-cache\\59642-07.jpg",
+        "max_score": 0.23166902363300323
+      },
+      {
+        "image": "trade-cache\\61930-01.jpg",
+        "max_score": 0.23107104003429413
+      },
+      {
+        "image": "trade-cache\\52277-23.jpg",
+        "max_score": 0.2305387705564499
+      },
+      {
+        "image": "trade-cache\\59642-12.jpg",
+        "max_score": 0.22989584505558014
+      },
+      {
+        "image": "trade-cache\\61579-10.jpg",
+        "max_score": 0.22960463166236877
+      },
+      {
+        "image": "trade-cache\\75198-03.jpg",
+        "max_score": 0.22851680219173431
+      },
+      {
+        "image": "trade-cache\\62284-04.jpg",
+        "max_score": 0.22776201367378235
+      },
+      {
+        "image": "trade-cache\\75612-02.jpg",
+        "max_score": 0.226703479886055
+      },
+      {
+        "image": "trade-cache\\62499-01.jpg",
+        "max_score": 0.22535070776939392
+      },
+      {
+        "image": "trade-cache\\77191-07.jpg",
+        "max_score": 0.22500866651535034
+      },
+      {
+        "image": "trade-cache\\75612-01.jpg",
+        "max_score": 0.22456376254558563
+      },
+      {
+        "image": "trade-cache\\52277-11.jpg",
+        "max_score": 0.22389079630374908
+      },
+      {
+        "image": "trade-cache\\59642-26.jpg",
+        "max_score": 0.22300927340984344
+      },
+      {
+        "image": "trade-cache\\52277-16.jpg",
+        "max_score": 0.22258830070495605
+      },
+      {
+        "image": "trade-cache\\62306-01.jpg",
+        "max_score": 0.21447709202766418
+      },
+      {
+        "image": "trade-cache\\75612-04.jpg",
+        "max_score": 0.21360749006271362
+      },
+      {
+        "image": "trade-cache\\77191-03.jpg",
+        "max_score": 0.21130259335041046
+      },
+      {
+        "image": "trade-cache\\77191-09.jpg",
+        "max_score": 0.2081032395362854
+      },
+      {
+        "image": "trade-cache\\61695-01.jpg",
+        "max_score": 0.2062402069568634
+      },
+      {
+        "image": "trade-cache\\77191-10.jpg",
+        "max_score": 0.20494283735752106
+      },
+      {
+        "image": "trade-cache\\77191-02.jpg",
+        "max_score": 0.20494280755519867
+      },
+      {
+        "image": "trade-cache\\77191-05.jpg",
+        "max_score": 0.20238031446933746
+      },
+      {
+        "image": "trade-cache\\75612-03.jpg",
+        "max_score": 0.19664564728736877
+      },
+      {
+        "image": "trade-cache\\77191-04.jpg",
+        "max_score": 0.19098369777202606
+      },
+      {
+        "image": "trade-cache\\75612-05.jpg",
+        "max_score": 0.1909368634223938
+      },
+      {
+        "image": "trade-cache\\77191-08.jpg",
+        "max_score": 0.18648715317249298
+      }
+    ]
+  },
+  "cwps": {
+    "processed": 93,
+    "ranked": 93,
+    "valid": 93,
+    "entries": [
+      {
+        "image": "cwps-cache\\47399-1.jpg",
+        "max_score": 0.3218631148338318
+      },
+      {
+        "image": "cwps-cache\\49659-1.jpg",
+        "max_score": 0.3048410415649414
+      },
+      {
+        "image": "cwps-cache\\12251-1.jpg",
+        "max_score": 0.29968130588531494
+      },
+      {
+        "image": "cwps-cache\\62490-1.jpg",
+        "max_score": 0.29352742433547974
+      },
+      {
+        "image": "cwps-cache\\52602-1.jpg",
+        "max_score": 0.2892553210258484
+      },
+      {
+        "image": "cwps-cache\\62620-1.jpg",
+        "max_score": 0.28648272156715393
+      },
+      {
+        "image": "cwps-cache\\65843-1.jpg",
+        "max_score": 0.28635284304618835
+      },
+      {
+        "image": "cwps-cache\\47492-1.jpg",
+        "max_score": 0.2839546501636505
+      },
+      {
+        "image": "cwps-cache\\9397-1.jpg",
+        "max_score": 0.2821999192237854
+      },
+      {
+        "image": "cwps-cache\\53793-1.jpg",
+        "max_score": 0.27632027864456177
+      },
+      {
+        "image": "cwps-cache\\21272-1.jpg",
+        "max_score": 0.2734561264514923
+      },
+      {
+        "image": "cwps-cache\\34917-1.jpg",
+        "max_score": 0.2699301838874817
+      },
+      {
+        "image": "cwps-cache\\42333-1.jpg",
+        "max_score": 0.26980218291282654
+      },
+      {
+        "image": "cwps-cache\\22701-1.jpg",
+        "max_score": 0.2679104208946228
+      },
+      {
+        "image": "cwps-cache\\12969-1.jpg",
+        "max_score": 0.2656424045562744
+      },
+      {
+        "image": "cwps-cache\\62601-1.jpg",
+        "max_score": 0.2646738588809967
+      },
+      {
+        "image": "cwps-cache\\18699-1.jpg",
+        "max_score": 0.26150625944137573
+      },
+      {
+        "image": "cwps-cache\\16524-1.jpg",
+        "max_score": 0.2612302899360657
+      },
+      {
+        "image": "cwps-cache\\47291-1.jpg",
+        "max_score": 0.26032814383506775
+      },
+      {
+        "image": "cwps-cache\\676-1.jpg",
+        "max_score": 0.26010242104530334
+      },
+      {
+        "image": "cwps-cache\\47285-1.jpg",
+        "max_score": 0.25772520899772644
+      },
+      {
+        "image": "cwps-cache\\62489-1.jpg",
+        "max_score": 0.25733068585395813
+      },
+      {
+        "image": "cwps-cache\\62616-1.jpg",
+        "max_score": 0.25729188323020935
+      },
+      {
+        "image": "cwps-cache\\49658-1.jpg",
+        "max_score": 0.2549963593482971
+      },
+      {
+        "image": "cwps-cache\\48811-1.jpg",
+        "max_score": 0.2544248104095459
+      },
+      {
+        "image": "cwps-cache\\3934-1.jpg",
+        "max_score": 0.25438016653060913
+      },
+      {
+        "image": "cwps-cache\\41634-1.jpg",
+        "max_score": 0.2539112865924835
+      },
+      {
+        "image": "cwps-cache\\35905-1.jpg",
+        "max_score": 0.25233376026153564
+      },
+      {
+        "image": "cwps-cache\\32270-1.jpg",
+        "max_score": 0.25129202008247375
+      },
+      {
+        "image": "cwps-cache\\12271-1.jpg",
+        "max_score": 0.2511204481124878
+      },
+      {
+        "image": "cwps-cache\\22008-1.jpg",
+        "max_score": 0.2504168748855591
+      },
+      {
+        "image": "cwps-cache\\9659-1.jpg",
+        "max_score": 0.24964331090450287
+      },
+      {
+        "image": "cwps-cache\\10161-1.jpg",
+        "max_score": 0.24920038878917694
+      },
+      {
+        "image": "cwps-cache\\65136-1.jpg",
+        "max_score": 0.2490902990102768
+      },
+      {
+        "image": "cwps-cache\\27751-1.jpg",
+        "max_score": 0.2486056089401245
+      },
+      {
+        "image": "cwps-cache\\13672-1.jpg",
+        "max_score": 0.2482239007949829
+      },
+      {
+        "image": "cwps-cache\\12250-1.jpg",
+        "max_score": 0.2444635033607483
+      },
+      {
+        "image": "cwps-cache\\62484-1.jpg",
+        "max_score": 0.2435075342655182
+      },
+      {
+        "image": "cwps-cache\\42334-1.jpg",
+        "max_score": 0.24348048865795135
+      },
+      {
+        "image": "cwps-cache\\32431-1.jpg",
+        "max_score": 0.24295587837696075
+      },
+      {
+        "image": "cwps-cache\\62486-1.jpg",
+        "max_score": 0.24292369186878204
+      },
+      {
+        "image": "cwps-cache\\27527-1.jpg",
+        "max_score": 0.24286310374736786
+      },
+      {
+        "image": "cwps-cache\\15711-1.jpg",
+        "max_score": 0.24271148443222046
+      },
+      {
+        "image": "cwps-cache\\62618-1.jpg",
+        "max_score": 0.2426886260509491
+      },
+      {
+        "image": "cwps-cache\\47091-1.jpg",
+        "max_score": 0.24261127412319183
+      },
+      {
+        "image": "cwps-cache\\56957-1.jpg",
+        "max_score": 0.24229729175567627
+      },
+      {
+        "image": "cwps-cache\\5123-1.jpg",
+        "max_score": 0.24218040704727173
+      },
+      {
+        "image": "cwps-cache\\15776-1.jpg",
+        "max_score": 0.24201993644237518
+      },
+      {
+        "image": "cwps-cache\\9350-1.jpg",
+        "max_score": 0.24199382960796356
+      },
+      {
+        "image": "cwps-cache\\15585-1.jpg",
+        "max_score": 0.24158558249473572
+      },
+      {
+        "image": "cwps-cache\\22732-1.jpg",
+        "max_score": 0.24105198681354523
+      },
+      {
+        "image": "cwps-cache\\47875-1.jpg",
+        "max_score": 0.2402220219373703
+      },
+      {
+        "image": "cwps-cache\\62619-1.jpg",
+        "max_score": 0.23950780928134918
+      },
+      {
+        "image": "cwps-cache\\15603-1.jpg",
+        "max_score": 0.23933319747447968
+      },
+      {
+        "image": "cwps-cache\\12285-1.jpg",
+        "max_score": 0.23799610137939453
+      },
+      {
+        "image": "cwps-cache\\15613-1.jpg",
+        "max_score": 0.23770809173583984
+      },
+      {
+        "image": "cwps-cache\\11443-1.jpg",
+        "max_score": 0.23709198832511902
+      },
+      {
+        "image": "cwps-cache\\11670-1.jpg",
+        "max_score": 0.23559895157814026
+      },
+      {
+        "image": "cwps-cache\\48881-1.jpg",
+        "max_score": 0.23543745279312134
+      },
+      {
+        "image": "cwps-cache\\12644-1.jpg",
+        "max_score": 0.23521365225315094
+      },
+      {
+        "image": "cwps-cache\\12258-1.jpg",
+        "max_score": 0.23500855267047882
+      },
+      {
+        "image": "cwps-cache\\12881-1.jpg",
+        "max_score": 0.2333056777715683
+      },
+      {
+        "image": "cwps-cache\\15952-1.jpg",
+        "max_score": 0.2304622381925583
+      },
+      {
+        "image": "cwps-cache\\22637-1.jpg",
+        "max_score": 0.22849589586257935
+      },
+      {
+        "image": "cwps-cache\\22718-1.jpg",
+        "max_score": 0.227870374917984
+      },
+      {
+        "image": "cwps-cache\\15619-1.jpg",
+        "max_score": 0.2273290604352951
+      },
+      {
+        "image": "cwps-cache\\14600-1.jpg",
+        "max_score": 0.22690801322460175
+      },
+      {
+        "image": "cwps-cache\\15245-1.jpg",
+        "max_score": 0.22600769996643066
+      },
+      {
+        "image": "cwps-cache\\47294-1.jpg",
+        "max_score": 0.22466179728507996
+      },
+      {
+        "image": "cwps-cache\\15579-1.jpg",
+        "max_score": 0.22429929673671722
+      },
+      {
+        "image": "cwps-cache\\12278-1.jpg",
+        "max_score": 0.22118788957595825
+      },
+      {
+        "image": "cwps-cache\\16542-1.jpg",
+        "max_score": 0.22027020156383514
+      },
+      {
+        "image": "cwps-cache\\41900-1.jpg",
+        "max_score": 0.21819782257080078
+      },
+      {
+        "image": "cwps-cache\\9378-1.jpg",
+        "max_score": 0.21785180270671844
+      },
+      {
+        "image": "cwps-cache\\50200-1.jpg",
+        "max_score": 0.21722280979156494
+      },
+      {
+        "image": "cwps-cache\\14064-1.jpg",
+        "max_score": 0.21614857017993927
+      },
+      {
+        "image": "cwps-cache\\2831-1.jpg",
+        "max_score": 0.21446692943572998
+      },
+      {
+        "image": "cwps-cache\\2927-1.jpg",
+        "max_score": 0.21324509382247925
+      },
+      {
+        "image": "cwps-cache\\15781-1.jpg",
+        "max_score": 0.21264946460723877
+      },
+      {
+        "image": "cwps-cache\\12827-1.jpg",
+        "max_score": 0.21200770139694214
+      },
+      {
+        "image": "cwps-cache\\3635-1.jpg",
+        "max_score": 0.21118929982185364
+      },
+      {
+        "image": "cwps-cache\\15772-1.jpg",
+        "max_score": 0.20962241291999817
+      },
+      {
+        "image": "cwps-cache\\15589-1.jpg",
+        "max_score": 0.20702514052391052
+      },
+      {
+        "image": "cwps-cache\\12854-1.jpg",
+        "max_score": 0.2063189297914505
+      },
+      {
+        "image": "cwps-cache\\4831-1.jpg",
+        "max_score": 0.2055072784423828
+      },
+      {
+        "image": "cwps-cache\\15256-1.jpg",
+        "max_score": 0.2027490884065628
+      },
+      {
+        "image": "cwps-cache\\13964-1.jpg",
+        "max_score": 0.1995883733034134
+      },
+      {
+        "image": "cwps-cache\\12708-1.jpg",
+        "max_score": 0.19574177265167236
+      },
+      {
+        "image": "cwps-cache\\15779-1.jpg",
+        "max_score": 0.19556768238544464
+      },
+      {
+        "image": "cwps-cache\\3904-1.jpg",
+        "max_score": 0.19546884298324585
+      },
+      {
+        "image": "cwps-cache\\22574-1.jpg",
+        "max_score": 0.19510553777217865
+      },
+      {
+        "image": "cwps-cache\\1848-1.jpg",
+        "max_score": 0.19387514889240265
+      },
+      {
+        "image": "cwps-cache\\13571-1.jpg",
+        "max_score": 0.18286922574043274
+      }
+    ]
+  }
+}

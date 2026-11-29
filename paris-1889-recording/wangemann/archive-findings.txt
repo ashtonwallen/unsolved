@@ -1,0 +1,57 @@
+EDIS 93954 archival source notes
+28 November 2026
+
+The title remains unidentified by the sources below. "Russian Melody" is the National Park Service's English catalog label. The 1889 Berlin press describes the piece generically in German and attributes that description to Wangemann. The Vienna press documents that the singers used a recognizably dissonant ending both live and on the cylinder.
+
+14 September 1889. Berliner Tageblatt, evening edition no. 466, "Edison in Berlin." The paper calls it "eine russische Melodie" and gives the act's name as "Geschwister Statiano." Wangemann draws attention to the performance and playback crossing national borders. The reporter heard four distinguishable voices and referred to a melancholy sound picture. The survival scan clips some words at the left edge. The archive retrieves this evening edition under 15 September. Image verified against OCR.
+https://content.staatsbibliothek-berlin.de/zefys/SNP27646518-18890915-1-3-0-0/0,1300,650,850/1500,/0/default.jpg
+
+24 September 1889. Berliner Tageblatt, no. 484, "Der Edison-Phonograph vor dem Kaiser." The reporter describes the previous evening's performance at the New Palace as the previously mentioned Russian song sung in Paris by four Hungarian women. The imperial couple heard it. The item gives no title.
+https://content.staatsbibliothek-berlin.de/zefys/SNP27646518-18890924-1-3-0-0/full/1800,/0/default.jpg
+
+5 November 1889. Neue Freie Presse, digitized page 17. At the Ronacher on 4 November, Wangemann played a Paris recording while the quartet sang the same piece almost simultaneously in the adjoining room. The resident conductor said that the machine reproduced their customary interpretation, including "eine regelmäßige Dissonanz im Schlußaccord." This may represent a detail of their arrangement rather than a trait of the underlying tune. The article gives the titles of other performances, including Norma and Semiramide, and leaves the quartet entry unnamed. The Times Vienna correspondent Brinsley-Richards hosted the event. Image verified against OCR.
+https://api.onb.ac.at/iiif/image/v3/120F9E9E/uk4nGb4kQoCV6hFs/1076,3381,1095,1728/1400,/0/default.jpg
+
+5 November 1889. Die Presse, digitized page 15, "Der Phonograph in Wien." Independently names the sisters Tacianu and confirms the live comparison at the Ronacher. Gives Paris Exposition as the recording location and September as month. The August 29 announcement on the cylinder and August 30 Figaro notice support August. The Polish Kurjer Warszawski of November 7 repeats the Vienna story, including the September discrepancy and the closing dissonance.
+https://api.onb.ac.at/iiif/image/v3/11C79BC2/uk4nGb4kQnyQ32yK/1130,2300,1088,2685/1400,/0/default.jpg
+https://jbc.bj.uj.edu.pl/Content/729870/0493_NDIGCZAS035218_113555600.pdf
+
+7 November 1889. Die Presse, digitized page 10, and 10 November 1889 Neue Freie Presse, digitized page 6. The four singers were a nightly act at the Ronacher. The latter article says King Milan attended the previous night. No title appears in these notices.
+https://api.onb.ac.at/iiif/presentation/v3/manifest/11BB1CCD/canvas/10
+https://api.onb.ac.at/iiif/presentation/v3/manifest/ANNO_nfp18891110
+
+Paris gala and recording. Le Figaro's 30 August report states that Wangemann recorded the four Hungarian women on 29 August as part of a project to record performers from the previous Monday's gala at Edison's request. An extant invitation establishes Monday 26 August, and the 28 August Bulletin and September 3 Gazeta Transilvaniei place the gala at Figaro's premises on rue Drouot. Die Presse on August 29 and Neue Freie Presse on August 30 name several of the performers and describe the exchange of phonographed compliments. The Romanian report names the lăutari and Emma Eames, and The Nation on September 26 discusses the Javanese dancers. None of those parallel accounts gave the quartet's title. The gala location doesn't locate the recording made three days later.
+https://dutempsdescerisesauxfeuillesmortes.net/fiches_bio/paulus/paulus_enregistrement.htm
+https://www.phonorama.fr/edison-sorcier-p2.html
+https://cnum.cnam.fr/pgi/redir.php?ident=FOLXAE15.2&onglet=c
+https://www.bibliotecadeva.ro/periodice/gazetatransilvaniei/1889/08/gazeta_transilvaniei_1889_08_189.pdf
+https://api.onb.ac.at/iiif/presentation/v3/manifest/ANNO_apr18890829
+https://api.onb.ac.at/iiif/presentation/v3/manifest/ANNO_nfp18890830
+https://www.unz.com/PDF/PERIODICAL/Nation-1889sep26/8-9/
+
+Edison papers. Puille cites Margaret Storm Upton's August 14 letter to Helen Storm, TAED X184B2, for a Paris restaurant performance heard by members of Edison's party. The Rutgers digital collection returned a verification page and a duplicate publication was not located. The letter's restaurant name and any repertoire remain unverified.
+https://www.nps.gov/edis/learn/photosmultimedia/prince-bismarck-and-count-moltke-before-the-recording-horn.htm
+https://edisondigital.rutgers.edu/document/X184B2
+
+Act background. The December 1886 Gazeta Transilvaniei reports that the folk-singing family's original surname was Schweiger, that the father was Sigmund, and that the family originated in Romania. România Liberă's report, based on Pester Lloyd, names Leona Tacian as a sister of Roza, a young performer who died in 1886. The 1890 Hamburger Fremdenblatt bills four Tacianu sisters as an international women's quartet. An 1892 bill describes a Tacianu sisters act as a German–Hungarian–Romanian duo. A popular male soprano also appeared under the stage name Alexander Tacianu. His legal name is reported as Sándor Lehoczky, and the evidence reviewed has no link from him to the Schweiger family.
+https://www.bcucluj.ro/synfilebibdigit/periodice/gazetadetransilvania/1886/BCUCLUJ_FP_P2538_1886_049_0267.pdf
+https://upload.wikimedia.org/wikipedia/commons/7/73/Rom%C3%A2nia_liber%C4%83_1886-11-29%2C_nr._2792.pdf
+https://img.sub.uni-hamburg.de/kitodo/PPN1699277745_18900419/PDF/00000008.pdf
+https://img.sub.uni-hamburg.de/kitodo/PPN1699277745_18920816/PDF/PPN1699277745_18920816.pdf
+https://hvg.hu/360/20240126_Budapesti_fura_szerzetek_Tacianu_noimitator_szazadfordulo
+
+Search coverage. The ONB OCR runs requested 772 available pages from 43 issues spanning October 29–30 and November 2–8, and 560 available pages from 34 issues spanning August 25–31. Scripts and match logs in this folder record searches and matched OCR. The pools continue past any individual OCR retrieval error, and coverage counts refer to requested pages rather than verified successful reads. The first pass selected OCR matching a name or technical term and did not manually review every newspaper page.
+
+Illustrated gala coverage. Le Monde illustré no. 1692, 31 August 1889, pp. 134–135, "Edison au Figaro." The writer describes the costumed Hungarian women on the first-story galleries before the performance. The rest of the review summarizes selected acts and gives no title for the quartet. The caption of vignette 10 on p. 141 identifies four singers in a sketch by Adrien Marie as "Les chanteuses hongroises." This confirms the four women were depicted contemporaneously. It does not name the singers or their repertoire. The archive folder holds page images and the detail of vignette 10.
+https://books.google.com/books?id=hTGkt6999TkC&pg=PA134
+https://books.google.com/books?id=hTGkt6999TkC&pg=PA135
+https://books.google.com/books?id=hTGkt6999TkC&pg=PA141
+https://gallica.bnf.fr/ark:/12148/bpt6k6371728n
+
+L’Illustration no. 2427, 31 August 1889. The music index links a report on the Romanian exhibition, pp. 180 onward. Its text reproduced by Laurențiu Vlad discusses Romanian instrumentalists at the exposition restaurant. It gives no account of the Tacianu act or the Edison gala. The rest of the August 31 issue was not examined. Le Monde illustré no. 1692 was the source of the separately indexed headline "Edison à Paris," so that bookseller lead is the same illustrated report above.
+https://illustration.ripm.org/illustrations?issue_ids=1155
+https://biblioteca-digitala.ro/reviste/carte/Vlad-Laurentiu/Vlad_Ecouri-romanesti-presa-franceza-L-Illustration-1843-1944_2016.pdf
+https://www.livre-rare-book.com/book/5472496/RO10059087
+
+Cirque d’été physical archive. Archives de Paris D28Z/7 has an assembled collection of that venue’s programmes, advertisements, clippings, photographs, and research notes, spanning 1870–1899. No August 1889 programme is individually listed. The city catalogue defines this concrete lead after the Figaro's report identified the quartet's Paris engagement at the August 26 gala.
+https://archives.paris.fr/_depot_ad75/_depot_arko/ead/INV0891.pdf

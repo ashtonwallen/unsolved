@@ -1,0 +1,275 @@
+EDIS 93954 — Tacianu Sisters, Paris, August 29, 1889
+Research status as of November 28, 2026
+
+The title, words, composer and arrangement remain unidentified. The recording
+may preserve the quartet's August 26 gala encore, described by Le National as
+Chanson russe. Berlin press in September also described the cylinder's music
+as Russian. A Viennese audience account and later Berlin theatre notices point
+to Hungarian lyrics or a Hungarian song. Those reports make the language and
+melody separate questions and leave open whether all describe the same take.
+The Cylinder Archive audio contains about 4.19 seconds absent from the NPS MP3.
+
+Evidence linking the recording to the gala
+
+1. The printed invitation lists Romanian singers separately from the Romanian
+   instrumentalists. The August 27 Figaro review, “Edison au Figaro” by Parisis,
+   identifies the four singers with the Cirque d'été and evokes the sound of the
+   Hungarian plains and Russian steppe. The gala was at the newspaper's offices
+   on the rue Drouot. The location of the recording session is a separate question.
+   Invitation: https://media.joomeo.com/large/5b93e6129f796.jpg
+   Review, page 1: https://gallica.bnf.fr/ark:/12148/bpt6k280865r/f1.item
+   Exposition bulletin: https://cnum.cnam.fr/pgi/redir.php?ident=FOLXAE15.2&onglet=c
+
+2. Le National, August 28, page 3, “Courrier des Théâtres,” says the singers'
+   Chanson russe was unanimously requested again. The words are italicized and
+   Chanson begins with a capital in the actual scan. The column provides no
+   lyrics, composer, or incipit for the number.
+   Scan: https://gallica.bnf.fr/ark:/12148/bpt6k6814269b/f3.item
+
+3. Le Figaro, August 30, page 1, says Theo Wangemann was recording artists from
+   the gala, including the four women on August 29. It specifies that Paulus
+   reprised his three gala songs and reports the same recording operation for
+   the four women. The choice of the encore for the cylinder is an inference from
+   this account, the encore review, and Wangemann's Russian attribution.
+   Scan: https://gallica.bnf.fr/ark:/12148/bpt6k280868w/f1.item
+   Recording and slate: https://www.nps.gov/edis/learn/photosmultimedia/prince-bismarck-and-count-moltke-before-the-recording-horn.htm
+
+4. Berliner Tageblatt, September 14 evening edition, no. 466 (library display
+   date September 15), reports Wangemann's August 29 cylinder and attributes a
+   Russian melody to the quartet it spells Statiano. At the Vienna Ronacher on
+   November 4 a conductor heard the sisters sing the recorded piece again and
+   recognized their habitual dissonance in the final chord on the cylinder. It
+   could be distinctive to their arrangement.
+   Berlin: https://resolver.staatsbibliothek-berlin.de/SNP27646518-18890915-1-3-0-0
+   Vienna: https://data.onb.ac.at/ANNO/nfp18891105?seite=17
+
+5. La Justice, September 4, page 3, spells the name Tassini in a Cirque d'Été
+   notice, gives the same number of singers and says they sang in several
+   languages. The circus programme prints Tocianie on August 7, August 29 and
+   September 5 and advertises Hungarian and Transylvanian songs. The September programme
+   places them next to the Siberian bears covered in the same La Justice notice.
+   The September notice's use of “débuts” falls after the documented August engagement.
+   La Justice: https://gallica.bnf.fr/ark:/12148/bpt6k7727665/f3.item
+   L'Entr'acte, August 7: https://gallica.bnf.fr/ark:/12148/bpt6k67958688/f2.item
+   L'Entr'acte, August 29: https://gallica.bnf.fr/ark:/12148/bpt6k67958903/f2.item
+   L'Entr'acte, September 5: https://gallica.bnf.fr/ark:/12148/bpt6k67958970/f2.item
+   Le Monde illustré, August 31, pp. 134–135, reports the gala. Its page 141 has
+   Adrien Marie's contemporary drawing of all four as “Les chanteuses hongroises.”
+   Article: https://books.google.com/books?id=hTGkt6999TkC&pg=PA134
+   Drawing: https://books.google.com/books?id=hTGkt6999TkC&pg=PA141
+
+6. Margaret Storm Upton's letter of August 14 says a band of Hungarian women
+   played or sang at a small restaurant at the Exposition. It gives no names,
+   venue name, instrumentation or repertoire. The association in the NPS notes
+   is possible and the letter alone cannot establish it.
+   Letter: https://edisondigital.rutgers.edu/document/X184B2
+
+Audio and candidate scores
+
+Source MP3: https://www.nps.gov/edis/learn/photosmultimedia/upload/01-tenhp_edison_c_E-5777_edis-93954_20110415-2.mp3
+SHA-256: 46df59e205be5d1dbef86cd57f1856f30d82f3a048d55920abde1db5288a67fb
+The source transfer is 161.954 seconds. Clearer harmonic structures start around
+32 seconds and can still be traced in places through roughly 113 seconds. Filtering
+reduced some clicks and rumble. Automated speech transcriptions disagreed between
+versions and languages and missed parts of the documented English slate. The raw
+transfer, filtered copies, extracted pitches and scripts are in recording/.
+NPS confirms it preserved the 2011 transfers as high-resolution Broadcast Wave
+files. The specific master could be requested as EDIS 93954 if further acoustic
+work is warranted. The original rotational speed remains unknown.
+Transfer notes: https://www.nps.gov/edis/learn/photosmultimedia/provenance-of-the-artifacts.htm
+
+The pitch search allowed different speeds and keys and compared candidate scores
+with short blocks of the audio shuffled as a chance-match control. Of 3,565
+distinct source entries indexed, 3,519 yielded candidate windows. The collections
+include duplicates across sources, later tunes and modern arrangements. Short apparent
+matches concentrated on sustained chords or changed key, speed, and position with
+the length of the query. The opening of Émile Paladilhe's Chanson russe, printed in
+Heugel's Sixain de mélodies (1880), had no consistent alignment. Its best 30-note
+trial scored 13/30 above the threshold at roughly 0.24 seconds per quarter note.
+Shorter matches disagreed and shuffled audio beat some of them. This is a weak
+lead from the identical French name, with no independent link to the group.
+Score: https://imslp.org/wiki/Sixain_de_m%C3%A9lodies_(Paladilhe,_%C3%89mile)
+
+No positive matches to Louis Blasini's Chanson russe, the Reber, anonymous 1873,
+or P. Meyberthal 1879 versions of Haï Luli, Tchaikovsky's Russian Song
+(Op. 39, No. 11) or Legend, Alyabyev's The Nightingale, Rimsky-Korsakov's 1875
+variations for female quartet on Надоели ночи, or the tested modern symbolic
+transcriptions of Dark Eyes and Kalinka. The strongest Kalinka windows consisted
+mainly of accompaniment notes and aligned as well with the shuffled control.
+Search scripts, score data and control results are in tunes/.
+Blasini score: https://gallica.bnf.fr/ark:/12148/bpt6k1194451t/f2.item
+
+Remaining concrete archival lead
+
+The Archives de Paris inventory D28Z/7 covers Cirque d'été programmes, posters,
+and press clippings from 1870–1899. The individual sheets are not itemized online.
+August and early September 1889 are the target dates. Leipzig's Krystall-Palast
+advertised the quartet for the Michaelmas fair in October 1889. Vienna's Ronacher
+was running the act in early November. Look for sales or press evidence of chord,
+lyrics, composer, music publisher, distinctive title, or a full repertoire list.
+Paris inventory: https://archives.paris.fr/_recherche-images/download/172739/image/152220/0
+Current Archives de Paris collection reference: https://archives.paris.fr/recherches/presentation-des-fonds/archives-privees-et-papiers-de-famille/collections
+Leipzig ad: https://opendata2.uni-halle.de/retrieve/25923d03-6fba-4407-b086-07529e630b66/16818778051889100305.pdf
+
+Cirque d'Été programme access check, November 28, 2026
+
+Downloaded the official Haynon finding aid (paris_press/d28z-haynon-inventory.pdf).
+Page 5 identifies a Cirque d'été, Champs-Élysées file spanning 1870–1899 in
+D28Z/7. The box mixes programmes, clippings, photographs, posters and notes.
+There is no item-level confirmation that an August or September 1889 house
+programme is in the file, and the online record does not provide scans of the
+contents. The archive record locates the collection at the main site, available
+for same-day consultation. Reading-room visitors can photograph documents without
+flash. The archive limits correspondence research to qualifying rights-related
+cases, and its reprography workshop requires prior consultation and identification.
+Archive record: https://archives.paris.fr/_recherche-api/redirect-eadid/FRAD075_001283
+Remote research: https://archives.paris.fr/informations-pratiques/actualites/realisation-des-recherches-a-distance--nouvelles-conditions-a-compter-du-1er-aout-2026
+Reproduction: https://archives.paris.fr/informations-pratiques/reproduire-des-documents-darchives
+
+For an on-site search, prioritize D28Z/7, Cirque d'été, programmes and clippings,
+August 7 to September 18, 1889, especially August 26–29. Also pull D28Z/6, the
+S–W artist dossiers listed on page 4 of the finding aid. Look for Tacianu,
+Tocianie, Tassini, Statiano and Schweiger, and photograph the complete act line,
+the programme date and headers, and the reverse if it holds a continuation.
+
+The BnF Bibliothèque-musée de l'Opéra independently holds original Cirque d'été
+programmes at PRO B-93 and PRO B-95. The catalogue leaves fascicle dates open
+and does not offer day-level scans. Its free SINDBAD reference service can check
+limited holdings and may take a few photos of public-domain pages. Request a
+check of the 1889 date range and photos of the dated cover and relevant act if
+a matching programme exists. The digitized individual house programmes located
+date from 1894 onward. The two Gallica Cirque d'été image volumes show illustrations
+and press cuttings. The 1889 poster leads and still-relevant L'Entr'acte newspaper
+programmes yield no individual song titles. Leipziger Tageblatt display ads for
+October 1, 3, 4, and 6 corroborate the quartet's Leipzig run but give no songs.
+BnF collection: https://catalogue.bnf.fr/ark:/12148/cb48711663s.public
+SINDBAD: https://www.bnf.fr/fr/une-question-pensez-sindbad
+Gallica image volumes: https://gallica.bnf.fr/ark:/12148/btv1b8529729j and https://gallica.bnf.fr/ark:/12148/btv1b85297306
+Leipzig display ad, October 3: https://digital.slub-dresden.de/data/kitodo/LeipTaunA_453042023-18891003/LeipTaunA_453042023-18891003_tif/jpegs/LeipTaunA_453042023-18891003.pdf#page=15
+
+Vienna Ronacher programme check, November 28, 2026
+
+Recovered the Austrian Academy's photograph of the Ronacher programme printed
+on a napkin from a 2016 web archive capture. Inspected all 19 numbered acts.
+It has no visible date and does not list the Tacianu sisters. The entries include
+Emilie Burbeaut, the Hegelmann troupe, Richards, Sloman, Artell and the Nagels
+family, all named in Die Presse's August 26, 1888, account of the current Ronacher
+programme. An August 1, 1888, announcement puts the Nagels, Köhley, Mouzon and
+Sloman together at the Ronacher for their debuts. The convergence points to
+August 1888. The exact day is unverified. The napkin's bill gives names for some
+orchestral numbers and names the singers' acts without individual song titles.
+Saved scan: wangemann/ronacher-c71396-2016-large.jpg
+Image: https://web.archive.org/web/20160214193300id_/http://www.oeaw.ac.at/fileadmin/Institute/_processed_/csm_Ronacher_Anton_Serviette_fc946fa4e7.jpg
+Academy caption: https://www.oeaw.ac.at/de/acdh/oebl/biographien-des-monats/2016/jaenner
+Die Presse August 26, 1888, scan 15: https://data.onb.ac.at/ANNO/apr18880826?seite=15
+Die Presse August 1, 1888, scan 11: https://data.onb.ac.at/ANNO/apr18880801?seite=11
+
+The Vienna City Library catalogue, AC16808992, lists the Ronacher handbills as
+a collection from 1888 to 1943 with six physical volumes. The first volume,
+1888–1894, is catalogued as D-71396/1, printed on Japanese silk paper. The Academy
+photo caption uses C-71396, which the current catalogue assigns to volumes 2–6.
+Volume 1 is held at Depot Rathaus. No individual dates or scan links are shown.
+The online Plakatstudio search for Ronacher had 1,836 results. Sorting by year
+showed 1897 as the earliest dated result. This does not test uncatalogued dates
+or items filed under a different name. The library accepts free digitisation
+suggestions subject to its criteria. A separate Austrian State Archives file
+for concert and variety programmes explicitly lists Ronacher, but the individual
+Ronacher dates are not itemized online. That file is an independent backup.
+Vienna City Library: https://search.wienbibliothek.at/primo-explore/fulldisplay?docid=WBR_alma21108701410004516&context=L&vid=WBR&lang=de_DE&search_scope=default_scope&adaptor=Local%20Search%20Engine&tab=gesamtbestand&query=any%2Ccontains%2CC-71396
+Digitisation suggestions: https://www.wienbibliothek.at/nutzen-recherchieren/reproduktionen-digitalisierung/digitalisierungswunsch
+State Archives file AT-OeStA/HHStA SB Sammlung Wagner Theaterzettel 2-1-1: https://www.archivinformationsystem.at/detail.aspx?ID=2694932
+
+For a dated bill, search the Ronacher Productionssaal from November 1 to 4, 1889,
+with additional bills from the confirmed November–December engagement as backup.
+Die Presse's November 1 issue lists the quartet among the newly engaged acts.
+At the November 4 phonograph demonstration in the Ronacher ballroom, Wangemann
+played the Paris cylinder while the sisters were singing the same piece almost
+simultaneously in the adjoining performance hall, according to the Neue Freie
+Presse. The house bandmaster recognised their characteristic dissonant final
+chord. The report gives no title. Display ads on November 1, 4 and 8 say only
+international artists' performance. Allgemeine Sport-Zeitung, December 8, p.1374,
+reports that the quartet frequently changed songs, so a bill from the same date
+as the phonograph demonstration has particular evidential value.
+November billing: https://data.onb.ac.at/ANNO/apr18891101?seite=15
+November 5 account: https://data.onb.ac.at/ANNO/nfp18891105?seite=17
+December 8 report: https://api.onb.ac.at/iiif/presentation/v3/manifest/1318DF4C/canvas/1374
+
+Additional findings on the cylinder and the singers
+
+Audio. The Cylinder Archive's Norman Bruderhofer processing retains an interval
+near the end absent from the NPS public MP3. Aligning the waveform at a one-
+semitone speed difference gives t_NPS = 1.059463094 × t_Bruderhofer + 0.80175 s
+before the join and t_NPS = 1.059463094 × t_Bruderhofer − 3.63350 s afterward.
+That places about 147.05–151.24 seconds of the Bruderhofer audio at about
+156.60 seconds of the NPS MP3, where the latter jumps past the interval. The
+equivalent difference is 4.435 seconds at NPS speed. Waveform searches detected
+no copy of the interval elsewhere in the NPS upload or an earlier passage in
+the Bruderhofer version. The NPS noise has a strong repeat period near 0.444
+seconds, making the missing time equivalent to around ten revolutions. The
+physical or editing cause and the state of the BWF master are unknown. The
+missing audio contains a sustained modulating ridge near 1.25 kHz and weaker
+related components. An underlying sung tone is plausible. Words and an ending
+chord cannot be read reliably from those components.
+Bruderhofer processing credit: https://www.cylinder.de/resource_bismarck.html
+Bruderhofer MP3: https://www.cylinder.de/ap/08470
+NPS MP3: https://www.nps.gov/edis/learn/photosmultimedia/upload/01-tenhp_edison_c_E-5777_edis-93954_20110415-2.mp3
+Alignment and script: paris_press/alternate-transfers/edis-93954-aligned-join.png, plot_cylinder_join.py, compare_audio.py
+
+Language. Neue Freie Presse, October 30, 1889, reported that at Vienna's
+Concordia Club, Wangemann played a vocal quartet recorded in Paris. The paper
+called it Hungarian and says Hungarian listeners said they could understand
+the words. Die Presse calls the act a Hungarian women's quartet in its coverage
+of the same session. Budapest's Egyetértés relayed almost the same programme.
+The circumstances make EDIS 93954 a strong candidate for the disc played, but
+the quartet's name and slate date are absent, and the article does not name the
+language explicitly. The evidence is consistent with Hungarian words sung to a
+Russian melody, with conflicting descriptions of the same material, or with
+multiple recordings. None can yet be selected conclusively.
+Neue Freie Presse, October 30, col. 2: https://api.onb.ac.at/iiif/image/v3/1225A449/uk4nGb4kQJ6DxYSh/1100,249,1070,665/1300,/0/default.jpg
+Die Presse, October 30: https://data.onb.ac.at/ANNO/apr18891030?seite=15
+Egyetértés, October 31: https://epa.oszk.hu/06000/06048/04887/pdf/EPA06048_egyetertes_1889_300.pdf
+
+Four Berlin papers on January 4, 1890, said the sisters were asked to record
+one of their Hungarian songs at the Paris fair. The four notices share cast
+details and wording consistent with a common Wintergarten announcement. Two
+mention playback in elite Berlin circles. They appear to attribute Wangemann's
+recording work to Edison. These notices are one line of evidence, not four
+independent witnesses. The same Berliner Tageblatt that published the January
+story reported a Russian melody in September and on September 24 described a
+previously mentioned Russian song sung in Paris by four Hungarian women, played
+at the New Palace. Neither wording securely fixes the nationality of the tune.
+January Staatsbürger-Zeitung scan: https://content.staatsbibliothek-berlin.de/zefys/SNP30744088-18900104-0-6-0-0/346,2502,624,406/624,/0/default.jpg
+January Berliner Neueste Nachrichten scan: https://content.staatsbibliothek-berlin.de/zefys/SNP30740484-18900104-0-3-0-0/597,2130,499,145/499,/0/default.jpg
+January Berliner Tageblatt: https://www.deutsche-digitale-bibliothek.de/newspaper/item/PURSFTFASSSSMZGQQ635AZ4ZHKRPZ6LL?issuepage=12
+
+Singers and earlier repertoire. An Eldorado review in the Berliner Börsen-
+Zeitung of March 14, 1889, calls all four sisters Romanian and names Leonore,
+around age seventeen, a high soprano. Band membership at Paris is inferred
+from the continuous billing and remains short of a named Paris cast list.
+Egyetértés in 1886 identifies the family as Schweiger and identifies the older
+singers as Ilona and Leona. It reports that their father formed his troupe in
+Brăila. The funeral notice for their younger sister Rosa lists both Ilona and
+Eleonora, supporting the possible link to Leonore of the Berlin quartet. Rosa
+appeared before her death in 1886. Her 1885 solo repertoire includes Vasile
+Alecsandri's Gondoleta and a Hungarian number described as Kőrösi lány. These
+are documented family repertoire leads, with no direct evidence that either
+was sung by the 1889 Paris quartet. The common version of Kőrösi lány did not
+produce a convincing acoustic match. There are multiple Gondoleta settings.
+March 1889 review: https://content.staatsbibliothek-berlin.de/zefys/SNP2436020X-18890314-0-7-0-0/1223,820,562,2196/562,/0/default.jpg
+Family account: https://epa.oszk.hu/06000/06048/03845/pdf/EPA06048_egyetertes_1886_338.pdf
+Family funeral notice: https://epa.oszk.hu/06000/06048/03846/pdf/EPA06048_egyetertes_1886_339.pdf
+Gondoleta: https://www.bibliotecadeva.ro/periodice/gazetatransilvaniei/1885/04/gazeta_transilvaniei_1885_04_74.pdf
+Kőrösi lány: https://epa.oszk.hu/00000/00030/01636/pdf/01636.pdf
+
+Acoustic calibration. The transposed, fixed-tempo phrase matcher was tested on
+another Wangemann cylinder, EDIS 93961, a named performance of Schubert's
+Wohin?, and on the unrelated Tacianu cylinder. Across 39 22-note windows and
+24 sets of pitch-shuffled phrases, it failed to exceed the median shuffled
+maximum even on the known correct Schubert recording (1.115 versus 1.130).
+Retain previous acoustic search results as failures to identify a match, not
+sound exclusions. Avoid extending the blind search until the method reliably
+recognizes known noisy cylinders, or until a document provides a specific
+candidate and the full master can be obtained.
+Control audio: https://www.cylinder.de/ap/08480
+Control score: OpenScore Lieder lc4982535, MusicXML in tunes/openscore-lieder.zip
+Script and result: recording/validate_melody_search.py and recording/wohin-control-results.jsonl

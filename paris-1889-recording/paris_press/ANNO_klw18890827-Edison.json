@@ -1,0 +1,51 @@
+{
+  "hitTime": 178,
+  "totalHits": 2,
+  "textQuery": "\"Edison\"",
+  "id": {
+    "acronym": "klw",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-27"
+    }
+  },
+  "totalHitsInSnippets": 2,
+  "snippetPages": [
+    {
+      "page": 4,
+      "pageLabel": "4",
+      "openURL": "http://data.onb.ac.at/ANNO/klw18890827?query=%22Edison%22&ref=anno-search&seite=4",
+      "snippets": [
+        {
+          "page": 4,
+          "pageLabel": "4",
+          "text": "...3,345.364 frank&oacute;w dochodu.<br/><span class=\"snp_txt_hl\">Edison</span> bawiący obecnie w Paryżu został 19. bm.<br/>przedstawiony akademii umiejętności. <span class=\"snp_txt_hl\">Edison,</span> nieumie-<br/>jąc po francusku prosił Janssena o zawiadomienie aka-...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_klw18890827/image/00000004.tif?hash=5af078d29f168271265ef17dc2bec13c59557c6cc263193d773908fe2e928319329f9ab8be9a5ac9e0a4aa996f65&iiif=/ANNO_klw18890827/00000004.tif/2184,3768,988,233/395,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/klw18890827?query=%22Edison%22&ref=anno-search&seite=4",
+          "imageWidth": 3227,
+          "imageHeight": 4610,
+          "area": {
+            "left": 873,
+            "top": 1507,
+            "right": 1268,
+            "bottom": 1600
+          },
+          "highlights": [
+            {
+              "left": 43,
+              "top": 32,
+              "right": 95,
+              "bottom": 45
+            },
+            {
+              "left": 268,
+              "top": 46,
+              "right": 318,
+              "bottom": 59
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

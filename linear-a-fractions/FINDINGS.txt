@@ -1,0 +1,147 @@
+LINEAR A FRACTIONS: WHAT TWO DISPUTED TABLETS CONSTRAIN
+Research session for Ashton Allen - November 8, 2026
+
+Assessment: a reproducible conditional analysis, not a decipherment or a major
+discovery. The motivating discrepancies were already discussed by others.
+The model counts and exact certificates below were computed in this session;
+their priority as observations in the literature is unconfirmed. No independent
+epigraphic review has occurred. No expert outreach was sent.
+
+QUESTION
+Can readings from HT 34 and HT 123+124a coexist with a proposed fraction system?
+More specifically, do they force an alternative value, or do their implications
+depend on assumptions about which numerical values are allowed?
+
+SOURCES AND CREDIT
+Corazza, Ferrara, Montecchi, Tamburini and Valerio (2021), The mathematical values
+of fraction signs in the Linear A script, Journal of Archaeological Science 125,
+105214, supplies our starting model: https://doi.org/10.1016/j.jas.2020.105214
+The authors explicitly acknowledge underdetermination and mark A and H tentative.
+This audit does NOT claim to reproduce their optimizer or disprove their paper.
+
+Transcriptions and the GORILA facsimiles were inspected via Robert Hogan's
+https://lineara.xyz/ . These are modern editions, not independent measurements
+of the original objects. Images are credited there to Ecole Francaise d'Athenes.
+The corpus's translated fraction values were NOT used as observational data.
+
+HT 34's H-before-K conflict was already identified in a public 2026 analysis:
+https://ciphers.jic.io/en/lineara.html . It is not our discovery.
+HT 123's problematic arithmetic has a substantial older literature, including
+Cash and Cash, La tablette HT 123: une comptabilite en lineaire A (2012), and
+Montecchi (2009), discussed by Corazza et al. A 2026 arithmetic project by
+deemkeen also discusses the lower bound on H and future ordering evidence.
+We did not clone, edit, or execute those third-party repositories.
+
+MODEL USED HERE
+Keep ten proposed values fixed:
+  J=1/2, E=1/4, F=1/8, B=1/5, D=1/6, K=1/10,
+  L2=1/20, L3=1/30, L4=1/40, L6=1/60.
+Vary A and H over the 36-value candidate set printed in section 2.4 of the
+2021 paper. Impose positivity, the published order relations, additive amounts
+below one, the L-series ratios, distinct single values, and no equality between
+a single sign and an attested compound. Our combination list is explicit in
+constraint_audit.py and includes the Table 1 L3+L3 ligature. It excludes HHH,
+LL2, Y and Omega, which fall outside the paper's second simulation.
+The counts below describe this explicit model; they are not claimed as counts
+from the authors' implementation or as frequencies/probabilities of history.
+
+RESULT 1: HT 34 DOES NOT DESTROY THE ENTIRE FIXED-CORE MODEL
+HT 34 line 3 contains the transcribed numerical phrase 2 H K. If those are the
+right signs, form one amount, and obey descending order, then H>K=1/10.
+The proposed H=1/16 fails that condition.
+
+An exhaustive exact search gives:
+  Baseline fixed-core assignments for (A,H): 449.
+  Assignments also respecting HT 34 H>K:      38.
+  Values of H in those 38 assignments:       1/7 and 1/9.
+
+For either H, A=1/24 gives a concrete satisfying assignment. Therefore the
+inference 'no alternative H can repair the system while retaining its core'
+would be too strong under the paper's full candidate domain. This does not
+contradict the narrower statement that its preferred/shortlisted values fail.
+
+The two-value conclusion has a short explanation. If H is a unit fraction and
+1/10<H<1/2, then H=1/n with n in {3,4,5,6,7,8,9}. Distinctness eliminates
+n=4,5,6,8 because E,B,D,F already have those values. The attested DD eliminates
+n=3, because DD=1/3. Only n=7,9 remain. The three non-unit fractions in the
+paper's candidate set do not rescue another H: 5/6 and 2/3 fail J+H<1, and
+3/20 duplicates K+L2. This is conditional arithmetic, not a reading of H.
+
+RESULT 2: HT 123 CREATES A DIFFERENT CONDITIONAL REQUIREMENT
+With the published A reading in the third entry, the *308 column is:
+  8+E, 8+J+E, 4+A, 4+E; recorded total 25+H.
+If it is a complete ordinary sum without an ancient or modern reading error,
+then substituting J=1/2 and E=1/4 gives
+  H=A+1/4.
+In particular H>1/4 for positive A. This excludes H=1/7 and H=1/9.
+With the proposed A=1/24 and H=1/16, the column discrepancy is 11/48.
+
+Our fixed-core finite-domain model has zero solutions when this column equation
+is imposed. That is conditional on a disputed tablet reading and an exact-sum
+interpretation. The 2021 authors discuss damaged/problematic accounts; this
+contradiction does not establish that their decision to exclude such evidence
+was mistaken. Nor does the correctly summing olive column prove every reading
+in the adjacent column is correct.
+
+RESULT 3: DIFFERENT REPAIRS FIT THE SAME SELECTED EVIDENCE
+Three explicit repairs illustrate the ambiguity:
+
+  A. Relax only the single-sign/compound exclusion, keeping single signs distinct:
+     H=1/3 and A=1/12 fit both tablet conditions with the ten fixed values.
+     The conflicts being allowed are H=DD and D=AA. The finite-domain search
+     finds exactly this pair under this relaxation.
+
+  B. Retain that exclusion but change one non-anchor core assignment:
+     D=1/7, H=1/3, A=1/12 is a complete satisfying example.
+     D=1/9 also works. Of the seven non-anchor core assignments tested one at a
+     time (B,D,K,L2,L3,L4,L6), only changing D permits solutions in this domain;
+     15 D values do so. This does NOT demonstrate that D is historically wrong.
+
+  C. Retain the entire core and the exclusion, but broaden candidate values:
+     H=7/24 and A=1/24 fit both tablet conditions and every other tested rule.
+     Thus the finite-domain contradiction is not a contradiction over all
+     positive rational fractions. In fact there is an infinite family:
+       A=t, H=t+1/4, for every rational t in [1/25,1/24].
+     interval_certificate.py certifies 398 affine inequalities/non-equalities
+     by exact endpoint arithmetic; the ledger and L-series identities hold
+     identically. This proves the entire interval works, rather than merely
+     sampling it. None of these assignments is endorsed as historically likely.
+
+WHY THIS IS USEFUL
+It distinguishes constraints supplied by a tablet from restrictions imposed by
+the candidate-value list and notation model. More brute-force search on these
+same premises will not decide between the three repairs. An expert needs to
+assess the sign readings, account structure, uniformity of notation, and the
+plausibility of non-unit fractions or duplicate representations.
+
+The particularly useful comparison is the relative position of H and E:
+the two unit-fraction repairs to HT 34 have H<E; an exact HT 123 column requires
+H>E. A secure independent comparison could distinguish these scenarios if the
+same ordering convention applies. It would not by itself determine an absolute
+value, nor validate a complete decipherment.
+
+The Knossos handle KN Zg 58 is relevant: its editors report six consecutive
+fraction signs with an order differing from earlier proposals. Their preliminary
+article leaves full details for the final edition:
+https://ejournals.lib.uoc.gr/Ariadne/article/download/1841/1751/3474
+We did not invent a reading from its photographs or treat an unavailable sign
+sequence as data. The captured corpus has no transcription for KN Zg 58.
+The importance of future order evidence was already noted by other researchers.
+
+CORPUS CHECK AND FALSE POSITIVES
+An additional scan examined 1,721 corpus records and found 96 multi-sign runs
+in the raw glyph transcriptions. Four runs conflict mechanically with the
+preferred order: HT34 HK, HT60 KE, KH86 ABB, ZA8 EJ. This is not four accepted
+counterexamples. In the source's parsed layout, HT60 splits K and E into separate
+entries; raw adjacency gives a false ordering constraint. KH86 is precisely an
+ABB-versus-AA reading disagreement discussed in the 2021 Table 1 caption.
+ZA8's EJ is explicitly noted as doubtful in its footnote 3. HT34 remains the
+clearest targeted condition, still requiring specialist assessment.
+
+SCOPE AND NEXT STEP
+The work completed here is a reusable exact audit with explicit assumptions,
+countermodels, and a proof of residual non-uniqueness. The obvious motivating
+anomalies were already known. We have not solved Linear A or established a new
+historical fact. The algebra and code are AI-generated and not independently
+reviewed; the epigraphic premises are more consequential than compute volume.
+Preserve this project for later review. Expert outreach remains on hold.

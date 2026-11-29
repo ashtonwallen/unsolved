@@ -1,0 +1,45 @@
+{
+  "hitTime": 361,
+  "totalHits": 1,
+  "textQuery": "\"Tacianu\"",
+  "id": {
+    "acronym": "dvb",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-12-31"
+    }
+  },
+  "totalHitsInSnippets": 1,
+  "snippetPages": [
+    {
+      "page": 10,
+      "pageLabel": "10",
+      "openURL": "http://data.onb.ac.at/ANNO/dvb18891231?query=%22Tacianu%22&ref=anno-search&seite=10",
+      "snippets": [
+        {
+          "page": 10,
+          "pageLabel": "10",
+          "text": "...Luftrc-t-.'n de? unubcrtrl.-sslichen Damen-Jmilsttrrs rmv ^orrent&auml;ngerS ^^rrn<br/>Olr. <span class=\"snp_txt_hl\">Tacianu,</span><br/>fnuie tcl &gt;&gt;nin...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_dvb18891231/image/00000010.jpg?hash=5af078d39f16820e252e8278c6bec13c59557c6cc36719236e3808fe2e928319329f9ab8be9a5ac9e0a4b55a8f6a&iiif=/ANNO_dvb18891231/00000010.jpg/224,1905,954,155/381,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/dvb18891231?query=%22Tacianu%22&ref=anno-search&seite=10",
+          "imageWidth": 3572,
+          "imageHeight": 4844,
+          "area": {
+            "left": 89,
+            "top": 762,
+            "right": 471,
+            "bottom": 824
+          },
+          "highlights": [
+            {
+              "left": 148,
+              "top": 24,
+              "right": 307,
+              "bottom": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

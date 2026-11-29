@@ -1,0 +1,91 @@
+CIVIL WAR BACKDROP | DEALER PROVENANCE
+Research record for Ashton Allen | November 27, 2026
+
+Fourth portrait and publication check
+-------------------------------------
+The soldier in the right-hand plate of Library of Congress 2023641385
+(ppmsca.88917) shares the painted bridge arch, flag folds, tent supports and
+tree with the three previously linked portraits. The Library describes the
+soldier and the woman in the left-hand plate as probable spouses. The Library's
+record gives The Union Drummer Boy, Gettysburg, Pennsylvania, September 2022
+as the purchase source. That is a modern point of sale. The period studio and
+the two people remain unidentified.
+
+The Library's August 2021 article documents the original three and predates
+the fourth photo's recorded acquisition. The catalog record for the fourth
+calls the backdrop a military camp and contains no link to the original group.
+Exact record-number and descriptive searches surfaced no prior connection for
+the fourth portrait. This checks the public catalog and indexed results.
+https://www.loc.gov/item/2023641385/
+https://www.loc.gov/pictures/item/2023641385/?fo=json
+https://hdl.loc.gov/loc.pnp/ppmsca.88917
+https://blogs.loc.gov/picturethis/2021/08/finding-clues-in-civil-war-photographs/
+
+Sharpsburg Arsenal | 2007 acquisition
+------------------------------------
+The Library records the boy's tintype as a 2007 purchase from Sharpsburg
+Arsenal. It records a separate 2007 purchase of the Lincoln–Johnson badge from
+Iron Gate Antiques, Turnersville, New Jersey. The purchase records provide no
+evidence that the campaign badge originally accompanied the portrait. The date
+of acquisition cannot date the photograph to the 1864 campaign.
+https://www.loc.gov/pictures/item/2010648377/?fo=json
+
+Eight archived photo-catalog snapshots from January 2006 through November
+2007 contained 61 distinct text rows. The same listing or listings sometimes
+appear in different rows as the page changes. Archived item JS325 is a carte
+de visite of a boy beside a drum, published by Kimball of Concord, New
+Hampshire, against a plain wall. JS359 is a seated Black soldier in an oval
+mat with a plain backdrop. JS361 is a C. R. Rees & Co. carte de visite of a
+Black woman holding an infant, advertised separately. The text and available
+images rule out those plausible keyword leads.
+https://web.archive.org/web/20070823080224id_/http://www.sharpsburg-arsenal.com:80/Images/images.html
+https://web.archive.org/web/20071107030108id_/http://www.sharpsburg-arsenal.com/Images/images.html
+https://web.archive.org/web/20071107030236id_/http://www.sharpsburg-arsenal.com/Images/JS325__1.jpg
+https://web.archive.org/web/20071107030813id_/http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_Revolver_1.jpg
+
+The CDX index yielded twelve category captures and 62 distinct image URLs
+within its 2005–09 scope. Direct replay was intermittent. Of 31 saved image
+files, 30 byte strings are distinct, five failed to decode and two more
+decoded with visible corruption. The remaining files include three navigation
+images, different captures of some plates and other normal catalog assets.
+Visual review of the usable dealer photographs yielded no exact backdrop or
+listing for the boy. CDX indexing and successful archive replay are separate
+observations. The inventory, raw captures, replay errors and contact sheet
+preserve the scope of that negative result.
+
+The Union Drummer Boy | September 2022 acquisition
+--------------------------------------------------
+Six targeted searches of its current public storefront API returned 26
+distinct products overall. The two sold listings for a soldier with his wife
+show a single plate with the couple seated together. HAR 251 shows rows of
+figures painted behind a seated cavalryman and uses a different backdrop.
+Current broad ambrotype searches also returned sold items. No exact listing
+for the Library's double-case portrait surfaced from those searches or from
+public web indexing. Requests to the Wayback CDX index for 2022 /product/
+and /products/ captures timed out. Those timeouts give no coverage claim for
+the historical catalog.
+https://uniondb.com/product/civil-war-tintype-of-union-soldier-and-wife-in-gutta-percha-case/
+https://uniondb.com/product/1-4-plate-tintype-of-soldier-and-wife-sold/
+https://uniondb.com/product/double-armed-union-cavalryman-tintype-with-painted-camp-backdrop/
+
+Library of Congress 2023641381 (ppmsca.88911) came from the same dealer in
+the same month. Its soldier has a painted landscape with an evergreen and
+water. That comparison shows a different scene and gives the dealer note
+no weight as a link between period studios.
+https://www.loc.gov/pictures/item/2023641381/?fo=json
+https://hdl.loc.gov/loc.pnp/ppmsca.88911
+
+The drum portrait in Brian Boeve's collection published by Military Images
+is a separate visually plausible lead. Its large cannon wheel, river and
+dense row of tents differ from the identified backdrop. I checked the actual
+published plate.
+https://www.militaryimagesmagazine-digital.com/2021/04/09/tracking-booth-spring-2021/
+
+Files and rerun
+---------------
+The CDX files record searches. replay-manifest.json records individual replay
+attempts and checksums. inventory.json stores the extracted archive listings.
+archived-assets-contact-sheet.jpg shows the image set that was reviewed.
+uniondb/matched-product-titles.json stores the scoped storefront results and
+their source URLs. retrieve.py, inventory.py and review.py can be run with the
+project's Python environment. review.py requires Pillow.

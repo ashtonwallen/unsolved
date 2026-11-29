@@ -1,0 +1,12 @@
+14 None score 1.151, hits  5/14, looks like score note 28 at 44.1 sec, MIDI 73, 0.452 sec/quarter
+14   20 score 1.069, hits  9/14, looks like score note 20 at 70.7 sec, MIDI 63.5, 0.303 sec/quarter
+14   15 score 1.164, hits  7/14, looks like score note 24 at 87.7 sec, MIDI 74, 0.791 sec/quarter
+14   24 score 1.173, hits  8/14, looks like score note 28 at 38.5 sec, MIDI 79, 0.385 sec/quarter
+22 None score 0.916, hits  7/22, looks like score note 24 at 44.1 sec, MIDI 73, 0.452 sec/quarter
+22   20 score 0.793, hits 10/22, looks like score note 23 at 77.9 sec, MIDI 61.5, 0.417 sec/quarter
+22   15 score 0.795, hits 10/22, looks like score note 24 at 94.2 sec, MIDI 65, 0.303 sec/quarter
+22   24 score 0.951, hits  9/22, looks like score note 23 at 41.1 sec, MIDI 79, 0.238 sec/quarter
+34 None score 0.709, hits 12/34, looks like score note 10 at 97.8 sec, MIDI 83, 0.328 sec/quarter
+34   20 score 0.625, hits 12/34, looks like score note 10 at 53.7 sec, MIDI 75, 0.303 sec/quarter
+34   15 score 0.700, hits 14/34, looks like score note 2 at 73.3 sec, MIDI 66.5, 1.385 sec/quarter
+34   24 score 0.606, hits 10/34, looks like score note 7 at 95.0 sec, MIDI 68.5, 0.258 sec/quarter

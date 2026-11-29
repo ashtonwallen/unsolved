@@ -1,0 +1,1011 @@
+{
+  "search": {
+    "field": null,
+    "hits": 473,
+    "sort_order": null,
+    "do_facets": true,
+    "focus_item": null,
+    "query": "backdrop",
+    "type": "search",
+    "sort_by": null
+  },
+  "focus": null,
+  "views": {
+    "current": "gallery",
+    "grid": "https://www.loc.gov/pictures/search/?q=backdrop&co=lilj&st=grid",
+    "list": "https://www.loc.gov/pictures/search/?q=backdrop&co=lilj",
+    "gallery": "https://www.loc.gov/pictures/search/?q=backdrop&co=lilj&st=gallery",
+    "slideshow": "https://www.loc.gov/pictures/search/?q=backdrop&co=lilj&st=slideshow"
+  },
+  "facets": [
+    {
+      "type": "displayed",
+      "filters": [
+        {
+          "count": 473,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=backdrop&fa=displayed%3Aanywhere&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=backdrop&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available anywhere"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=backdrop&fa=displayed%3Alc_only&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=backdrop&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Larger image available only at the Library of Congress"
+        },
+        {
+          "count": 0,
+          "on": "https://www.loc.gov/pictures/search/?co=lilj&sp=1&st=gallery&q=backdrop&fa=displayed%3Anot_digitized&fo=json",
+          "selected": false,
+          "off": "https://www.loc.gov/pictures/search/?q=backdrop&sp=1&co=lilj&st=gallery&fo=json",
+          "title": "Not Digitized"
+        }
+      ],
+      "title": "displayed"
+    }
+  ],
+  "links": {
+    "json": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=backdrop&fo=json",
+    "html": "https://www.loc.gov/pictures/search/?co=lilj&st=gallery&q=backdrop",
+    "rss": "https://www.loc.gov/pictures/search/?co=lilj&q=backdrop&fo=rss"
+  },
+  "suggestions": {
+    "possible": []
+  },
+  "pages": {
+    "current": 1,
+    "next": "https://www.loc.gov/pictures/search/?q=backdrop&sp=2&co=lilj&st=gallery",
+    "perpage": 20,
+    "last": "https://www.loc.gov/pictures/search/?q=backdrop&sp=24&co=lilj&st=gallery",
+    "page_list": [
+      {
+        "url": null,
+        "number": 1
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=2&co=lilj&st=gallery",
+        "number": 2
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=3&co=lilj&st=gallery",
+        "number": 3
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=4&co=lilj&st=gallery",
+        "number": 4
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=5&co=lilj&st=gallery",
+        "number": 5
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=6&co=lilj&st=gallery",
+        "number": "..."
+      },
+      {
+        "url": "https://www.loc.gov/pictures/search/?q=backdrop&sp=24&co=lilj&st=gallery",
+        "number": 24
+      }
+    ],
+    "previous": null,
+    "total": 24,
+    "results": "1 - 20",
+    "first": null
+  },
+  "collection": {
+    "digitized": "All",
+    "code": "lilj",
+    "display_offsite": "Yes",
+    "thumb_large_item": "",
+    "title": "Liljenquist Family Collection of Civil War Photographs",
+    "banner_item": "https://www.loc.gov/pictures/item/2010648814/",
+    "brief": "Close to 700 ambrotype and tintype photographs highlight both Union and Confederate soldiers during the American Civil War.",
+    "banner_title": "Unidentified soldier in Union uniform, betw. 1861 and 1865.",
+    "thumb_item": "",
+    "home_link": "https://www.loc.gov/pictures/collection/lilj/",
+    "from_date": "1860",
+    "view_all": "https://www.loc.gov/pictures/search?st=grid&co=lilj",
+    "link": "https://www.loc.gov/pictures/collection/lilj/",
+    "to_date": "1865",
+    "extent": "700.",
+    "thumb_featured": "https://www.loc.gov/pictures/static/data/lilj/featured.png",
+    "rights": "https://www.loc.gov/rr/print/res/636_lilj.html",
+    "thumb_large": "https://www.loc.gov/pictures/static/data/lilj/thumb_large.png",
+    "banner": "https://www.loc.gov/pictures/static/data/lilj/banner.jpg",
+    "thumb": "https://www.loc.gov/pictures/static/data/lilj/thumb.png"
+  },
+  "results": [
+    {
+      "source_created": "2012-12-03T00:00:00Z",
+      "index": 1,
+      "medium": "1 photograph : quarter-plate tintype, hand-colored ; 12.2 x 9.6 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-34364 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2012650005/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2012650005/resource/"
+      },
+      "title": "[Unidentified soldier in Union cavalry uniform with sword and pistol in front of painted backdrop tree stump and military camp]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34364r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34364_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/34300/34364_150px.jpg"
+      },
+      "created": "2017-11-21T00:00:00Z",
+      "modified": "2017-11-21T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3021 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-11-04T00:00:00Z",
+      "pk": "2012650005",
+      "created_published_date": "[between 1861 and 1863]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Handguns--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-06-18T00:00:00Z",
+      "index": 2,
+      "medium": "1 photograph : quarter-plate tintype, hand-colored ; 11.9 x 9.4 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-36958 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-26958 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010648850/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010648850/resource/"
+      },
+      "title": "[Unidentified soldier in Union frock coat with hat in front of painted backdrop showing military camp scene]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36900/36958r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36900/36958_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/36900/36958_150px.jpg"
+      },
+      "created": "2023-12-12T05:47:56Z",
+      "modified": "2023-12-12T05:47:58Z",
+      "collection": [
+        "77",
+        "ambtin",
+        "civwar",
+        "diof",
+        "exh",
+        "flickrlilj",
+        "l4814",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2106 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-12-11T10:00:35Z",
+      "pk": "2010648850",
+      "created_published_date": "[between 1864 and 1866]",
+      "subjects": [
+        "United States.--Army.--Colored Infantry Regiment, 33rd (1864-1866)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2021-02-25T00:00:00Z",
+      "index": 3,
+      "medium": "1 photograph : albumen print on card mount ; mount 100 x 64 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-71778 (digital file from original, front)\nLC-DIG-ppmsca-71779 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2021630068/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2021630068/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform with musket, in front of painted backdrop showing ship, cannon balls, flag and canteen, at Benton Barracks, Saint Louis, Missouri]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71778r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71778_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/71700/71778_150px.jpg"
+      },
+      "created": "2025-02-18T06:45:53Z",
+      "modified": "2025-02-18T06:45:54Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Long, Enoch, 1823-1898",
+      "call_number": "LOT 15158-1, no. 159 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T13:44:45Z",
+      "pk": "2021630068",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-07-01T00:00:00Z",
+      "index": 4,
+      "medium": "1 photograph : sixth-plate tintype, hand-colored ; 9.3 x 8.1 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-27235 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650353/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650353/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform, Zouave fez, and New York buckle with cap box, musket, and U.S. Model 1862 \"Zouave\" sword bayonet in front of painted backdrop showing military camp]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27235_150px.jpg"
+      },
+      "created": "2021-08-05T20:11:43Z",
+      "modified": "2021-08-05T20:11:46Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2373 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2021-07-21T10:16:29Z",
+      "pk": "2010650353",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2011-11-21T00:00:00Z",
+      "index": 5,
+      "medium": "1 photograph : sixth-plate ambrotype ; 9.4 x 8.3 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-32077 (digital file from original item, photo)\nLC-DIG-ppmsca-32078 (digital file from original item, manuscript)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2011661470/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2011661470/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform with two Colt revolvers and cavalry sword in front of painted backdrop showing encampment]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32000/32077_150px.jpg"
+      },
+      "created": "2021-08-05T17:26:46Z",
+      "modified": "2021-08-05T17:26:50Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2774 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2021-07-21T10:15:36Z",
+      "pk": "2011661470",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Handguns--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Ambrotypes--1860-1870.",
+        "Manuscripts--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2022-03-07T00:00:00Z",
+      "index": 6,
+      "medium": "1 photograph : albumen print on card mount ; mount 100 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-78200 (digital file from original, front)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2022630597/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2022630597/resource/"
+      },
+      "title": "[Unidentified African American soldier in Union uniform in front of painted backdrop showing cannon and military camp, polishing a boot]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78200/78200r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78200/78200_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/78200/78200_150px.jpg"
+      },
+      "created": "2023-04-04T05:43:46Z",
+      "modified": "2023-04-04T05:43:47Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Cross & Childs",
+      "call_number": "LOT 15158-1, no. 1194 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-03-31T10:36:50Z",
+      "pk": "2022630597",
+      "created_published_date": "[between 1863 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "African Americans--Military service--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Shoe shining--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2017-02-23T00:00:00Z",
+      "index": 7,
+      "medium": "1 photograph : hand-colored tintype ; plate 107 x 83 mm (quarter plate format), case 120 x 95 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-51546 (digital file from original)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2017645641/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2017645641/resource/"
+      },
+      "title": "[Blacksmith Thomas Nevins and Captain Lester D. Wilson of Co. F, 75th New York Infantry Regiment, and unidentified soldier, who re-enlisted in Hancock's First Veterans Corps, drinking wine and smoking cigars in front of painted backdrop showing palm tree and tents]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51546r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51546_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/51500/51546_150px.jpg"
+      },
+      "created": "2023-06-06T05:36:08Z",
+      "modified": "2023-06-06T05:36:09Z",
+      "collection": [
+        "01",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Jones, J. (Photographer)",
+      "call_number": "AMB/TIN no. 3299 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-06-04T21:12:46Z",
+      "pk": "2017645641",
+      "created_published_date": "[between 1864 and 1865]",
+      "subjects": [
+        "Wilson, Lester D.,--1843-1906.",
+        "Nevins, Thomas,--approximately 1840-",
+        "United States.--Army.--New York Infantry Regiment, 75th (1861-1865)--People.",
+        "United States.--Army.--Veteran Reserve Corps--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Smoking--1860-1870.",
+        "Cigars--1860-1870.",
+        "Wine--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2018-05-17T00:00:00Z",
+      "index": 8,
+      "medium": "1 photograph : hand-colored tintype ; plate 82 x 70 mm (sixth plate format), case 92 x 80 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-55760 (digital file from original)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2018648163/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2018648163/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform with rifle in front of painted backdrop showing structure on mountain and man in historical dress]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55760r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55760_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/55700/55760_150px.jpg"
+      },
+      "created": "2023-06-06T06:45:55Z",
+      "modified": "2023-06-06T06:45:56Z",
+      "collection": [
+        "01",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3349 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-06-04T21:34:15Z",
+      "pk": "2018648163",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2019-04-03T00:00:00Z",
+      "index": 9,
+      "medium": "1 photograph : hand-colored ambrotype ; plate 62 x 50 mm (ninth plate format), case 74 x 61 mm.",
+      "reproduction_number": "LC-DIG-ppmsca-57855 (digital file from original)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2019630750/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2019630750/resource/"
+      },
+      "title": "[Unidentified soldier in Confederate uniform in front of painted backdrop showing gabled house]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57855r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57855_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/57800/57855_150px.jpg"
+      },
+      "created": "2023-06-06T05:33:15Z",
+      "modified": "2023-06-06T05:33:18Z",
+      "collection": [
+        "01",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3380 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2023-06-04T20:56:16Z",
+      "pk": "2019630750",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Confederate States of America.--Army--People--1860-1870.",
+        "Soldiers--Confederate--1860-1870.",
+        "Military uniforms--Confederate--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Confederate.",
+        "Ambrotypes--Hand-colored--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2019-10-07T00:00:00Z",
+      "index": 10,
+      "medium": "1 photograph : albumen print on card mount ; mount 10 x 6 cm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-67757 (digital file from original, front)\nLC-DIG-ppmsca-67758 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2019645923/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2019645923/resource/"
+      },
+      "title": "[Private Reuben G. Gross of Co. G, 11th Maine Infantry Regiment, Co. H, 1st Maine Heavy Artillery Regiment and 19th Maine Infantry Regiment in uniform with sword in front of backdrop showing a military camp and pastoral landscape]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/67700/67757r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/67700/67757_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/67700/67757_150px.jpg"
+      },
+      "created": "2025-02-18T06:55:41Z",
+      "modified": "2025-02-18T06:55:43Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Holyland, J. (John), 1841-1931",
+      "call_number": "LOT 14043-2, no. 1253 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-02-12T09:43:54Z",
+      "pk": "2019645923",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Gross, Reuben G.,--approximately 1840-1921.",
+        "United States.--Army.--Maine Infantry Regiment, 11th (1861-1866)--People.",
+        "United States.--Army.--Maine Heavy Field Artillery Regiment, 1st--People.",
+        "United States.--Army.--Maine Infantry Regiment, 19th (1862-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2023-03-07T00:00:00Z",
+      "index": 11,
+      "medium": "1 photograph : albumen print on card mount ; mount 101 x 63 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmsca-86032 (digital file from original, front)\nLC-DIG-ppmsca-86033 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2023630401/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2023630401/resource/"
+      },
+      "title": "[Unidentified soldier in Union uniform with revolver and knife, standing in front of a painted backdrop]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/86000/86032r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/86000/86032_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/86000/86032_150px.jpg"
+      },
+      "created": "2025-09-29T17:31:46Z",
+      "modified": "2025-09-29T17:31:49Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Ingmire, F. W., 1822-1876",
+      "call_number": "LOT 15158-1, no. 2000 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-08-15T16:54:35Z",
+      "pk": "2023630401",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2025-03-20T00:00:00Z",
+      "index": 12,
+      "medium": "1 photograph : hand-colored albumen print on card mount ; mount 100 x 61 mm (carte de visite format)",
+      "reproduction_number": "LC-DIG-ppmscd-02575 (digital file from original, front)\nLC-DIG-ppmscd-02576 (digital file from original, back)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2025160509/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2025160509/resource/"
+      },
+      "title": "[Bugler Frederick Ohlendorf of 3rd Ohio Independent Light Artillery Battery and Co. D, 6th Pennsylvania Heavy Artillery Regiment in uniform with sword, bugle, bayoneted rifle musket, and a cannonball in front of painted backdrop showing military camp scene]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/02500/02575r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/02500/02575_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmscd/02500/02575_150px.jpg"
+      },
+      "created": "2025-10-21T05:41:01Z",
+      "modified": "2025-10-21T05:41:03Z",
+      "collection": [
+        "civwar",
+        "diof",
+        "lilj",
+        "pp"
+      ],
+      "creator": "Kunstman, William, 1821-1907",
+      "call_number": "LOT 15158-1, no. 2994 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2025-10-07T04:19:12Z",
+      "pk": "2025160509",
+      "created_published_date": "[between 1864 and 1865]",
+      "subjects": [
+        "United States.--Army.--Ohio Independent Light Artillery Battery, 3rd (1861-1862)--People.",
+        "United States.--Army.--Pennsylvania Heavy Artillery Regiment, 6th (1864-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Musicians--1860-1870.",
+        "Bugles--1860-1870.",
+        "Daggers & swords--1860-1870.",
+        "Rifles--1860-1870.",
+        "Bayonets--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Albumen prints--1860-1870.",
+        "Cartes de visite--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-06-30T00:00:00Z",
+      "index": 13,
+      "medium": "1 photograph : sixth-plate ambrotype, hand-colored ; 9.4 x 8.3 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-37178 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-27178 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650233/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650233/resource/"
+      },
+      "title": "[Two unidentified young women wearing printed dresses and necklaces in front of painted backdrop showing plantation]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37178r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37178_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37178_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "288",
+        "ambtin",
+        "civwar",
+        "diof",
+        "exh",
+        "flickrlilj",
+        "l4814",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2325 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-27T00:00:00Z",
+      "pk": "2010650233",
+      "created_published_date": "[between 1860 and 1870]",
+      "subjects": [
+        "Women--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865.",
+        "Ambrotypes--Hand-colored--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-07-02T00:00:00Z",
+      "index": 14,
+      "medium": "1 photograph : sixth-plate tintype, hand-colored ; 9.6 x 8.3 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-27248 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650365/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650365/resource/"
+      },
+      "title": "[Brothers William and Philip J. Letsinger of Company D, 14th Indiana Regiment posing with rifles in front of Camp Michigan painted backdrop]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27248r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27248_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27200/27248_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2385 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2010650365",
+      "created_published_date": "[between 1861 and 1862]",
+      "subjects": [
+        "Letsinger, Philip J.,---1862.",
+        "Letsinger, William.",
+        "United States.--Army.--Indiana Infantry Regiment, 14th (1861-1864)--People.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Rifles--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Siblings--1860-1870.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-07-08T00:00:00Z",
+      "index": 15,
+      "medium": "1 photograph : quarter-plate tintype, hand-colored ; 11.9 x 9.4 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-27116 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650441/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650441/resource/"
+      },
+      "title": "[Three unidentified soldiers in Union uniform in front of painted military camp scene backdrop]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27100/27116r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27100/27116_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/27100/27116_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2263 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2010650441",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-07-09T00:00:00Z",
+      "index": 16,
+      "medium": "1 photograph : sixth-plate ambrotype, hand-colored ; 9.5 x 8.5 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-37191 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-27191 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650471/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650471/resource/"
+      },
+      "title": "[Unidentified soldier in Confederate shell jacket and slouch hat with object hanging from neck in front of painted backdrop showing waterfall]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37191r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37191_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37100/37191_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "307",
+        "ambtin",
+        "civwar",
+        "diof",
+        "exh",
+        "flickrlilj",
+        "l4814",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2338 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-10-02T00:00:00Z",
+      "pk": "2010650471",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Confederate States of America.--Army--People--1860-1870.",
+        "Soldiers--Confederate--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Confederate--Military uniforms--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Confederate.",
+        "Ambrotypes--Hand-colored--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2010-07-15T00:00:00Z",
+      "index": 17,
+      "medium": "1 photograph : quarter-plate tintype, hand-colored ; 16.5 x 14.1 cm (frame)",
+      "reproduction_number": "LC-DIG-ppmsca-37541 (digital file from original, tonality adjusted)\nLC-DIG-ppmsca-27541 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2010650779/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2010650779/resource/"
+      },
+      "title": "[Three unidentified soldiers in front of painted backdrop showing 34-star American flag]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37500/37541r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37500/37541_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37500/37541_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "341",
+        "ambtin",
+        "civwar",
+        "diof",
+        "exh",
+        "flickrlilj",
+        "l4814",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 5034 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2010650779",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "United States.--Army--People--1860-1870.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Group portraits--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2011-06-15T00:00:00Z",
+      "index": 18,
+      "medium": "1 photograph : sixth-plate ambrotype, hand-colored ; 9.7 x 8.3 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-31463 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2011647965/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2011647965/resource/"
+      },
+      "title": "[Lewis Hicks of Company H, 53rd North Carolina Infantry Regiment with pistol in front of painted backdrop showing a gabled house]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31400/31463r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31400/31463_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/31400/31463_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2706 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2011647965",
+      "created_published_date": "[1863]",
+      "subjects": [
+        "Hicks, Lewis,---1863.",
+        "Confederate States of America.--Army.--North Carolina Infantry Regiment, 53rd--People--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Confederate.",
+        "Soldiers--Confederate--1860-1870.",
+        "Military uniforms--Confederate--1860-1870.",
+        "Handguns--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2012-05-01T00:00:00Z",
+      "index": 19,
+      "medium": "1 photograph : quarter-plate ambrotype, hand-colored ; 12.3 x 9.9 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-32631 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2012647011/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2012647011/resource/"
+      },
+      "title": "[Sergeant Albert S. Brownson of Company G, 12th Indiana Infantry Regiment, and Company D, 5th Indiana Cavalry Regiment, in uniform and upside down U.S. belt buckle with revolver in front of American flag backdrop]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32600/32631r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32600/32631_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/32600/32631_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 2878 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2012647011",
+      "created_published_date": "[between 1861 and 1864]",
+      "subjects": [
+        "Brownson, Albert S.,---1864.",
+        "United States.--Army.--Indiana Infantry Regiment, 12th (1861-1865)--People.",
+        "United States.--Army.--Indiana Cavalry Regiment, 5th (1862-1865)--People.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "Ambrotypes--Hand-colored--1860-1870.",
+        "Portrait photographs--1860-1870."
+      ]
+    },
+    {
+      "source_created": "2013-11-19T00:00:00Z",
+      "index": 20,
+      "medium": "1 photograph : sixth-plate tintype, hand-colored ; 8 x 9 cm (case)",
+      "reproduction_number": "LC-DIG-ppmsca-37291 (digital file from original item)",
+      "links": {
+        "item": "https://www.loc.gov/pictures/collection/lilj/item/2013650219/",
+        "resource": "https://www.loc.gov/pictures/collection/lilj/item/2013650219/resource/"
+      },
+      "title": "[Private Jonathan Colgrove of Co. F, 57th Pennsylvania Infantry Regiment, in uniform in front of painted backdrop showing column base and landscape]",
+      "image": {
+        "alt": "digitized item thumbnail",
+        "full": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37200/37291r.jpg",
+        "square": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37200/37291_75x75px.jpg",
+        "thumb": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/37200/37291_150px.jpg"
+      },
+      "created": "2017-10-03T00:00:00Z",
+      "modified": "2017-10-03T00:00:00Z",
+      "collection": [
+        "2013",
+        "ambtin",
+        "civwar",
+        "diof",
+        "flickrlilj",
+        "lilj",
+        "pp"
+      ],
+      "creator": null,
+      "call_number": "AMB/TIN no. 3108 [P&P]",
+      "medium_brief": "1 photograph :",
+      "source_modified": "2017-09-29T00:00:00Z",
+      "pk": "2013650219",
+      "created_published_date": "[between 1861 and 1865]",
+      "subjects": [
+        "Colgrove, Jonathan,--1844-1912.",
+        "United States.--Army.--Pennsylvania Infantry Regiment, 57th (1861-1865)--People.",
+        "Soldiers--Union--1860-1870.",
+        "Military uniforms--Union--1860-1870.",
+        "Backdrops--1860-1870.",
+        "United States--History--Civil War, 1861-1865--Military personnel--Union.",
+        "Portrait photographs--1860-1870.",
+        "Tintypes--Hand-colored--1860-1870."
+      ]
+    }
+  ]
+}

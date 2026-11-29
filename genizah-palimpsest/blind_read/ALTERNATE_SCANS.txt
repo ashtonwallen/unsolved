@@ -1,0 +1,98 @@
+NLI 577.4/102 — alternate exposures and V01 topology check
+27 November 2026
+
+Established source
+
+  Princeton Geniza Project 27443 links the public Ktiv/Friedberg photographs
+  FL169348564 and FL169348565. Our full-resolution copies are 5428 x 7230 RGB.
+  These are one photograph per face. Resizings and channel transforms do not
+  constitute independent photographs.
+  https://geniza.princeton.edu/en/documents/27443/
+
+Alternate-source audit
+
+  - The official Ktiv record for NLI 990025292170205171 calls out Friedberg
+    images C62447 and C62448 and labels an alternate viewer. Its public viewer
+    returns an error. Direct requests to both linked Ktiv identifier variants
+    (-1 and -2) plus the plain identifier produced HTTP 403 for manifests.
+    I could not establish whether the alternate viewer is a new exposure, an
+    old microfilm, a duplicate, or an interface for the same original.
+  - The Friedberg Genizah Project is a documented registration-access
+    service. The public documentation describes photographing both sides.
+    I did not authenticate, use the service under another identity, probe
+    for unlisted image URLs, or obtain independent photographs under the two
+    identifiers. Princeton's account links Friedberg to the NLI Ktiv transfer.
+    https://dpul.princeton.edu/cairo_geniza/about/friedberg-genizah-project
+    https://geniza.princeton.edu/en/about/resources/
+  - Dicta Genizah Search declares that its NLI image source is Ktiv. Its
+    documented public page endpoint, using this system ID and each published
+    FL ID, returned HTTP 403 (Cloudflare 1010) from this host. Even a browsing
+    success there would require verifying that any offered exposure differs
+    from the Ktiv photographs. No image returned during this check.
+    https://genizahsearch.com/about
+    https://github.com/gershuni/GenizahSearch/blob/master-main/docs/SEARCH_API.md
+  - Abraham David edited the Hebrew letters in "From Candia to Egypt during
+    the Venetian Period in Light of Documents from the Cairo Genizah,"
+    Italia 21 (2012), pp. 7–32, Appendix C. Ktiv cites pp. 23–25 and photographs.
+    The author's copy has publicly indexed text, including the correct shelfmark
+    and appendix, but direct access returned HTTP 403 and no plate pixels.
+    The publisher's publicly accessible preview is a one-page table of
+    contents. Reproduction in the author's 2016 A Jewish Mediterranean
+    Society is described by the library as a photographic reprint of selected
+    articles. No accessible plate image was recovered in that route either,
+    and reprint images should be checked against the original edition before
+    treating them as independent photos. The edition reproductions remain the
+    most concrete existing secondary-to-primary image lead.
+    https://www.academia.edu/39111212/
+    https://www.magnespress.co.il/api/magnes/book/5523/preview
+    https://www.nli.org.il/he/books/NNL_ALEPH990039310590205171/NLI
+    https://www.academia.edu/39108885/
+  - English title, Hebrew title, shelfmark separator variants, NLI system
+    number and Friedberg photo IDs were searched. I found no other openly
+    accessible image record under those identifiers or evidence that this
+    leaf was independently multispectrally imaged.
+
+V01 RGB check
+
+  The widest credible V01 marks recorded earlier are the putative bowl
+  around (1006,1094) and a cap with a leaning stem around (1025,1093).
+  v01_threshold_check.py looks at logarithmic RGB darkening at native size,
+  removes local drift with a 24-pixel Gaussian, and varies the fine Gaussian
+  (0.8 or 1.6 native pixels) and threshold percentile (eleven levels).
+  Dark regions produced by the NLI source remain the input. The review plate
+  shows RGB, each channel and three illustrative thresholds across those
+  coordinates. Controls are the nearby fold crossing, a plain crease, and
+  a clearly closed ring in the later writing near (1153,445).
+
+  Closed segment at the prespecified center under 66 parameter settings:
+    V01 putative bowl (1006,1094): 1
+    nearby fold crossing (1099,1090): 3
+    clearly closed later ring (1153,445): 31
+
+  Loops elsewhere in the same cropped windows occur even for the crease and
+  are not letter features. This is an exploratory stability grid, not an
+  inferential statistical experiment; settings and channels share the same
+  camera exposure. The later ring has a continuous outline at multiple
+  settings, in all channels. The possible V01 bowl shows two downstrokes and
+  an upper bridge with an inconsistent lower closure. The neighboring cap
+  and leaning stem persist at multiple thresholds, but that primitive
+  alone is compatible with several letters or a ligature fragment. No
+  letter confidence was promoted. A scholarly plate near the same angle
+  and only reproduced from the same capture could be useful for context,
+  but would not independently verify the shape.
+
+  Reproduction:
+    python v01_threshold_check.py
+  Outputs:
+    v01-threshold-check.png
+    v01-threshold-check.json
+
+Stopping criterion for this lane
+
+  Further contrast manipulations of the same two RGB photographs have
+  diminishing returns now. Reopen if a demonstrably different capture
+  shows a contested stroke at the same physical coordinates, or if
+  an archival copy of the edition provides a distinct original plate worth
+  comparing. An independently interpretable held-back letter sequence,
+  rather than a thresholded resemblance selected after reading a
+  candidate text, would also materially change the case.

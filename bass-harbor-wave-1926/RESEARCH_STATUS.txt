@@ -1,0 +1,63 @@
+JANUARY 9, 1926 COASTAL WAVES IN MAINE
+Updated November 28, 2026. Reported footprint expanded. Cause open.
+
+Method and sources
+Read contemporary local reports alongside early AP coverage and the 2002
+Lockridge et al. eastern US catalogue. Compared clocks and eyewitness order,
+checked the US Weather Bureau daily map and the ISC earthquake catalogue, and
+used NOAA ETOPO 2022 bathymetry to test travel times between harbor mouths.
+The six local newspaper images used for the timing comparison are saved under
+sources. Reports that reprint the same dispatch share a source.
+
+Results
+* Bass Harbor/Bernard. The January 13 local account puts the event near 11 a.m.
+  by a witness's watch and describes three pulses over about 55 minutes. The
+  early AP account gives around noon and a much shorter interval.
+* Corea. The AP gives about 11 a.m. The longer account puts the damaging wave
+  at 11:45 after a smaller precursor. These times cannot be aligned exactly.
+* Pigeon Hill Bay. The January 20 Bar Harbor paper reprints a Bangor dispatch
+  that describes a large breaker and three cycles about 45 km east of Bass
+  Harbor, reportedly at the same hour as Bernard. This locality is absent
+  from the reviewed catalogue. The reprint says 'last Saturday'. Verify
+  the original dispatch date before assigning it to January 9 with confidence.
+* The route between the Bass Harbor and Corea mouths takes roughly 37-40
+  minutes in the coastal bathymetry model. The reports permit a shared incoming
+  disturbance from many directions, with no unique source. The weather was
+  stormy and snow was reported near both events. A weather-driven long wave
+  is plausible. No near-site minute tide or pressure record was located, and
+  reviewed hourly gauge readings are too coarse. The event had no corresponding
+  regional North Atlantic earthquake in the reviewed ISC records for Jan 8-11.
+  A landslide remains possible.
+
+Reproduce the bathymetry calculation
+Run python etopo_travel_time.py from this folder. The script requests the
+ETOPO grid from NOAA ERDDAP. Baseline times are 38.42 minutes Bass-Corea,
+48.43 Bass-Pigeon Hill Bay, and 16.83 Corea-Pigeon Hill Bay. With a uniform
+-2 m water-level adjustment they are 40.41, 50.67, and 18.99 minutes.
+These are modeled first-arrival times between representative points.
+
+Outstanding check
+Ashton sent the clipping to Peter Slovinsky at the Maine Geological Survey.
+Response pending. The original Bangor Daily Commercial dispatch is the next
+primary source. Fogler lists local microfilm. Start with January 11-14, then
+extend through January 19 if needed. A date and contemporaneous corroboration
+would determine how to file the Pigeon Hill Bay report.
+
+Source pointers
+Bar Harbor Times, Jan 13 p. 1 and p. 4, and Jan 20 p. 3
+  https://pdftojp2.newspaperarchive.com/IIPViewerWeb/webresources/getthumbnailimage/191723879/3000
+  https://pdftojp2.newspaperarchive.com/IIPViewerWeb/webresources/getthumbnailimage/191723882/3000
+  https://pdftojp2.newspaperarchive.com/IIPViewerWeb/webresources/getthumbnailimage/191723889/3000
+Biddeford Daily Journal, Jan 14
+  https://pdftojp2.newspaperarchive.com/IIPViewerWeb/webresources/getthumbnailimage/268275968/3000
+AP account as printed in The Daily Iowan, Jan 10
+  https://dailyiowan.lib.uiowa.edu/DI/1926/di1926-01-10.pdf
+Weather Bureau map, ISC Bulletin and ETOPO grid
+  https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/dwm/1926/19260109.pdf
+  https://isc.ac.uk/iscbulletin/
+  https://coastwatch.pfeg.noaa.gov/erddap/griddap/ETOPO_2022_v1_15s.html
+Lockridge et al. catalogue and later Boothbay Harbor meteotsunami study
+  https://www.researchgate.net/publication/40422842_Tsunamis_and_tsunami-like_waves_of_the_eastern_United_States
+  https://doi.org/10.1007/s11069-013-0811-y
+Fogler Library newspaper holdings
+  https://library.umaine.edu/wp-content/uploads/sites/673/2016/07/Fogler-Library_-Special-Collections-Newspapers-by-location.pdf

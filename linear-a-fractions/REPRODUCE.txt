@@ -1,0 +1,45 @@
+LINEAR A FRACTION AUDIT - REPRODUCTION
+
+Python 3, standard library only. Do not use python -O: assertions are checks.
+Run from this folder:
+
+  python constraint_audit.py
+  python interval_certificate.py
+
+Expected results:
+  449 baseline A,H assignments in the explicit fixed-core model;
+  38 with H>K, with H in {1/7,1/9};
+  zero with the HT123 equation and the original finite domain;
+  one pair with single/compound exclusion relaxed (H=1/3,A=1/12);
+  only D permits a one-at-a-time core-value repair, with 15 replacements;
+  an outside-domain witness H=7/24,A=1/24 passes every other tested rule;
+  the interval certificate passes 398 affine conditions.
+
+Outputs are JSON under output/. Neither script downloads or contacts anything.
+They test a precisely stated model, not the accuracy of ancient sign readings.
+FINDINGS.txt contains the assumptions, elementary arguments, literature credit,
+and limitations. See constraint_audit.py for the complete domain/combination list.
+
+OPTIONAL CORPUS AUDIT
+  python inspect_corpus.py
+  python audit_corpus_order.py
+
+These require sources/LinearAInscriptions.js, captured from:
+  https://lineara.xyz/LinearAInscriptions.js
+The local snapshot has 1,721 records. In a fresh copy, retrieve that URL into
+the sources folder and compare its SHA-256 to SOURCE_MANIFEST.json. If it differs,
+the source has changed: preserve both versions and do not silently assume the
+record count or results must match. The parser reads JSON-style data literals;
+it does not execute the downloaded JavaScript. It handles trailing commas and
+JavaScript brace-form Unicode escapes without changing the signs.
+
+Local execution used C:\Program Files\Python313\python.exe.
+Source images and source PDFs are retained locally for inspection and omitted
+from the portable verification archive. They retain their original copyrights.
+Corpus edition: Robert Hogan, lineara.xyz, drawing on GORILA and John Younger.
+SigLA: Ester Salgarella and Simon Castellan; its data snapshot was acquired for
+cross-checking availability but its serialized data were not decoded or used in
+the solver. No claim of independent confirmation from that unused snapshot.
+
+To rerun image/source inspection, use links in SOURCE_MANIFEST.json and
+FINDINGS.txt. No package installation is required for the mathematical checks.

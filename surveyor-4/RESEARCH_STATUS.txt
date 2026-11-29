@@ -1,0 +1,516 @@
+SURVEYOR 4 CRASH-SITE SEARCH - STATUS
+Started: November 18-19, 2026. Last updated: November 19, 2026 (session 8).
+Status: OPEN. No candidate. Crash search: partial, measured-sensitivity null
+result. Intact-lander search (sessions 3-6): low-sun shadow scan plus a new
+mid-sun dark-spot search calibrated on Surveyor 6 cover 84-92% of the
+soft-landing 3-sigma ellipse. An intact, upright, Surveyor-6-like lander
+there would have been caught with probability 0.76-0.85 (0.88-0.94
+probability-weighted) using two-image verdicts only. Nothing was found, so an
+intact landing inside the ellipse is now unlikely (caveats in the session 6
+section). Session 7: every object flagged in the single-image far-west strip
+was seen again in a sharper second image; none looks like Surveyor 6.
+Session 8: close look within 2 km of the ballistic (crash) estimate. Nothing
+datable to 1967; 7 small fresh craters there cannot be told from natural
+ones with public data. No outreach.
+
+GOAL
+Locate the impact (or intact landing) site of Surveyor 4. Contact was lost
+02:02:39.7 GMT on July 17, 1967, 41 s into the 42.5 s retro burn, at about
+14.9 km altitude and 326 m/s. It is not in the 2016 LROC table of located
+robotic spacecraft (notes/2016_LROC_robotic.txt). Web searches through
+Nov 2026 found no published identification.
+
+KEY SOURCE FACTS (notes/TR32-1210.txt, JPL TR 32-1210, Jan 1968, sec. VII-F p.135)
+- Soft-landing estimate (if it landed intact): 0.43 N, 1.62 W.
+- Ballistic-impact estimate (if it fell after loss of signal): 0.47 N, 1.44 W.
+- 3-sigma ellipse for either: SEMI-major 6.0 km, SEMI-minor 4.5 km, major
+  axis 64.4 deg north of east. Area about 85 km2. (Session 1 notes wrongly
+  called this a 6.0 x 4.5 km ellipse; the stored polygon in
+  data/master_geo.json was always correct.)
+- Approach angle 31.5 deg off vertical. Free fall from loss of signal gives
+  about 390 m/s at impact.
+- Review Board recommendation 7: obtain Lunar Orbiter V photographs of the
+  landing area to tell a ballistic impact from an intact landing. LO5 frames
+  5108-5115 (Aug 14, 1967) are those photographs.
+- Frame tie: Surveyor 6 was at 0.49 N, 1.40 W in 1967 and is at 0.4742 N,
+  358.5725 E in LROC 2016. Applying the same shift puts the ballistic estimate
+  at about 0.454 N, 358.53 E, roughly 1.35 km WSW of Surveyor 6. This assumes
+  both 1967 positions share the same frame error; that is unverified.
+
+DATA USED (all public)
+- Pre-crash high-res: LO2 2121_H2, 2121_H3, 2113_H1 (Nov 22, 1966;
+  incidence ~60-62 deg, sun from east). LO2 2113_H2 has a bad browse match
+  and is unused.
+- Pre-crash medium-res: LO1 1124_M (Aug 1966), LO2 2121_M (Nov 1966),
+  LO3 3095_M (Feb 1967).
+- Post-crash: LO5 5114_H3 (Aug 14, 1967; incidence 70.6 deg).
+- Modern: LROC NAC M1537000357 L/R (Jun 25, 2026; incidence 58.7 deg, sun
+  from east, 0.78 m/px). Its lighting nearly matches LO2.
+
+COVERAGE
+- No pre-crash high-res frame covers the ballistic point itself or the
+  western half of the ellipse. LO2 2121 and 2113 are the westernmost frames of
+  their two strips, and the ballistic point lies about 300 m west of the 2121
+  frame edge. This gap cannot be closed with Lunar Orbiter H frames.
+- High-res (1966 vs 2026), detector v2: about 25 km2 of the ellipse (~30%).
+  Of that, about 11 km2 is covered by two independent 1966 images
+  (2121_H3 and 2113_H1).
+- Medium-res (three pre-crash M frames vs LO5): about 61% of the ellipse
+  (session 1). Sensitivity not measured.
+
+METHOD AND RESULTS
+1. Session 1 high-res detectors (detect2.py, detect_albedo.py) and medium-res
+   three-epoch comparison: no genuine new feature (all hits were film edges,
+   data blocks, warp smear, or craters already present).
+2. Sensitivity test of the session 1 detectors (scripts/inject.py): rendered
+   craters (NAC lighting, d/D 0.15, cast shadows) and albedo smudges injected
+   into 36 random NAC tiles, 640 sites each. Result: POOR. Craters under 8 m
+   were never recovered; 12 m only 45%. Smudges almost never reached the
+   score level that was actually reviewed. The session 1 null result
+   therefore excluded very little.
+3. Detector v2 (scripts/detectors2.py): matched filters on the log residual
+   NAC minus locally fitted LO2, normalized by local residual noise, no NCC
+   gating, with removal of LO film white specks and data blocks.
+   Injection result (scripts/inject2.py) at 2 false peaks per km2:
+     craters 3 m 0%, 4 m 0-2%, 6 m 75%, 8 m 77%, 12 m 80%
+     smudges 10 m +-20%: 41-58%; 20 m -20%: 21%; +-10% or 40 m: ~0%
+   The ~20% loss for large craters is masked area (edges, clipped film).
+4. Full v2 scan (scripts/detect_v2.py, confirm_lo5.py): 46 crater and 68
+   albedo candidates inside the ellipse, consistent with the calibrated false
+   alarm rate. All 46 crater candidates and the top 24 albedo candidates were
+   reviewed visually (out/triage_v2c_a.png, triage_v2c_b.png,
+   triage_v2a_a.png). Every one is an LO2 film defect (white specks, streaks,
+   blobs, dark specks), a frame-edge data block, or a feature present in 1966.
+   Most also "change" in LO5, which confirms they are defects of the single
+   1966 frame rather than real changes.
+5. Two-epoch test (scripts/dual.py) where 2121_H3 and 2113_H1 overlap:
+   threshold drops to z 6.75 at 2 false peaks/km2; 6 m craters 82%, 4 m 5%.
+   Four distinct candidates in the ellipse; three are craters visible in both
+   1966 images. The fourth (Lf b2 y10451 x1748, 0.552 N 358.656 E, about
+   4.8 km NE of the ballistic estimate) is a small dark/bright pair, likely a
+   boulder lit from the east, that is present in both 1966 images; the NAC
+   just resolves it more sharply (out/dualC_epochs.png). Not new.
+
+WHAT THE NULL RESULT MEANS
+- Over ~30% of the ellipse, a new crater of 6 m or more would very likely
+  (~75-80%) have been found. A strong (20%) albedo smudge of 10-20 m had
+  roughly even odds.
+- A 390 m/s impact of a ~300 kg spacecraft may make only a 1-4 m crater plus
+  a diffuse, low-contrast disturbance, and a retro-case rupture at altitude
+  would scatter smaller debris. Neither is detectable with these methods.
+- The most probable region (around the ballistic point and to the west) has
+  no pre-crash high-res imagery at all.
+
+INTACT-LANDER SEARCH (session 3, soft-landing hypothesis)
+Idea: an intact Surveyor needs no pre-crash imagery. In a low-sun NAC image it
+is a small bright point with a long, thin shadow (Surveyor 6 at 81.6 deg sun:
+core ~1.5 m, 3-4x the ground; shadow ~18 m long, 1-1.5 m wide -> height ~2.7 m).
+Search region: union of the soft-landing 3-sigma ellipse centred on the raw TR
+estimate (0.43 N, 358.38 E) and on the Surveyor 6-tied estimate (0.414 N,
+358.352 E), padded by 0.5 km.
+Data: only the NAC line ranges covering the region, fetched with HTTP range
+requests from the PDS mirror (scripts/soft_fetch.py; data/nac_soft, 1.5 GB):
+  2010, 0.47-0.5 m: M131657295RC (81 deg), M132841231LC/RC (86 deg)
+  2013-2024, 0.75-1.0 m: M1127142750LC/RC (71), M1350627996LC/RC (74),
+    M1484337827RC (72)
+  Surveyor 6 chips: M117501284LC (81.6, LROC's published S6 image),
+    M1354147470RC (63), M131657295LC, M1456219989RC (S6 not found in the last two).
+Method (scripts/softlib.py, soft_scan.py, soft_measure.py):
+1. Thin-shadow detector: line of length 2.7 m x tan(inc), both flanks brighter
+   than the line, plus a bright-core term. In LROC's own S6 image the detector
+   ranks Surveyor 6 first in a 7 km2 chip (z 13.7, next 10.4).
+2. Calibration by inserting the REAL Surveyor 6 pixels (cut from M117501284LC),
+   shadow stretched by tan(inc) ratio, core brightness scaled by the same ratio,
+   and for 2013+ images an extra 0.8 px blur. Validated at 63 deg: the adapted
+   copy scores 9.9, real S6 there scores 9.9. A purely rendered model was
+   rejected (too weak at 81 deg, too strong at 63 deg).
+   Injection copies must be placed one at a time: a dense grid of copies lowers
+   their own z scores (grid recovery 31% vs isolated 58% at 1 false hit/km2).
+3. Second stage: measure shadow length -> object height. Copies measure
+   2.4-3.3 m (10th-75th pct); most boulder hits measure 1-2 m. At 86 deg the
+   height cut does not work (shadows merge); instead ground too dark to use
+   (local mean < 5x noise) is masked.
+Results per image (recovery = fraction of inserted S6 copies kept):
+  M131657295RC 81 deg 0.47 m: 13.5 km2 scanned, recovery 0.88, 11 hits reviewed
+  M132841231LC 86 deg 0.5 m: 34% usable (9.5 km2), recovery 0.98, 13 reviewed
+  M132841231RC 86 deg 0.5 m: 59% usable (14.1 km2), recovery 1.00, 26 reviewed
+  71-74 deg, 0.75-1.0 m images: recovery 2-13% at 1 false hit/km2 (shadow
+    only ~1 px wide). Effectively blind; not reviewed.
+All three reviewed images are -X (reversed-yaw) frames, so their scanned areas
+were NOT where session 3 thought (see GEOMETRY FIX below). Corrected
+(scripts/soft_pdet2.py): the scanned pixels truly lie at 0.12-0.42 N
+(M131657295RC) and 0.08-0.50 N (M132841231LC/RC), i.e. the southern part of the
+ellipse and beyond. Coverage of the 3-sigma ellipse: 29% (S6-tied) / 31% (raw),
+probability-weighted 39% / 49%. Probability an intact S6-like lander would
+have reached the reviewed shortlist: 0.13 / 0.14 uniform, 0.14 / 0.19
+probability-weighted. (Session 3 said 49-60% and 0.18-0.31; superseded.
+Both are superseded by the session 5 re-run below.)
+Review (session 3): almost all hits were boulders (blunt, wide shadows), boulder
+fields, crater shadows or noise; four lander-like objects A-D were kept (below).
+
+GEOMETRY FIX (session 4): -X FRAMES HAVE THEIR LINES REVERSED
+The index footprint corners plus NORTH_AZIMUTH give the wrong line direction
+for frames flown in the -X yaw orientation (index field 'flight'). True
+latitude ~= (min + max footprint latitude) - latitude computed the old way.
+Evidence:
+- Surveyor 6 was never found in M131657295LC where predicted. Searching the
+  line-reflected position (catalogue lat 0.256) found it at once: z 12.3, and
+  the surrounding craters match the known S6 views exactly once the image is
+  flipped north-south (out/soft/s6_found_M1316LC.png). Corrected geometry puts
+  S6 within 20 m N / 70 m E.
+- The 2023 -X image M1456219989RC: S6 found by same-sun registration from
+  M1354147470RC, within 80 m of the corrected prediction.
+- M132841231RC and M1127142750RC (both -X) registered to each other with a
+  3.2 km "offset" that equals the difference of their footprint latitude sums.
+- Every -X frame failed to register to +X frames before the fix (all
+  orientations tried, full-strip searches); after it, M131657295RC registers
+  to M1350627996LC and M1521794428LC about 100 m from prediction.
+Fixed in scripts/softlib.py: rawgeo() reflects the line coordinate for -X
+frames; load() adds a north-south flip for them; orient_rc()/unorient_rc() are
+the matching coordinate helpers. Scripts written before the fix that compute
+their own orientation (xreg.py, ctx.py, xcheck.py, soft_fetch.py line ranges)
+are wrong for -X frames. Sessions 1-2 are not affected: geo.py for the 2026
+-X frame M1537000357LC already puts line 0 at the south end.
+Also: early (2010) NAC images have non-square pixels (0.473 m across-track,
+0.552 m along-track for M131657295/M132841231/M117501284; later images ~4-5%).
+Fine registration needs load_sq() (resamples rows to square pixels).
+
+LANDER-LIKE OBJECTS A-D: CHECKED AND REJECTED (session 4)
+Corrected positions (softlib.rawgeo after the fix):
+  A 0.3664 N 358.5278 E   B 0.3439 N 358.5225 E   (SE edge, ~3.3 sigma)
+  C 0.1045 N 358.4586 E   D 0.1205 N 358.4937 E   (~10 km S of the ellipse
+    centre, far outside 3 sigma: no longer candidates)
+A and B were registered into four +X morning images (pyramid NCC, scripts/
+preg.py; direct and chained via M1521794428LC agree within a few px):
+M1350627996LC (74 deg), M1521794428LC (44), M1376461005LC (31),
+M1463249421RC (26). Both are real, persistent objects: bright blob with a
+short west shadow at 74 deg, distinct bright spot at 26-44 deg.
+Comparison with Surveyor 6 in the same three high-sun images
+(scripts/abs6_bright.py; figure out/soft/s6_A_B_allframes.png):
+  peak brightness / local mean   44 deg   31 deg   26 deg
+  Surveyor 6                      1.15     1.12     1.08
+  A                               1.34     1.33     1.23
+  B                               1.34     1.30     1.21
+A and B carry about twice Surveyor 6's brightness excess in every image, and
+spots at least as bright occur at 90-270 per km2 nearby: ordinary bright
+boulders, larger than a Surveyor. An intact Surveyor 4 would look like S6.
+Caution for the method: the 81 deg image M131657295RC contains many
+S6-identical signatures (bright core + thin ~18 m shadow, z >= 10) that are
+not landers; the best of them (z 12.9, true position ~0.255 N) was first
+mistaken for S6 until its surroundings were compared. The 0.5 m low-sun
+detector cannot tell a lander from a slender boulder by itself; the
+high-sun brightness comparison with S6 in the same image can.
+
+INTACT-LANDER RE-RUN WITH CORRECTED GEOMETRY (session 5)
+Line ranges recomputed with the fixed geometry for the padded union ellipse
+(scripts/soft_fetch2.py; strips data/nac_soft/*_ell2): M131657295RC lines
+22150-40150, M132841231LC 10300-34350, M132841231RC 10300-32600.
+Same detector and calibration as session 3 (soft_scan.py, soft_measure.py,
+soft_review2.py run with TAG=ell2; isolated real-S6 injections). Shortlist
+rule: 81 deg FA 10/km2 plus the height cut (5th percentile of injected
+copies); 86 deg FA 2/km2, no height cut, dark ground masked.
+  image          sun  scanned   usable  recovery  shortlist
+  M131657295RC   81   20.0 km2  100%    0.86      33
+  M132841231LC   86   30.4 km2   37%    0.97      20
+  M132841231RC   86   28.1 km2   58%    1.00      30
+Coverage (scripts/soft_pdet3.py; 0.002 deg cells, per-cell usable mask x
+recovery, combined over the three images):
+                                  S6-tied ellipse   raw TR ellipse
+  3-sigma ellipse covered              49%               60%
+  probability-weighted                 48%               68%
+  P(shortlisted), uniform              0.24              0.32
+  P(shortlisted), prob-weighted        0.19              0.30
+These replace the session 4 figures (0.13-0.19). The western part of the
+ellipse, including the S6-tied centre (358.35 E), is mostly outside these
+frames or in 86 deg ground too dark to use.
+
+Shortlist review (out/soft/rev2_ell2_*.png): most hits are boulders (blunt
+or wide shadows), boulder clusters, crater shadows or noise.
+81 deg lander-like hits (corrected positions):
+  #0  0.4136 N 358.5537 E      #1  0.6041 N 358.4971 E (north edge)
+  #2  0.3936 N 358.5395 E      #5 (= #30) 0.3389 N 358.5277 E
+  #14 0.4065 N 358.5134 E      plus A (#15) and B (#10) from session 4.
+86 deg: no convincing lander. Three weak lander-like hits: LC#5 (measured
+height 1.5 m, too short), RC#4 (outside 3 sigma), RC#16 (near the 3-sigma
+edge). Not checked at high sun: the 86 deg evening images do not register to
+the morning high-sun images (opposite lighting).
+
+High-sun check of the 81 deg hits (scripts/hit_bright.py, hit_zoom.py,
+hit_dark.py, hit2_check.py; out/soft/hits_ell2_bright.png, hits_ell2_zoom.png,
+hit2_check.png). Hits registered into M1521794428LC (44 deg, 0.74 m),
+M1376461005LC (31 deg, 0.71 m) and M1463249421RC (26 deg, 0.78 m), all
+morning +X like the S6 views they are compared with:
+  peak brightness / local median within 10 m   44     31     26
+  Surveyor 6                                  1.19   1.14   1.09
+  #0                                          1.53   1.47
+  #5                                          1.56   1.56
+  #2                                          1.15   1.14   1.11
+  #14                                         1.08   1.07   1.06
+  #1                                          1.09
+  A (session 4 boulder, same measure)         1.32   1.31   1.22
+New and stronger test: the darkest compact spot. At 26-44 deg sun Surveyor 6
+is a compact dark blob ~3-4 m across (its shadow) and nearly the darkest spot
+in its square kilometre:
+  darkest 3x3 mean / local median within 8 m (spots per km2 at least as dark)
+                 44 deg         31 deg         26 deg
+  Surveyor 6     0.62 (2)       0.70 (1)       0.74 (1)
+  #2             0.92 (770)     0.96 (650)     0.97 (190)
+  #14            0.94 (1300)    0.96 (700)     0.98 (200)
+  #1             0.93 (1240)
+  A              0.89 (620)     0.95 (920)     0.96 (390)
+The brightness ratio only rejects bright boulders; this test can exclude. An
+intact Surveyor 4 under the same sun should be a dark outlier like S6, and
+none of the hits is. Verdicts: #0 and #5 bright boulders; #2 a small bright
+boulder with a short west shadow next to a pair of others (the same pattern
+at 81, 74, 44, 31 and 26 deg); #14 a tiny boulder; #1 nothing at 44 deg.
+None is a lander candidate.
+Registration caution: the direct 81 -> 44 deg match for #2 (NCC 0.10) was
+~20 m off and landed on a small crater ring. Chaining through the 74 deg
+morning image M1350627996LC (81 -> 74 same sun side, then 74 -> 44 -> 31/26
+at NCC 0.56-0.83) finds the true spot: the 81 -> 74 offsets of #2 and #14
+agree within 10 m, and #14's chained position equals its earlier one.
+Low-NCC cross-sun matches need a same-sun chain or a neighbour check. #1 was
+matched directly from a geometric start (no 74 deg chain), so it is the
+weakest of the five checks.
+Bottom line: where the 0.5 m low-sun pixels are usable (49-60% of the
+ellipse), no intact Surveyor-like object was found. With P(shortlisted)
+0.19-0.32 this lowers the intact-landing hypothesis somewhat but does not
+rule it out. Open: the three weak 86 deg hits.
+
+MID-SUN DARK-SPOT SEARCH (session 6)
+Idea (from session 5): at 26-44 deg sun Surveyor 6 is a compact dark blob,
+3-4 m across, nearly the darkest compact spot in its square kilometre, while
+natural shadows shrink. Measure (scripts/darklib.py): ratio of a 2 m box mean
+to the 40 m local median (v), plus annulus median (6-14 m), dark area,
+brightest 2 m box within 6 m (br) and texture (std of ratio 6-20 m, tex).
+The last two reject boulders (bright lit face) and boulder fields (rough).
+Surveyor 6 found in five mid-sun images (positions in DATA-HANDLING NOTES):
+  image (sun)                 v      area m2  br     tex
+  M1521794428LC (44 AM 0.74)  0.61   7.2      1.15   0.039
+  M1376461005LC (31 AM 0.71)  0.69   7.0      1.12   0.028
+  M1463249421RC (26 AM 0.78)  0.74   8.5      1.08   0.021
+  M190608838LC  (44 AM 0.93)  0.68   6.0      1.17   0.038
+  M152885739LC  (33 PM 0.47)  0.69   6.2      1.14   0.035
+At 33 deg evening (new image of S6, registered from LROC's S6 image at NCC
+0.61 vs 0.33 runner-up) S6 is a thin east-west shadow streak with faint
+bright points on the sun side (out/soft/s6_33pm_zoom.png).
+Calibration (scripts/darkinj.py): the real S6 chip from the same or a
+same-lighting image is inserted at 300 random spots in the ellipse of each
+strip; thresholds = 98th percentile of the inserted copies' v (+0.05 margin
+for S4/S6 differences), br and tex; ann >= 0.92; area <= 30 m2. Recovery of
+inserted copies 0.95-0.97 in every image. False-alarm density at that rule
+(spots per km2): 31 deg 0.05-1.1, 26 deg 0.35, 44 deg 1.4-4.4, 35 deg PM
+0.6-1.7, 33 deg PM 7-84 (6.6 without the margin), 2012 44 deg 0.93 m ~25.
+Cross-checks (scripts/crosscheck.py): each candidate is located in every
+other same-sun image (NCC of a +-100 m 1 m/px template; median NCC 0.7-0.8
+morning-morning and evening-evening) and must also pass there.
+Results:
+- Morning, 31/26 deg (8 candidates, out/soft/darkrev_31_26.png): 5 small
+  craters (dark east half, lit west wall), 2 boulders (bright sun-side face),
+  1 north-south streak (0.566 N 358.462 E) that is a ~1.5 m boulder at 44 deg.
+- Morning, 44 deg (123 candidates): 101 registered into 31/26 deg; only 5 pass
+  there, all craters or that boulder (out/soft/darkzoom_joint.png). 22 not
+  covered by 31/26 deg: 14 craters, 7 in blocky boulder fields, 1 (#78) fails
+  at 31 deg after registration (v 0.83, S6 0.69).
+- Evening, 33 deg (532 candidates, no margin) and 35 deg (66): 318 + 22
+  registered into the other evening image (after a 340 m east-west geometry
+  offset between them); about 10 objects pass in both, all craters
+  (out/soft/darkzoom_evening.png). 258 seen in one evening image only, all
+  reviewed (out/soft/darkrev_ev_0..4.png): craters, boulder fields, and ~20
+  isolated small raised objects. The darkest/largest of these (#0 0.2457 N
+  358.2693 E, #3 0.3122 N 358.2701 E, #187 0.5865 N 358.3679 E) have strongly
+  lit sun-side faces (1.18-1.23 vs S6 1.04): boulders by that measure. Five
+  faint-faced ones are smaller and paler than S6. In the 2012 morning image
+  #11, #132, #200 have no S6-like spot within 80 m; #105, #147, #187 are
+  inconclusive; the far-west boulder field (0.25-0.38 N, 358.27-358.28 E) is
+  outside it. This far-west strip (5% of the ellipse, 1-4% of probability)
+  rests on one image plus visual judgement.
+Coverage and P(detect) (scripts/darkcov2.py; cells 0.002 deg; independent
+looks combined as 1 - prod(1 - P)):
+                                      S6-tied ellipse    raw TR ellipse
+  covered (any method)                 84% (96% wtd)      92% (99% wtd)
+  P low-sun only (session 5)           0.24 / 0.19        0.32 / 0.30
+  + morning mid-sun                    0.43 / 0.38        0.55 / 0.59
+  + evening, two-image verdicts only   0.76 / 0.88        0.85 / 0.94
+  + evening single-image review        0.81 / 0.92        0.89 / 0.96
+  (uniform / probability-weighted)
+Bottom line: no intact Surveyor-like object anywhere in the searched 84-92%
+of the soft-landing ellipse. If Surveyor 4 had landed intact and upright
+inside the 3-sigma ellipse, this search would very probably have found it.
+Caveats: (1) assumes S4 looks like S6 (upright, intact; a tipped or broken
+lander would not); (2) recoveries come from inserted S6 copies, which cannot
+fully stand in for a different lander orientation (the +0.05 margin is a
+guess); (3) the 1967 ellipse and the S6 frame tie are taken as given;
+(4) the far-west strip and the three weak 86 deg hits remain single-look.
+[Session 7: the far-west strip's flagged objects now have a second look;
+see FAR-WEST SECOND LOOK. The 86 deg hits are still single-look.]
+Unused images: M175286850LC/RC (0.41 m in the index, really ~0.28 m across x
+0.58 m along-track; scans done with the wrong pixel shape, so ignored; adds
+only redundancy), M119862875LC/RC (54 deg PM, too noisy: >1000 spots/km2).
+New geometry problems found (fitted with scripts/fitscale.py; corrections in
+scripts/xlib.py SCALE): M175286850 pixels ~0.28 x 0.58 m (index says 0.41);
+M190608838 line scale from the footprint is ~20% too small (true ~1.0 x
+0.96 m). Evening (33 deg, -X 2010) vs evening (35 deg, 2020) offset ~340 m E-W;
+33 deg evening vs 31 deg morning ~100 m S, ~270 m W (lighting-independent
+match on contrast magnitude works at 0.5-0.7 m, too weak at 0.93 m).
+
+FAR-WEST SECOND LOOK (session 7)
+Target: the 15 single-image evening objects from session 6 (list in
+out/soft/dark_evening_single.json: #0, 3, 11, 15, 16, 40, 52, 61, 71, 105,
+132, 133, 147, 187, 200), mostly in the far-west strip (358.25-358.37 E).
+(a) 52 deg morning, M1363543947RC (scripts/farwest_check.py; out/soft/
+  farwest_52_0/1.png, farwest_52.json). Pixel scale refitted with
+  fitscale.py: ~0.89 x 1.30 m (xlib SCALE 0.93, 1.31). Calibrated by
+  inserting the 2012 44 deg S6 chip (M190608838LC), resampled to 1.31 m
+  along-track, at 300 spots: v <= 0.892, br <= 1.383, tex <= 0.104, recovery
+  0.95. But the image has 268 S6-like spots per km2 (~3 inside any 60 m
+  radius), so "nothing S6-like nearby" carries little weight. Cross-sun
+  registration (contrast-magnitude NCC from the chained offset evening ->
+  2012 -> 52 deg, about -167, -265 m) is mostly ambiguous (best/second NCC
+  < 1.3). At the matched spot 13 of 15 show no S6-like dark spot; #147
+  passes; #187 ambiguous.
+  M1508927725LC (58 deg AM, SCALE 1.0, 1.35): the S6 "match" there
+  (oriented 1949/1288) shows no dark spot (v 0.95). Probably a wrong match,
+  so it was not used, and S6's look above 44 deg sun is still unmeasured.
+(b) 54 deg evening, M119862875LC/RC, 0.48 m (scripts/farwest_54pm.py;
+  out/soft/farwest_54pm_0/1.png, farwest_54pm.json). Same sun side as the
+  33 deg image, so ordinary NCC registration works. Offset from the index
+  geometry about (+5, -410) m (down, right), the same for all candidates
+  except a ~0.7% along-track scale drift (row offset -6 m at 0.31 N to
+  +38 m at 0.52 N). NCC 0.26-0.64, and the 150 m surroundings match by eye
+  for all 15. This image was dropped from the session 6 automatic search
+  (>1000 spots/km2), but for named objects it is the sharpest view. Not
+  calibrated: there is no S6 image at 54 deg.
+Verdicts:
+- Boulders: #0, #3, #11, #16, #40, #52, #61, #133. Each is a raised object
+  with a bright west face and a crisp east shadow at 54 deg. Lit-face br is
+  1.28-1.60, against S6's 1.14-1.17 at 33-44 deg. #15 is a cluster of
+  boulders; #105 is a small boulder in a ~15 m halo.
+- #187 (0.5865 N 358.3679 E; at 3-4 m the closest in size to S6): same shape
+  at 33 and 54 deg evening. In the 52 deg morning image it was placed using
+  its neighbours (out/soft/farwest_187_grid.png): a large boulder sits
+  30-39 m east and 9-10 m south of it in all three images. That puts it
+  12 m from the NCC match, where it is a black/white pair with a very bright
+  sunward face: v 0.32, br 1.77, against the 1.38 threshold. S6 at 44 deg
+  morning has no bright face (br 1.15-1.17). Verdict: boulder.
+  It could not be registered in M1521794428RC (44 deg AM): it sits 86 m
+  from the strip edge and the cross-sun match failed
+  (scripts/farwest_44am.py).
+- #132: small crater (dark west crescent, lit east rim).
+- #71, #200: small raised objects, ~2 m, faint lit faces (br 1.10-1.17 at
+  54 deg). Smaller than S6. No S6-like spot at their 52 deg match, but that
+  registration is ambiguous (NCC 0.31 and 0.21). #200 is outside
+  M1521794428RC.
+- #147 (0.5229 N 358.2919 E): a soft dark patch ~5 m across, 40-45 m east
+  of a fresh blocky ~20 m crater. It is dark in morning (52 deg) and evening
+  (33, 54 deg) light, with no lit face, no crisp shadow and no crater
+  shading, even at 0.48 m where the boulders nearby look crisp. Not an
+  upright lander. An albedo patch of unknown origin. There is no pre-crash
+  high-res image of this spot, so it cannot be tested as a crash mark, and
+  the density of similar patches has not been measured. Not a candidate.
+Bottom line: nothing flagged in the far-west strip of the 33 deg evening
+image looks like an intact Surveyor 6 in a second, sharper view. This
+supports the "single-image review" row of the session 6 table for the
+flagged objects. It is not a second calibrated search: no new candidates
+were sought in the 54 deg image. So the P(detect) numbers stay as given.
+Weakest remaining points: #71 and #200 (small, no clean morning view).
+
+BALLISTIC-POINT CLOSE LOOK (session 8, crash hypothesis)
+Area: 2 km radius around the S6-tied ballistic estimate 0.454 N 358.53 E
+(roughly the central ~50% of the 3-sigma probability if the tie is right).
+Expected mark (rough estimate): scaling from the Ranger 7 crater (366 kg,
+2.6 km/s, ~13 m), a ~300 kg spacecraft at ~390 m/s gives a crater of about
+3-6 m, perhaps with a disturbed halo. Stooke (Planetary Society, Sep 2015)
+found candidate Surveyor 5/6 retro-rocket impacts as dark disturbed
+surface, best seen at high sun.
+Method (scripts/ball_grid.py, ball_reg.py, ball_dark.py, ball_mont.py):
+- 26/31 deg AM, 35 deg PM, 44 deg AM (2 images) and 74 deg AM LROC strips
+  resampled to one 1 m grid and aligned to M1463249421RC by tile NCC plus
+  an affine (median residual 1-2 m; affines in out/ball/affines.json).
+  Surveyor 6 shows as the same dark dot in all four high-sun images.
+- Albedo search: a patch must be anomalous in both the morning mean and
+  the evening image, with a penalty for morning/evening differences.
+  DARK patches: dominated by the shaded interiors of 10-30 m natural
+  craters (out/ball/mont_dark_*.png); darkness alone cannot separate
+  impact disturbance from small craters at these sun angles. BRIGHT
+  halos: fresh craters (mont_bright_halo.png). S6's blast zone is not
+  picked up, so subtle lander-made albedo changes are below this
+  measure.
+Pre-crash check (scripts/ball_lo2.py, ball_lo3.py): Lunar Orbiter b4 frames
+must be MIRRORED (left-right) before feature matching. Then 2121_H2 (241
+matches) and 2121_H3 (330) register via the 74 deg image and cover only
+the eastern ~1/3 of the circle; 2113_H1 failed; LO5 5114_H3 (Aug 1967,
+2.3 m) covers it all. The session 1 NAC M1537000357 does not overlap the
+circle (no match at any scale/orientation), consistent with the known
+gap; its footprint geometry (scripts/geo.py) is unreliable there.
+Results (out/ball/lo_bright.png, lo_bright_compact.png):
+- 4 bright rayed/halo craters are present in the 1966 frames, so natural,
+  including the most strongly rayed one (0.4432 N 358.554 E, 796 m).
+- ~10 more 8-15 m bright-halo craters (two at 210 and 272 m) exist in Aug
+  1967 but lie outside 1966 coverage. Undatable, and larger than the
+  expected crash crater.
+- 7 small (3-6 m) fresh bright-halo craters 220-940 m from the estimate,
+  undatable (no 1966 coverage; too small for LO5):
+  out/ball/shortlist_small_fresh.json (c13 0.4609 N 358.5275 E 221 m;
+  c12 0.4638/358.5274; c0 0.4641/358.5328; c4 0.4646/358.5212;
+  c3 0.4714/358.5316; c2 0.4690/358.5455; c9 0.4728/358.5055).
+  Coordinates are in the M1463249421RC index frame. In it S6 falls at
+  ~0.4716 N 358.5744 E, versus LROC's published 0.4742 N 358.5725 E, so add
+  ~+0.0026 deg lat and -0.0019 deg lon to compare with LROC positions.
+  Only c9 is in the 0.28 m image M175286850 (out/ball/hires_small.png): an
+  ordinary blocky fresh ~5 m crater, nothing artificial-looking.
+- Boulder clusters account for the other compact bright hits.
+Bottom line: no feature within 2 km of the ballistic estimate can be tied
+to 1967. If the impact is there, it is most likely one of a handful of
+small fresh craters that look like natural ones and cannot be dated with
+public data. Telling them apart would need a new very-high-resolution
+(<= 0.3 m), high-sun LROC image of the shortlisted craters to look for
+spacecraft debris (as with Stooke's retro-rocket candidates). Not a
+candidate result; nothing to report.
+
+DATA-HANDLING NOTES
+- LOIRP M frames are vertically flipped relative to H frames. Matching needs
+  a flipud.
+- LOIRP H frames do not all share one width: 2113_H1 is 20676 samples, not
+  20706. The session 1 b4 array for 2113_H1 was sheared by this and never
+  registered; fixed in session 2 (lo_io reads dims from the label).
+- LROC NAC CDRs (both L and R) need a left-right flip to put east at +x.
+  Lf_b2 = fliplr(LC) binned 2; full-res sample = 5064 - 2*x, line = 2*y.
+- 13 GB of downloaded data in data/ (all re-downloadable; most of the
+  growth since session 3 is data/nac_soft) and 0.9 GB of intermediates in out/.
+- Surveyor 6 in the session 6 images: M152885739LC strip s6w (raw lines
+  19650-23650) row 1976 sample 2910; M190608838LC ell2 row 9067 sample 1269;
+  M1521794428LC ell2 6474/1447; M1376461005LC ell2 6589/1385; M1463249421RC
+  ell2 6302/1433.
+- Surveyor 6 located: M117501284LC raw line 31112, sample 347 (matched to
+  LROC's published crop); M1354147470RC raw line 28326, sample 1085;
+  M131657295LC raw line 32159, sample 3463 (s6m strip); M1521794428LC strip
+  ab6 row 992 sample 1447; M1376461005LC ab6 1183/1385; M1463249421RC ab6
+  1050/1433; M1456219989RC ab6 5802/2954.
+- NAC CDR raw images always have the sun on the left (SUB_SOLAR_AZIMUTH ~180),
+  so shadows run toward +sample. +X frames: morning (NORTH_AZIMUTH ~270) are
+  north-up east-left (fliplr to orient); evening (~90) are north-down (flipud).
+  -X frames: the line direction is the opposite (morning north-down east-left,
+  evening north-up east-right); see GEOMETRY FIX.
+- pds.lroc.im-ldi.com has an expired TLS certificate; use the PDS mirror
+  pds.mcp.nasa.gov/data/store/img/lunar_reconnaissance_orbiter/pds4/lroc/
+  lro-l-lroc-3-cdr/, which supports byte-range requests.
+
+NEXT STEPS (in order)
+1. [Done in session 7; see FAR-WEST SECOND LOOK.] Optional remainder: a
+   clean morning look at #71 and #200 (M1333004967RC 42 deg AM, S6 in its
+   LC, or M1169537207RC 65 deg AM). Fit the pixel scale first.
+2. Test the three weak 86 deg hits (LC#5, RC#4, RC#16) with the dark-spot
+   measure in the morning mid-sun images that cover them.
+3. Rescan M175286850 with its true pixel shape (0.28 x 0.58 m) for extra
+   redundancy in the north-east.
+4. [Session 8 did a 2 km close look at the ballistic point; see
+   BALLISTIC-POINT CLOSE LOOK. Remaining: check the 7 shortlisted small
+   craters in any LROC image <= 0.3 m that covers them (none found among
+   downloaded strips), and extend the dating to the wider ellipse.]
+   With the intact-lander hypothesis now unlikely, the crash hypothesis is
+   the main one: medium-res sensitivity test (inject into LO5 5114_H3) to say
+   what the 61% medium-res null result excludes, and consider a mid-sun
+   change search for impact-ejecta albedo (LO vs NAC) in the west.
+5. Consider Surveyor 6's jettisoned retro-motor impact as a confounder near
+   the ballistic estimate (Stooke 2015 found other Surveyor retro cases).

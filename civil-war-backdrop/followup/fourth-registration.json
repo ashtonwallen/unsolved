@@ -1,0 +1,66 @@
+{
+  "scale": 1.1673946445439813,
+  "rotation_degrees": 0.7625143036067423,
+  "detail_checks": {
+    "flag": {
+      "predicted_center": [
+        548.5,
+        331.0
+      ],
+      "measured_center": [
+        548.5,
+        331.0
+      ],
+      "residual_pixels": 0.0,
+      "fit_anchor": true
+    },
+    "tree": {
+      "predicted_center": [
+        504.26156483995874,
+        409.21734030639504
+      ],
+      "measured_center": [
+        505.5,
+        411.0
+      ],
+      "residual_pixels": 2.1706213923275848,
+      "fit_anchor": false
+    },
+    "crossed support": {
+      "predicted_center": [
+        546.3426559606503,
+        580.8158665212522
+      ],
+      "measured_center": [
+        549.0,
+        583.5
+      ],
+      "residual_pixels": 3.7770424772832443,
+      "fit_anchor": false
+    },
+    "tent folds": {
+      "predicted_center": [
+        614.0000000000001,
+        629.0
+      ],
+      "measured_center": [
+        614.0,
+        629.0
+      ],
+      "residual_pixels": 1.1368683772161603e-13,
+      "fit_anchor": true
+    },
+    "pail": {
+      "predicted_center": [
+        548.2521226604988,
+        700.5098282840852
+      ],
+      "measured_center": [
+        551.5,
+        703.5
+      ],
+      "residual_pixels": 4.4147292219458185,
+      "fit_anchor": false
+    }
+  }
+}

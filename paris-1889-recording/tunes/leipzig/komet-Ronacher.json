@@ -1,0 +1,726 @@
+{
+  "data": [
+    {
+      "id": 297,
+      "title": "Der Komet 0297",
+      "date": "1890-11-29",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/297/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/297/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/297/pages/2",
+          "snippet": "… Berlin,\nwelche in der Behrenstraße ein Etablissement unter\nLeitung des Herrn Anton Ronacher errichten will,\nist nunmehr in das Handelsregister eingetragen\nworden. Den Vorstand bilden …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "title": "Der Komet 0292",
+      "date": "1890-10-25",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/292/15",
+      "matching_pages": [
+        15
+      ],
+      "hits": [
+        {
+          "page": 15,
+          "url": "https://komet-archiv.de/archive/292/15",
+          "api_url": "https://komet-archiv.de/api/v1/issues/292/pages/15",
+          "snippet": "… der Behrenstraße das neue große Ver-\ngnügungs- Etablissement errichtet werden, dessen\nLeitung Herr Ronacher aus Wien übernimmt.\nBaurath Fellner, der die Pläne für das neue\nEtablissement …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "title": "Der Komet 0285",
+      "date": "1890-09-06",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/285/1",
+      "matching_pages": [
+        1
+      ],
+      "hits": [
+        {
+          "page": 1,
+          "url": "https://komet-archiv.de/archive/285/1",
+          "api_url": "https://komet-archiv.de/api/v1/issues/285/pages/1",
+          "snippet": "… Leonhardplages aufgehalten und\nverschiedene Taubenschläge und Vorrathskammern\nunsicher gemacht hatte, einzufangen.\nHerr Ronacher aus Wien soll mit dem\nLinden-Bauverein in Berlin in Unterhandlung\nzu …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "title": "Der Komet 0267",
+      "date": "1890-05-03",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/267/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/267/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/267/pages/8",
+          "snippet": "… i. V.\nSollan arouſſelbeſter,\nCarouffelbefizer, \nRudolstadt.\nfeinen 10 Colossal-Doggen in Wien, Ronacher.\nCarl Wallenda, Specialitäten-Theater, Darmstadt.\nSugo Wagner ner\nPhotograph, ständ. Abr.: Dresden …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "title": "Der Komet 0266",
+      "date": "1890-04-26",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/266/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/266/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/266/pages/8",
+          "snippet": "… Carouffelbefizer, Rudolstadt.\nJ. A. Wallenda mit seinen 10 Coloffal-Doggen in Wien, Ronacher.\nGarl\nSpecialitäten-Theater, Darmstadt.\nPhotograph, ständ. Adr.: Dresden, Gerichtsstr. 20. 1 Tr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "title": "Der Komet 0265",
+      "date": "1890-04-19",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/265/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/265/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/265/pages/8",
+          "snippet": "… Gustav Boigtländer,\nJ. A. Wallenda mit seinen 10 Coloffal-Doggen in Wien, Ronacher.\nCarl Wallenba, Spe\nSpecialitäten-Theater, Hanau.\nHugo Wagner, Photograph, ſtänd. Adr.: Dresden …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 264,
+      "title": "Der Komet 0264",
+      "date": "1890-04-12",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/264/2",
+      "matching_pages": [
+        2,
+        8
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/264/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/264/pages/2",
+          "snippet": "… Fünf-\nhauser Geschäftsleute Vortheile mit sich bringen\nBerlin. Ueber das Unternehmen, welches\nHerr Ronacher aus Wien im Königsbau\" plant,\nmacht die Wiener Alte Presse\" nähere Angaben …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/264/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/264/pages/8",
+          "snippet": "… Rudolstadt.\nGustav\nWagnergner\nHugo\nGottlieb\nmit seinen 10 Colossal-Doggen in Wien, Nonacher.\nSpecialitäten-Theater, Gießen.\nCarl Bar, Bhotograph, ständ. Abr.: Dresden, Gerichtsstr. 20. 1 …",
+          "match_type": "approximate"
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "title": "Der Komet 0262",
+      "date": "1890-03-29",
+      "year": 1890,
+      "page_count": 18,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/262/2",
+      "matching_pages": [
+        2,
+        8
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/262/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/262/pages/2",
+          "snippet": "… schon vor Jahren\nDie Wiener Behörden haben erklärt, den\nvon der Aktiengesellschaft Ronacher limited\"\nDirector ernannten Herrn Adacker als Director\nnicht bestätigen zu können, und …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/262/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/262/pages/8",
+          "snippet": "… Rudolstadt.\nGustav\nJ. A. Wallenda mit seinen 10 Colossal-Doggen in Wien, Nonacher.\nCarl Wallenda und Miß Ella, 12 bresiirte Wölfe, \nMainz.\nHugo Wagner, Photograph …",
+          "match_type": "approximate"
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "title": "Der Komet 0261",
+      "date": "1890-03-22",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/261/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/261/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/261/pages/8",
+          "snippet": "… Carouffelbefizer\n, Rudolstadt.\nJ. A. Wallenda mit seinen 10 Colossal Doggen in Wien, Ronacher.\nCarl Wallenda und Miß Ella, 12 bresfirte Wölfe, \nMainz.\nHugo Wagner, Photograph …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "title": "Der Komet 0260",
+      "date": "1890-03-15",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/260/2",
+      "matching_pages": [
+        2,
+        8
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/260/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/260/pages/2",
+          "snippet": "… man uns dafür nur dankbar sein wird.\nZum neuen Director des Etablissements\nRonacher in Wien ist vom Verwaltungsrathe in\nLondon Herr Adacker, ein Deutsch-Amerikaner …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/260/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/260/pages/8",
+          "snippet": "… Carouſſelbefizer, Rubolstadt.\nJ. A. Wallenda mit seinen 10 Coloffal-Doggen in Wien, Ronacher.\nCarl Wallenda und Miß Ella, 12 brejfirte Wölfe, Mainz.\nHugo Wagner, Photograph …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "title": "Der Komet 0259",
+      "date": "1890-03-08",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/259/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/259/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/259/pages/8",
+          "snippet": "… Rudolstadt.\nA. Wallenda\nfeinen\nmit\nGustav\nJ.\n10 Coloffal-Doggen in Wien, Ronacher.\nCarl Wallenda und Miß Ella, 12 brefiirte Wölfe, Mainz.\nPhotograph, ständ. Adr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "title": "Der Komet 0258",
+      "date": "1890-03-01",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/258/1",
+      "matching_pages": [
+        1,
+        8
+      ],
+      "hits": [
+        {
+          "page": 1,
+          "url": "https://komet-archiv.de/archive/258/1",
+          "api_url": "https://komet-archiv.de/api/v1/issues/258/pages/1",
+          "snippet": "… Gange.\nDer General Secretär der englischen Ge-\nsellschaft, die gegenwärtig Eigenthümerin des Eta-\nblissements Ronacher in Wien ist, hat dem ge=\nsammten Beamtenpersonal des Etablissements,\nmit Ausnahme …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/258/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/258/pages/8",
+          "snippet": "… Gustav Boigtländer,\n3. A. Wallenda mit seinen 10 Colossal-Doggen in Wien, Ronacher.\nCarl Wallenba und Miß Ella, 12 dresiirte Wölfe, Stoftheim b. Mainz.\nSugo …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 256,
+      "title": "Der Komet 0256",
+      "date": "1890-02-15",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/256/1",
+      "matching_pages": [
+        1,
+        6
+      ],
+      "hits": [
+        {
+          "page": 1,
+          "url": "https://komet-archiv.de/archive/256/1",
+          "api_url": "https://komet-archiv.de/api/v1/issues/256/pages/1",
+          "snippet": "… ungemein imponiert habe, völlig überzusiedeln\nund sich um den Directionsposten im Etablissement\nRonacher zu bewerben, ja es heißt, daß er bereits\nauf der engeren Wahl …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 6,
+          "url": "https://komet-archiv.de/archive/256/6",
+          "api_url": "https://komet-archiv.de/api/v1/issues/256/pages/6",
+          "snippet": "… Carouffelbesitzer, Rudolstadt.\nJ. A. Wallenda mit seinen 10 Colossal-Doggen in Wien, Ronacher.\nCarl Wallenda und Miz Ella, 12 brejiirte Wölfe, Kostheim b. Mainz.\nHugo …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "title": "Der Komet 0255",
+      "date": "1890-02-08",
+      "year": 1890,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/255/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/255/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/255/pages/2",
+          "snippet": "… daß der Familienwagen in\nFolge des herrschenden Sturmes umgeworfen\nwurde.\nHerr Anton Ronacher, Director des be-\nkannten Etablissements in Wien, hat seine Stelle\nniedergelegt und gedenkt …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "title": "Der Komet 0257",
+      "date": "1890-02-01",
+      "year": 1890,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/257/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/257/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/257/pages/8",
+          "snippet": "… Voigtländer, Carouſſelbefizer, Rudolstadt.\nA. Wallenda mit seinen 10 Colossal Doggen in Wien, Ronacher.\nCarl Wallenda und Miß Ella, 12 dreifirte Wölfe, Stoftheim b. Mainz.\nPhotograph …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "title": "Der Komet 0248",
+      "date": "1889-12-21",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/248/2",
+      "matching_pages": [
+        2,
+        7
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/248/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/248/pages/2",
+          "snippet": "… Jahren Herr Carl\nZiehrer, Vater des Capellmeisters C. M. Ziehrer vom\nEtablissement Ronacher.\nBriefkasten der Redaction.\nWir machen wiederholt darauf aufmerksam,\ndaß alle Anfragen um …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 7,
+          "url": "https://komet-archiv.de/archive/248/7",
+          "api_url": "https://komet-archiv.de/api/v1/issues/248/pages/7",
+          "snippet": "… Die sonderbarsten Anerbietungen sind\nvielleicht aus Wien nach Zanzibar abgegangen.\nDas Etablissement Ronacher bietet dem ehrlichen\nFinder Livingstone's, Emin Pascha's und einiger\nschwarzer …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "title": "Der Komet 0247",
+      "date": "1889-12-14",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/247/3",
+      "matching_pages": [
+        3,
+        6
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/247/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/247/pages/3",
+          "snippet": "… Whit- franzöſiſchen Volkssänger Herrn Paulus für die\naus seinen Productionen im Etablissement Ro-\nnacher bezogenen Honorare eine Steuer von 200\nGulden vorgeschrieben. Herr Paulus hat gegen …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 6,
+          "url": "https://komet-archiv.de/archive/247/6",
+          "api_url": "https://komet-archiv.de/api/v1/issues/247/pages/6",
+          "snippet": "… nicht um die Lorbeeren, die er\ndurch seine denkwürdige Rede geerntet.\nVermischtes.\nRonacher's Etablissement in Wien war\nam Abend des 3. d. Mts. bis …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "title": "Der Komet 0246",
+      "date": "1889-12-07",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/246/3",
+      "matching_pages": [
+        3
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/246/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/246/pages/3",
+          "snippet": "… der Productionen im Eta-\nhöchste Ansehen genoß, Verdacht zu schöpfen, wenn\nblissement Ronacher zu Bien passirte es dem\nder öffentliche Leichenschauer nicht plötzlich den\nJongleur …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "title": "Der Komet 0235",
+      "date": "1889-09-21",
+      "year": 1889,
+      "page_count": 14,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/235/3",
+      "matching_pages": [
+        3
+      ],
+      "hits": [
+        {
+          "page": 3,
+          "url": "https://komet-archiv.de/archive/235/3",
+          "api_url": "https://komet-archiv.de/api/v1/issues/235/pages/3",
+          "snippet": "… Etablissement\ndie Marken \nzu 3 Pf. in braun, zu 5 Pf. in Ronacher geboten werden, also in denselben\nIn Sorau (Nieder-Lausiß) waren an- grün …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "title": "Der Komet 0223",
+      "date": "1889-06-29",
+      "year": 1889,
+      "page_count": 20,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/223/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/223/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/223/pages/2",
+          "snippet": "… G. D. in N. Da hätten wir viel zu thun,\nDas Etablissement Ronacher in Wien dies bei mir geschehen. Vorgestern wurde ich wenn wir jeden …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "title": "Der Komet 0219",
+      "date": "1889-06-01",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/219/4",
+      "matching_pages": [
+        4
+      ],
+      "hits": [
+        {
+          "page": 4,
+          "url": "https://komet-archiv.de/archive/219/4",
+          "api_url": "https://komet-archiv.de/api/v1/issues/219/pages/4",
+          "snippet": "… Ehrhardt, Naubthier-Theater.\nAndern ausübe.\nVor längerer Zeit ereignete sich im\nEtablissement Ronacher zu Wien ein Unfall,\nder leicht schwere Folgen hätte nach sich ziehen …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "title": "Der Komet 0216",
+      "date": "1889-05-11",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/216/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/216/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/216/pages/2",
+          "snippet": "… Nachbarhause zusammen, ein Etablissement liegt und \nnach Aussage des behandelnden\nà la Ronacher errichtet, welches \nHerr Director Arztes Wochen lang zubringen wird, ehe er\nBöhrer …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "title": "Der Komet 0214",
+      "date": "1889-04-27",
+      "year": 1889,
+      "page_count": 12,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/214/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/214/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/214/pages/2",
+          "snippet": "… einen höheren Kunst-sizer auf Schadenersatz verklagen.\nDonnerstag eingeweiht wurde.\nIm Etablissement Ronacher in Wien\nverunglückte am 11. d die Bicyclistin Villion,\nindem sie beim …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "title": "Der Komet 0213",
+      "date": "1889-04-20",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/213/2",
+      "matching_pages": [
+        2
+      ],
+      "hits": [
+        {
+          "page": 2,
+          "url": "https://komet-archiv.de/archive/213/2",
+          "api_url": "https://komet-archiv.de/api/v1/issues/213/pages/2",
+          "snippet": "… aus bringen.\nbestimmter Quelle versichern, daß Herr Director\nEine beispiellose Gesundheits-Verordnung\nRonacher, welcher abermals hier weilt, sein\nEtablissement in Wien verkauft und hier alle …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "title": "Der Komet 0210",
+      "date": "1889-03-30",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/210/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/210/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/210/pages/8",
+          "snippet": "… Carouffelbefizer, Rudolstadt.\nJ. A. Wallenda, mit seinen 16 bestdressirten Hunden, Wien, Eta-\nblissement Ronacher.\nG. Wallenda, 12 dressirte Wölfe, Mainz, Gartenfeld.\nHugo Wagner, Photograph, ſtänd. Abr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "title": "Der Komet 0209",
+      "date": "1889-03-23",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/209/5",
+      "matching_pages": [
+        5,
+        8
+      ],
+      "hits": [
+        {
+          "page": 5,
+          "url": "https://komet-archiv.de/archive/209/5",
+          "api_url": "https://komet-archiv.de/api/v1/issues/209/pages/5",
+          "snippet": "… Mülhausen abgereist, als sich schon wieder eine war. Monsieur Marinelli, der bei Ronacher der Rückgratsbildung, \nmultiplicirt mit den 24\nneue Sehenswürdigkeit ankündigt, nämlich ein allabendlich …",
+          "match_type": "normalized"
+        },
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/209/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/209/pages/8",
+          "snippet": "… Carouffelbefizer, Rudolstadt.\nJ. A. Wallenda, mit seinen 16 bestdressirten Hunden, Wien, Eta-\nblissement Ronacher.\nC. Wallenda, 12 dressirte Wölfe, Mainz, Gartenfeld.\nHugo Wagner, Photograph, ständ. Abr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "title": "Der Komet 0208",
+      "date": "1889-03-05",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/208/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/208/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/208/pages/8",
+          "snippet": "… Rudolstadt.\nI.\n3. A. Wallenda, mit seinen 16 bestdressirten Hunden, Wien, Eta-\nblissement Ronacher.\nC. Wallenda, 12 dressirte Wölfe, Mainz, Gartenfeld.\nHugo Wagner, Photograph, ständ. Adr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "title": "Der Komet 0206",
+      "date": "1889-03-02",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/206/8",
+      "matching_pages": [
+        8
+      ],
+      "hits": [
+        {
+          "page": 8,
+          "url": "https://komet-archiv.de/archive/206/8",
+          "api_url": "https://komet-archiv.de/api/v1/issues/206/pages/8",
+          "snippet": "… Carouſſelbefizer, \nRudolstadt.\nJ. A. Wallenda, mit seinen 16 bestdressirten Hunden, Wien, Eta-\nblissement, Ronacher.\nC. Wallenda, 12 dressirte Wölfe, Mainz, Gartenfeld.\nHugo Wagner, Photograph, ſtänd. Abr …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "title": "Der Komet 0199",
+      "date": "1889-01-12",
+      "year": 1889,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/199/1",
+      "matching_pages": [
+        1
+      ],
+      "hits": [
+        {
+          "page": 1,
+          "url": "https://komet-archiv.de/archive/199/1",
+          "api_url": "https://komet-archiv.de/api/v1/issues/199/pages/1",
+          "snippet": "… des Steuerbehörde bedacht. So wurde beispiels-\nDas Grand Theatre in Kirkcaldy\nEtablissements Ronacher und des Pertl'schen weise dem \"dummen Aujust\" eine Steuer in\nOrpheums …",
+          "match_type": "normalized"
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "title": "Der Komet 0195",
+      "date": "1888-12-15",
+      "year": 1888,
+      "page_count": 16,
+      "score": 100,
+      "url": "https://komet-archiv.de/archive/195/15",
+      "matching_pages": [
+        15
+      ],
+      "hits": [
+        {
+          "page": 15,
+          "url": "https://komet-archiv.de/archive/195/15",
+          "api_url": "https://komet-archiv.de/api/v1/issues/195/pages/15",
+          "snippet": "… genießen, da er andere Lebens- und glitt zu Boden. Dee Königstiger stürzte\nRonacher in Wien, Concurrent des Herrn mittel nicht zu sich nehmen kann. Der …",
+          "match_type": "normalized"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "query": "Ronacher",
+    "total_issues": 41,
+    "current_page": 1,
+    "last_page": 2,
+    "per_page": 30,
+    "search_mode": "full_archive",
+    "snippet_pages_per_issue": 5,
+    "from_year": 1886,
+    "to_year": 1890,
+    "rights": {
+      "license_id": "KOMET-Archive-NC-1.0",
+      "license_url": "https://komet-archiv.de/lizenz",
+      "scope": "Only rights KOMET is entitled to grant; individual item rights are not automatically cleared.",
+      "permitted_uses": [
+        "private_noncommercial",
+        "scholarly_noncommercial"
+      ],
+      "commercial_use": "Separate permission where protected rights require it.",
+      "exceptions": "Public-domain material, statutory permissions and third-party rights remain unaffected."
+    },
+    "ocr_notice": "Automatische OCR kann Fehler enthalten. Fundstellen im Scan prüfen und die URL der jeweiligen Archivseite zitieren."
+  },
+  "links": {
+    "self": "https://komet-archiv.de/api/v1/search?q=Ronacher&from_year=1886&to_year=1890&page=1&sort=relevance&per_page=30",
+    "next": "https://komet-archiv.de/api/v1/search?q=Ronacher&from_year=1886&to_year=1890&page=2&sort=relevance&per_page=30",
+    "previous": null
+  }
+}

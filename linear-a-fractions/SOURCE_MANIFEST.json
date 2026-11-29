@@ -1,0 +1,54 @@
+{
+  "captured_date": "2026-11-08",
+  "source_files": [
+    {
+      "path": "sources/Corazza-et-al-2021.pdf",
+      "url": "https://cris.unibo.it/retrieve/e1dcb336-9b0e-7715-e053-1705fe0a6cc9/Montecchi_JAS_125_2021.pdf",
+      "bytes": 2672215,
+      "sha256": "b08c56357cda7fb1cf53b8bf6a97982b8f8fec9c6938032f00c345d8b1c83e39"
+    },
+    {
+      "path": "sources/LinearAInscriptions.js",
+      "url": "https://lineara.xyz/LinearAInscriptions.js",
+      "bytes": 1609512,
+      "sha256": "9a14cc300201ac8ed07563c09b92142ab59de91a74e646b2e743ca6aeb695f5e"
+    },
+    {
+      "path": "sources/annotations.js",
+      "url": "https://lineara.xyz/annotations.js",
+      "bytes": 2239932,
+      "sha256": "7ce1f87a98827d059a732cc00506c635b4d5f65b2d0e2f1592fc2b67827758cd"
+    },
+    {
+      "path": "sources/sigla-database.js",
+      "url": "https://sigla.phis.me/database.js",
+      "bytes": 2199743,
+      "sha256": "0c4ef69f5de4cc3d9382cca782c1cf47e2ca1be40696bcfc8e97514f9b0781dd"
+    },
+    {
+      "path": "sources/HT34-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT34-Facsimile.jpg",
+      "bytes": 45199,
+      "sha256": "ce93facf4acfe987cc01002cca9c5702c604bd578eac1425373ab132f555cf30"
+    },
+    {
+      "path": "sources/HT123+124a-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT123+124a-Facsimile.jpg",
+      "bytes": 63898,
+      "sha256": "84521448ae9cc163813d45a0cb6690df7eacce6a327f53c8cb28a5c51feffad8"
+    },
+    {
+      "path": "sources/HT60-Facsimile.jpg",
+      "url": "https://lineara.xyz/images/HT60-Facsimile.jpg",
+      "bytes": 29731,
+      "sha256": "a2e7e502a50ef8aa1af7a7ddf25c0d32485f0c0b6a116cdc8a3aa229e1ac3e73"
+    },
+    {
+      "path": "sources/HT60-Inscription.jpg",
+      "url": "https://lineara.xyz/images/HT60-Inscription.jpg",
+      "bytes": 50485,
+      "sha256": "0ed02f8585101a1e988cdab51c074eb03d323bccdd17882c6f34891a3ac89d00"
+    }
+  ],
+  "note": "Hashes identify the locally captured bytes, not the truth of the readings. SigLA serialized data and annotations.js were acquired but not used in the solver or corpus-run analysis."
+}

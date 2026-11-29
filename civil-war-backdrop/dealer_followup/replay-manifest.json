@@ -1,0 +1,1026 @@
+[
+  {
+    "capture": "20060111183351",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20060111183351id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20060111183351id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 60802,
+    "sha256": "ef49f39e2bfb3f71fbb42a2e00e2e01dc42004ddd780342d7451eed591f57fd3",
+    "file": "pages/20060111183351-images.html"
+  },
+  {
+    "capture": "20060508183440",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20060508183440id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20060508183440id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 71912,
+    "sha256": "62ad40fd2e55030d49bcdcbeb65a8adb30767369277b78e79c79c0ba0e3db226",
+    "file": "pages/20060508183440-images.html"
+  },
+  {
+    "capture": "20060909103544",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20060909103544id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20060909103544id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 70507,
+    "sha256": "d4b277239e13b46c0b112c86f285817e926c45ddbc86ce6a75f366ce9306b6ba",
+    "file": "pages/20060909103544-images.html"
+  },
+  {
+    "capture": "20061102081033",
+    "original": "http://www.sharpsburg-arsenal.com/Images/images.html",
+    "replay": "https://web.archive.org/web/20061102081033id_/http://www.sharpsburg-arsenal.com/Images/images.html",
+    "resolved": "https://web.archive.org/web/20060910153042id_/http://www.sharpsburg-arsenal.com/Images/images.html",
+    "kind": "text/html",
+    "bytes": 70507,
+    "sha256": "d4b277239e13b46c0b112c86f285817e926c45ddbc86ce6a75f366ce9306b6ba",
+    "file": "pages/20061102081033-images.html"
+  },
+  {
+    "capture": "20061230154830",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20061230154830id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20061230154830id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 68090,
+    "sha256": "d131757482d24f89550e78168be7998cea096897b164f06a401821cf984585a1",
+    "file": "pages/20061230154830-images.html"
+  },
+  {
+    "capture": "20070211083523",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20070211083523id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20070211083523id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 68126,
+    "sha256": "89bdc4b3c53aeb8639aebf1b984add30fdb782631f2559d37cc80a265444d2b0",
+    "file": "pages/20070211083523-images.html"
+  },
+  {
+    "capture": "20070823080224",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20070823080224id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "resolved": "https://web.archive.org/web/20070823080224id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "kind": "text/html",
+    "bytes": 67810,
+    "sha256": "fd0b2da2d3532e86ecd296a478f4f9d2ba298323ec1bad852db2c7fde47138ca",
+    "file": "pages/20070823080224-images.html"
+  },
+  {
+    "capture": "20071107030108",
+    "original": "http://www.sharpsburg-arsenal.com/Images/images.html",
+    "replay": "https://web.archive.org/web/20071107030108id_/http://www.sharpsburg-arsenal.com/Images/images.html",
+    "resolved": "https://web.archive.org/web/20071107030108id_/http://www.sharpsburg-arsenal.com/Images/images.html",
+    "kind": "text/html",
+    "bytes": 68612,
+    "sha256": "ce6826e176e63b1dda39a622bde58f44128d23eb764780c221a650563c0390d2",
+    "file": "pages/20071107030108-images.html"
+  },
+  {
+    "capture": "20071112045253",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20071112045253id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2485 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080306015038",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20080306015038id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2487 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080505075734",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20080505075734id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2497 ms: Could not connect to server"
+  },
+  {
+    "capture": "20081020022529",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "replay": "https://web.archive.org/web/20081020022529id_/http://www.sharpsburg-arsenal.com:80/Images/images.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2519 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909104405",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "replay": "https://web.archive.org/web/20060909104405id_/http://www.sharpsburg-arsenal.com:80/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2481 ms: Could not connect to server"
+  },
+  {
+    "capture": "20061102082325",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "replay": "https://web.archive.org/web/20061102082325id_/http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517041035",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "replay": "https://web.archive.org/web/20080517041035id_/http://www.sharpsburg-arsenal.com/Images/JS325_-_Child_with_Drum/js325_-_child_with_drum.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2498 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030236",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS325__1.jpg",
+    "replay": "https://web.archive.org/web/20071107030236id_/http://www.sharpsburg-arsenal.com/Images/JS325__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2539 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517040729",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_/js359_tintype_black_soldier_w_.html",
+    "replay": "https://web.archive.org/web/20080517040729id_/http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_/js359_tintype_black_soldier_w_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2477 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030813",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_Revolver_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030813id_/http://www.sharpsburg-arsenal.com/Images/JS359_Tintype_Black_Soldier_w_Revolver_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20130703203837",
+    "original": "http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/24th_Art_Tintype__1.jpg",
+    "replay": "https://web.archive.org/web/20130703203837id_/http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/24th_Art_Tintype__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2541 ms: Could not connect to server"
+  },
+  {
+    "capture": "20130703190200",
+    "original": "http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Lt_and_wife_1.jpg",
+    "replay": "https://web.archive.org/web/20130703190200id_/http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Lt_and_wife_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2481 ms: Could not connect to server"
+  },
+  {
+    "capture": "20130703205554",
+    "original": "http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Soldier_standing_1.jpg",
+    "replay": "https://web.archive.org/web/20130703205554id_/http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Soldier_standing_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20130703204336",
+    "original": "http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Union_Officer_Oil_Kepi_1.jpg",
+    "replay": "https://web.archive.org/web/20130703204336id_/http://www.sharpsburg-arsenal.com/collection/images/uploads/thumbs/thumb_Images/CDV_Union_Officer_Oil_Kepi_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2493 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030718",
+    "original": "http://www.sharpsburg-arsenal.com/Images/10-287_Beauregard_CDV_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030718id_/http://www.sharpsburg-arsenal.com/Images/10-287_Beauregard_CDV_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2494 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040812064942",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/24th_Art_Tintype__1.jpg",
+    "replay": "https://web.archive.org/web/20040812064942id_/http://www.sharpsburg-arsenal.com:80/Images/24th_Art_Tintype__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2478 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118105552",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_Art_Tintype__2.jpg",
+    "replay": "https://web.archive.org/web/20050118105552id_/http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_Art_Tintype__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2483 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050213232631",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_-_Gen_Geary_1.jpg",
+    "replay": "https://web.archive.org/web/20050213232631id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_-_Gen_Geary_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2461 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118110935",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument/CDV_1869_getttsburg_monument_2.jpg",
+    "replay": "https://web.archive.org/web/20050118110935id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument/CDV_1869_getttsburg_monument_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2538 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050214005627",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument_1.jpg",
+    "replay": "https://web.archive.org/web/20050214005627id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2479 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118111008",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Artillery_Soldier_w_cape_/CDV_Artillery_Soldier_w_cape_2.jpg",
+    "replay": "https://web.archive.org/web/20050118111008id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Artillery_Soldier_w_cape_/CDV_Artillery_Soldier_w_cape_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2479 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030844",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Artillery_Soldier_w_cape_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030844id_/http://www.sharpsburg-arsenal.com/Images/CDV_Artillery_Soldier_w_cape_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2549 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118110050",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Cpt_Henry_Washburn/CDV_Cpt_Henry_Washburn_2.jpg",
+    "replay": "https://web.archive.org/web/20050118110050id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Cpt_Henry_Washburn/CDV_Cpt_Henry_Washburn_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108175552",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Cpt_Henry_Washburn_1.jpg",
+    "replay": "https://web.archive.org/web/20071108175552id_/http://www.sharpsburg-arsenal.com/Images/CDV_Cpt_Henry_Washburn_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2487 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030429",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Harry_Gilmore_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030429id_/http://www.sharpsburg-arsenal.com/Images/CDV_Harry_Gilmore_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2492 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118104734",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Lt_and_wife_/CDV_Lt_and_wife_2.jpg",
+    "replay": "https://web.archive.org/web/20050118104734id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Lt_and_wife_/CDV_Lt_and_wife_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2481 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030530",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Lt_and_wife_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030530id_/http://www.sharpsburg-arsenal.com/Images/CDV_Lt_and_wife_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2480 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118105555",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Men_in_shackles/CDV_Men_in_shackles__2.jpg",
+    "replay": "https://web.archive.org/web/20050118105555id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Men_in_shackles/CDV_Men_in_shackles__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118104334",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_NY_Captain_/CDV_NY_Captain_2.jpg",
+    "replay": "https://web.archive.org/web/20050118104334id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_NY_Captain_/CDV_NY_Captain_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108182108",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_NY_Off_nicely_armed_1.jpg",
+    "replay": "https://web.archive.org/web/20071108182108id_/http://www.sharpsburg-arsenal.com/Images/CDV_NY_Off_nicely_armed_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118102548",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Sherman_/CDV_Sherman_2.jpg",
+    "replay": "https://web.archive.org/web/20050118102548id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Sherman_/CDV_Sherman_2.jpg",
+    "resolved": "https://web.archive.org/web/20050118102548id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Sherman_/CDV_Sherman_2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 153632,
+    "sha256": "d57b014dd7cdf0e8d955dd0d4458658989c58140919c251ca26de947074cafe0",
+    "file": "assets/20050118102548-CDV_Sherman_2.jpg"
+  },
+  {
+    "capture": "20050118105806",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_standing_/CDV_Soldier_standing_2.jpg",
+    "replay": "https://web.archive.org/web/20050118105806id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_standing_/CDV_Soldier_standing_2.jpg",
+    "resolved": "https://web.archive.org/web/20050118105806id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_standing_/CDV_Soldier_standing_2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 154192,
+    "sha256": "a1093a727a525047feaa911fc0b12d2186c08947462ec1c829dcd25f3d0075d4",
+    "file": "assets/20050118105806-CDV_Soldier_standing_2.jpg"
+  },
+  {
+    "capture": "20071107031047",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Soldier_standing_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031047id_/http://www.sharpsburg-arsenal.com/Images/CDV_Soldier_standing_1.jpg",
+    "resolved": "https://web.archive.org/web/20071107031047id_/http://www.sharpsburg-arsenal.com/Images/CDV_Soldier_standing_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 42179,
+    "sha256": "5304f1d47f176027caff9367282e609ca44f6f72d01de0f322949e97e69d26d5",
+    "file": "assets/20071107031047-CDV_Soldier_standing_1.jpg"
+  },
+  {
+    "capture": "20050118105347",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_w_Colt_/CDV_Soldier_w_Colt_2.jpg",
+    "replay": "https://web.archive.org/web/20050118105347id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_w_Colt_/CDV_Soldier_w_Colt_2.jpg",
+    "resolved": "https://web.archive.org/web/20050118105347id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_w_Colt_/CDV_Soldier_w_Colt_2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 171871,
+    "sha256": "8db2b5402f66e591292c3da8fd46805da1791863a2c5a59f5ceb61d12fc621ef",
+    "file": "assets/20050118105347-CDV_Soldier_w_Colt_2.jpg"
+  },
+  {
+    "capture": "20071108182207",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Union_Officer_Oil_Kepi_1.jpg",
+    "replay": "https://web.archive.org/web/20071108182207id_/http://www.sharpsburg-arsenal.com/Images/CDV_Union_Officer_Oil_Kepi_1.jpg",
+    "resolved": "https://web.archive.org/web/20071108182207id_/http://www.sharpsburg-arsenal.com/Images/CDV_Union_Officer_Oil_Kepi_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 40758,
+    "sha256": "0c13b1433fd419facfeaded720c905250601c80c5fc089425cb31f530366ec4a",
+    "file": "assets/20071108182207-CDV_Union_Officer_Oil_Kepi_1.jpg"
+  },
+  {
+    "capture": "20050118103055",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_VA_Cadet_/CDV_VA_Cadet_2.jpg",
+    "replay": "https://web.archive.org/web/20050118103055id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_VA_Cadet_/CDV_VA_Cadet_2.jpg",
+    "resolved": "https://web.archive.org/web/20050118103055id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_VA_Cadet_/CDV_VA_Cadet_2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 87608,
+    "sha256": "7cd4ac450a0015ec9c88e163875e628d49084623dcf8548c4cc899c194fc0c25",
+    "file": "assets/20050118103055-CDV_VA_Cadet_2.jpg"
+  },
+  {
+    "capture": "20071108182305",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_VA_Cadet_1.jpg",
+    "replay": "https://web.archive.org/web/20071108182305id_/http://www.sharpsburg-arsenal.com/Images/CDV_VA_Cadet_1.jpg",
+    "resolved": "https://web.archive.org/web/20071108182305id_/http://www.sharpsburg-arsenal.com/Images/CDV_VA_Cadet_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 40450,
+    "sha256": "4013fe797b86aefd79146e5cce85a0686b04b8a730fec6f40799900acca8ab0f",
+    "file": "assets/20071108182305-CDV_VA_Cadet_1.jpg"
+  },
+  {
+    "capture": "20040416184054",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/CDV_Winfield_Scott_Hancock__2.jpg",
+    "replay": "https://web.archive.org/web/20040416184054id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/CDV_Winfield_Scott_Hancock__2.jpg",
+    "resolved": "https://web.archive.org/web/20040416184054id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/CDV_Winfield_Scott_Hancock__2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 189257,
+    "sha256": "4915169d5b8c89e4ea234378c0370f9e22dc00ad171e4c54b305ee1c2f143b65",
+    "file": "assets/20040416184054-CDV_Winfield_Scott_Hancock__2.jpg"
+  },
+  {
+    "capture": "20071107031258",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS322_CDV_General_Burnside_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031258id_/http://www.sharpsburg-arsenal.com/Images/JS322_CDV_General_Burnside_1.jpg",
+    "resolved": "https://web.archive.org/web/20071107031258id_/http://www.sharpsburg-arsenal.com/Images/JS322_CDV_General_Burnside_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 12970,
+    "sha256": "7cbcd1ed90cebcebbeca3e656093cdd01fa12ef349b04bf36785a7d56b33cf54",
+    "file": "assets/20071107031258-JS322_CDV_General_Burnside_1.jpg"
+  },
+  {
+    "capture": "20071108182032",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS329_CDV_General_Beauregard_-_Union_Uniform_-_Brady_1.jpg",
+    "replay": "https://web.archive.org/web/20071108182032id_/http://www.sharpsburg-arsenal.com/Images/JS329_CDV_General_Beauregard_-_Union_Uniform_-_Brady_1.jpg",
+    "resolved": "https://web.archive.org/web/20071108182032id_/http://www.sharpsburg-arsenal.com/Images/JS329_CDV_General_Beauregard_-_Union_Uniform_-_Brady_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 12766,
+    "sha256": "b070278475a553b406e0563c8a925ba8a127afb789960921bcb74bb3edc024a8",
+    "file": "assets/20071108182032-JS329_CDV_General_Beauregard_-_Union_Uniform_-_Brady_1.jpg"
+  },
+  {
+    "capture": "20071107031325",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS358_CDV_Black_Lady_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031325id_/http://www.sharpsburg-arsenal.com/Images/JS358_CDV_Black_Lady_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030334",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS361_CDV___Black_nanny_w_child__1.jpg",
+    "replay": "https://web.archive.org/web/20071107030334id_/http://www.sharpsburg-arsenal.com/Images/JS361_CDV___Black_nanny_w_child__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2515 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108175611",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS362_Tintype_Elisha_Weakley_13th_IN__1.jpg",
+    "replay": "https://web.archive.org/web/20071108175611id_/http://www.sharpsburg-arsenal.com/Images/JS362_Tintype_Elisha_Weakley_13th_IN__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118110831",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_/Tintype_dbl_armed_soldiers_2.jpg",
+    "replay": "https://web.archive.org/web/20050118110831id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_/Tintype_dbl_armed_soldiers_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2487 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050115190435",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_with_top_hats_1.jpg",
+    "replay": "https://web.archive.org/web/20050115190435id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_with_top_hats_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2490 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118110618",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/Tintype_Soldier_and_Wife__2.jpg",
+    "replay": "https://web.archive.org/web/20050118110618id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/Tintype_Soldier_and_Wife__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2483 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030303",
+    "original": "http://www.sharpsburg-arsenal.com/Images/Tintype_Soldier_and_Wife__1.jpg",
+    "replay": "https://web.archive.org/web/20071107030303id_/http://www.sharpsburg-arsenal.com/Images/Tintype_Soldier_and_Wife__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2477 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108182249",
+    "original": "http://www.sharpsburg-arsenal.com/Images/24th_Art_Tintype__1.jpg",
+    "replay": "https://web.archive.org/web/20071108182249id_/http://www.sharpsburg-arsenal.com/Images/24th_Art_Tintype__1.jpg",
+    "resolved": "https://web.archive.org/web/20071108182249id_/http://www.sharpsburg-arsenal.com/Images/24th_Art_Tintype__1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 52799,
+    "sha256": "e443eace08bb745c269d9b8eb34b5e1472254ac3f0d0f0953b32ff868509ec1e",
+    "file": "assets/20071108182249-24th_Art_Tintype__1.jpg"
+  },
+  {
+    "capture": "20071107031341",
+    "original": "http://www.sharpsburg-arsenal.com/Images/a_IMG204_Confederate_Gen_Fitzhugh_Lee_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031341id_/http://www.sharpsburg-arsenal.com/Images/a_IMG204_Confederate_Gen_Fitzhugh_Lee_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2534 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108175507",
+    "original": "http://www.sharpsburg-arsenal.com/Images/Catlin_1.jpg",
+    "replay": "https://web.archive.org/web/20071108175507id_/http://www.sharpsburg-arsenal.com/Images/Catlin_1.jpg",
+    "resolved": "https://web.archive.org/web/20071108175507id_/http://www.sharpsburg-arsenal.com/Images/Catlin_1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 56465,
+    "sha256": "9cdcf66575562540fe72560bb05ab7d754716a2ed1a69891cd6fd43bf92a16df",
+    "file": "assets/20071108175507-Catlin_1.jpg"
+  },
+  {
+    "capture": "20050118110855",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/CDV_Winfield_Scott_Hancock__2.jpg",
+    "replay": "https://web.archive.org/web/20050118110855id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/CDV_Winfield_Scott_Hancock__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2510 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118111335",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_accout.__2.jpg",
+    "replay": "https://web.archive.org/web/20050118111335id_/http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_accout.__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2520 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050115190420",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_accout.__1.jpg",
+    "replay": "https://web.archive.org/web/20050115190420id_/http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_accout.__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2498 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030511",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG170_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030511id_/http://www.sharpsburg-arsenal.com/Images/IMG170_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030921",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG188_Bugler_and_Soldier__1.jpg",
+    "replay": "https://web.archive.org/web/20071107030921id_/http://www.sharpsburg-arsenal.com/Images/IMG188_Bugler_and_Soldier__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2476 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030622",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG198_General_Milroy_IN_w_signature_clip_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030622id_/http://www.sharpsburg-arsenal.com/Images/IMG198_General_Milroy_IN_w_signature_clip_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2489 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030612",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG199_ninth_union_cav_1.jpg",
+    "replay": "https://web.archive.org/web/20071107030612id_/http://www.sharpsburg-arsenal.com/Images/IMG199_ninth_union_cav_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2504 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107031211",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG205_Hampton__1.jpg",
+    "replay": "https://web.archive.org/web/20071107031211id_/http://www.sharpsburg-arsenal.com/Images/IMG205_Hampton__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2489 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030937",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG206_Union_Captain__1.jpg",
+    "replay": "https://web.archive.org/web/20071107030937id_/http://www.sharpsburg-arsenal.com/Images/IMG206_Union_Captain__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2503 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107031310",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG207_18th_CT_Inf_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031310id_/http://www.sharpsburg-arsenal.com/Images/IMG207_18th_CT_Inf_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2493 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107030215",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG209_Collage_of_100_US_Army_Navy_Officers_2.jpg",
+    "replay": "https://web.archive.org/web/20071107030215id_/http://www.sharpsburg-arsenal.com/Images/IMG209_Collage_of_100_US_Army_Navy_Officers_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107031445",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS312_Cav_Trooper_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031445id_/http://www.sharpsburg-arsenal.com/Images/JS312_Cav_Trooper_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2513 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107031227",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS326__1.jpg",
+    "replay": "https://web.archive.org/web/20071107031227id_/http://www.sharpsburg-arsenal.com/Images/JS326__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071107031106",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS330_ninth_ambro_1.jpg",
+    "replay": "https://web.archive.org/web/20071107031106id_/http://www.sharpsburg-arsenal.com/Images/JS330_ninth_ambro_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108182316",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS364_Group_Staff_Image__1.jpg",
+    "replay": "https://web.archive.org/web/20071108182316id_/http://www.sharpsburg-arsenal.com/Images/JS364_Group_Staff_Image__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2477 ms: Could not connect to server"
+  },
+  {
+    "capture": "20071108182128",
+    "original": "http://www.sharpsburg-arsenal.com/Images/MD_soldier_ambro_1.jpg",
+    "replay": "https://web.archive.org/web/20071108182128id_/http://www.sharpsburg-arsenal.com/Images/MD_soldier_ambro_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2477 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118110151",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/MD_soldier_ambro_2.jpg",
+    "replay": "https://web.archive.org/web/20050118110151id_/http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/MD_soldier_ambro_2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2534 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050214003955",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/NCO_w_Sash_and_Sword_1.jpg",
+    "replay": "https://web.archive.org/web/20050214003955id_/http://www.sharpsburg-arsenal.com:80/Images/NCO_w_Sash_and_Sword_1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118111515",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/Quarter_plate_ambro_full_view_enfield_accout__2.jpg",
+    "replay": "https://web.archive.org/web/20050118111515id_/http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/Quarter_plate_ambro_full_view_enfield_accout__2.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2492 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050115190501",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_enfield_accout__1.jpg",
+    "replay": "https://web.archive.org/web/20050115190501id_/http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_enfield_accout__1.jpg",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2500 ms: Could not connect to server"
+  },
+  {
+    "capture": "20050118105915",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_half_case/sixth_plate_half_case_2.jpg",
+    "replay": "https://web.archive.org/web/20050118105915id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_half_case/sixth_plate_half_case_2.jpg",
+    "resolved": "https://web.archive.org/web/20050118105915id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_half_case/sixth_plate_half_case_2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 300963,
+    "sha256": "47b70e34e481365d32378659df8368f6209c4640ccb4cfeb0532ce1b3a58232d",
+    "file": "assets/20050118105915-sixth_plate_half_case_2.jpg"
+  },
+  {
+    "capture": "20050118111143",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife/sixth_plate_pistol_bowie_knife__2.jpg",
+    "replay": "https://web.archive.org/web/20050118111143id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife/sixth_plate_pistol_bowie_knife__2.jpg",
+    "resolved": "https://web.archive.org/web/20050118111143id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife/sixth_plate_pistol_bowie_knife__2.jpg",
+    "kind": "image/jpeg",
+    "bytes": 248554,
+    "sha256": "2dfdaa3204429a6cd19c1665bec6621f11bf39954d933ab253f68ac7000fe6a0",
+    "file": "assets/20050118111143-sixth_plate_pistol_bowie_knife__2.jpg"
+  },
+  {
+    "capture": "20050115190250",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife__1.jpg",
+    "replay": "https://web.archive.org/web/20050115190250id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife__1.jpg",
+    "resolved": "https://web.archive.org/web/20050115190250id_/http://www.sharpsburg-arsenal.com:80/Images/sixth_plate_pistol_bowie_knife__1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 60165,
+    "sha256": "096c6c1811c24f60017695d0217338027ee4b968ed3187051330e8cd4d555afa",
+    "file": "assets/20050115190250-sixth_plate_pistol_bowie_knife__1.jpg"
+  },
+  {
+    "capture": "20071107031141",
+    "original": "http://www.sharpsburg-arsenal.com/Images_Hp3.jpg",
+    "replay": "https://web.archive.org/web/20071107031141id_/http://www.sharpsburg-arsenal.com/Images_Hp3.jpg",
+    "resolved": "https://web.archive.org/web/20071107031141id_/http://www.sharpsburg-arsenal.com/Images_Hp3.jpg",
+    "kind": "image/jpeg",
+    "bytes": 2481,
+    "sha256": "72449980e2ffe7d44b0aaff7f8102174f3b25e517ef080ef249eda36ced99d3d",
+    "file": "assets/20071107031141-Images_Hp3.jpg"
+  },
+  {
+    "capture": "20050222130439",
+    "original": "http://www.sharpsburg-arsenal.com/Images_Np1.jpg",
+    "replay": "https://web.archive.org/web/20050222130439id_/http://www.sharpsburg-arsenal.com/Images_Np1.jpg",
+    "resolved": "https://web.archive.org/web/20050222130439id_/http://www.sharpsburg-arsenal.com/Images_Np1.jpg",
+    "kind": "image/jpeg",
+    "bytes": 2405,
+    "sha256": "88d70d03f8c038eef78d54a6c01c8475de74e12b8cc32d194cbfb25e37559d8e",
+    "file": "assets/20050222130439-Images_Np1.jpg"
+  },
+  {
+    "capture": "20061128214617",
+    "original": "http://www.sharpsburg-arsenal.com/Images_NRp3.jpg",
+    "replay": "https://web.archive.org/web/20061128214617id_/http://www.sharpsburg-arsenal.com/Images_NRp3.jpg",
+    "resolved": "https://web.archive.org/web/20061128214617id_/http://www.sharpsburg-arsenal.com/Images_NRp3.jpg",
+    "kind": "image/jpeg",
+    "bytes": 2571,
+    "sha256": "46379cc6dc67d346223a83ba3fa783f78d79ec1875463ebcd63616646c2fd104",
+    "file": "assets/20061128214617-Images_NRp3.jpg"
+  },
+  {
+    "capture": "20091202102650",
+    "original": "http://www.sharpsburg-arsenal.com:80/collection/images/cat_17.html",
+    "replay": "https://web.archive.org/web/20091202102650id_/http://www.sharpsburg-arsenal.com:80/collection/images/cat_17.html",
+    "resolved": "https://web.archive.org/web/20091202102650id_/http://www.sharpsburg-arsenal.com:80/collection/images/cat_17.html",
+    "kind": "text/html",
+    "bytes": 22581,
+    "sha256": "24b9a5dfe8c960056635d806a7d7e4b73652623ccead559fcd2efa643dc3a709",
+    "file": "pages/20091202102650-cat_17.html"
+  },
+  {
+    "capture": "20060909104301",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_artillery_tintype.html",
+    "replay": "https://web.archive.org/web/20060909104301id_/http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_artillery_tintype.html",
+    "resolved": "https://web.archive.org/web/20060909104301id_/http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_artillery_tintype.html",
+    "kind": "text/html",
+    "bytes": 1620,
+    "sha256": "fa98acef4fbd56985f3e3b96132d45c0921c5bd913954dc41a2fd799baef2018",
+    "file": "pages/20060909104301-24th_artillery_tintype.html"
+  },
+  {
+    "capture": "20060911171259",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Beauregard_CDV_/beauregard_cdv_.html",
+    "replay": "https://web.archive.org/web/20060911171259id_/http://www.sharpsburg-arsenal.com:80/Images/Beauregard_CDV_/beauregard_cdv_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909005208",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Catlin/catlin.html",
+    "replay": "https://web.archive.org/web/20060909005208id_/http://www.sharpsburg-arsenal.com:80/Images/Catlin/catlin.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2502 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909005713",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_-_Gen_Geary_/cdv_-_gen_geary_.html",
+    "replay": "https://web.archive.org/web/20060909005713id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_-_Gen_Geary_/cdv_-_gen_geary_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2476 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205312",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument/cdv_1869_getttsburg_monument.html",
+    "replay": "https://web.archive.org/web/20060909205312id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_1869_getttsburg_monument/cdv_1869_getttsburg_monument.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2480 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909104919",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Artillery_Soldier_w_cape_/cdv_artillery_soldier_w_cape_.html",
+    "replay": "https://web.archive.org/web/20060909104919id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Artillery_Soldier_w_cape_/cdv_artillery_soldier_w_cape_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2493 ms: Could not connect to server"
+  },
+  {
+    "capture": "20061102082208",
+    "original": "http://www.sharpsburg-arsenal.com/Images/CDV_Cpt_Henry_Washburn/cdv_cpt_henry_washburn.html",
+    "replay": "https://web.archive.org/web/20061102082208id_/http://www.sharpsburg-arsenal.com/Images/CDV_Cpt_Henry_Washburn/cdv_cpt_henry_washburn.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2499 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909005737",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Harry_Gilmore/cdv_harry_gilmore.html",
+    "replay": "https://web.archive.org/web/20060909005737id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Harry_Gilmore/cdv_harry_gilmore.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2481 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909204219",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Lt_and_wife_/cdv_lt_and_wife_.html",
+    "replay": "https://web.archive.org/web/20060909204219id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Lt_and_wife_/cdv_lt_and_wife_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2548 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909104046",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Men_in_shackles/cdv_men_in_shackles.html",
+    "replay": "https://web.archive.org/web/20060909104046id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Men_in_shackles/cdv_men_in_shackles.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2483 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060911171131",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_NY_Off_nicely_armed/cdv_ny_off_nicely_armed.html",
+    "replay": "https://web.archive.org/web/20060911171131id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_NY_Off_nicely_armed/cdv_ny_off_nicely_armed.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010113",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_standing_/cdv_soldier_standing_.html",
+    "replay": "https://web.archive.org/web/20060909010113id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Soldier_standing_/cdv_soldier_standing_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2499 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205134",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Union_Officer_Oil_Kepi/cdv_union_officer_oil_kepi.html",
+    "replay": "https://web.archive.org/web/20060909205134id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Union_Officer_Oil_Kepi/cdv_union_officer_oil_kepi.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2482 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909103301",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_VA_Cadet_/cdv_va_cadet_.html",
+    "replay": "https://web.archive.org/web/20060909103301id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_VA_Cadet_/cdv_va_cadet_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2480 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060912154101",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/cdv_winfield_scott_hancock_.html",
+    "replay": "https://web.archive.org/web/20060912154101id_/http://www.sharpsburg-arsenal.com:80/Images/CDV_Winfield_Scott_Hancock_/cdv_winfield_scott_hancock_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2478 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205439",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_.html",
+    "replay": "https://web.archive.org/web/20060909205439id_/http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2483 ms: Could not connect to server"
+  },
+  {
+    "capture": "20061102082407",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG170/img170.html",
+    "replay": "https://web.archive.org/web/20061102082407id_/http://www.sharpsburg-arsenal.com/Images/IMG170/img170.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2534 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205147",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/IMG188_Bugler_and_Soldier_/img188_bugler_and_soldier_.html",
+    "replay": "https://web.archive.org/web/20060909205147id_/http://www.sharpsburg-arsenal.com:80/Images/IMG188_Bugler_and_Soldier_/img188_bugler_and_soldier_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2485 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909105002",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/IMG197__Confed_Image_in_Masoni/img197__confed_image_in_masoni.html",
+    "replay": "https://web.archive.org/web/20060909105002id_/http://www.sharpsburg-arsenal.com:80/Images/IMG197__Confed_Image_in_Masoni/img197__confed_image_in_masoni.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2478 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060911171235",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/IMG198_General_Milroy_IN_w_sig/img198_general_milroy_in_w_sig.html",
+    "replay": "https://web.archive.org/web/20060911171235id_/http://www.sharpsburg-arsenal.com:80/Images/IMG198_General_Milroy_IN_w_sig/img198_general_milroy_in_w_sig.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2493 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010214",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/IMG199_ninth_union_cav/img199_ninth_union_cav.html",
+    "replay": "https://web.archive.org/web/20060909010214id_/http://www.sharpsburg-arsenal.com:80/Images/IMG199_ninth_union_cav/img199_ninth_union_cav.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2490 ms: Could not connect to server"
+  },
+  {
+    "capture": "20061102082212",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG201_Battle_of_Antietam_Card/img201_battle_of_antietam_card.html",
+    "replay": "https://web.archive.org/web/20061102082212id_/http://www.sharpsburg-arsenal.com/Images/IMG201_Battle_of_Antietam_Card/img201_battle_of_antietam_card.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517041138",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG204_Confederate_Gen_Fitzhug/img204_confederate_gen_fitzhug.html",
+    "replay": "https://web.archive.org/web/20080517041138id_/http://www.sharpsburg-arsenal.com/Images/IMG204_Confederate_Gen_Fitzhug/img204_confederate_gen_fitzhug.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2477 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517040923",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG205_Hampton__/img205_hampton__.html",
+    "replay": "https://web.archive.org/web/20080517040923id_/http://www.sharpsburg-arsenal.com/Images/IMG205_Hampton__/img205_hampton__.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2487 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517041130",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG206_Union_Captain_/img206_union_captain_.html",
+    "replay": "https://web.archive.org/web/20080517041130id_/http://www.sharpsburg-arsenal.com/Images/IMG206_Union_Captain_/img206_union_captain_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2515 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517040524",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG207_18th_CT_Inf_/img207_18th_ct_inf_.html",
+    "replay": "https://web.archive.org/web/20080517040524id_/http://www.sharpsburg-arsenal.com/Images/IMG207_18th_CT_Inf_/img207_18th_ct_inf_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20080517041012",
+    "original": "http://www.sharpsburg-arsenal.com/Images/IMG209_Collage_of_100_US_Army_/img209_collage_of_100_us_army_.html",
+    "replay": "https://web.archive.org/web/20080517041012id_/http://www.sharpsburg-arsenal.com/Images/IMG209_Collage_of_100_US_Army_/img209_collage_of_100_us_army_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2478 ms: Could not connect to server"
+  },
+  {
+    "capture": "20061102082240",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS309__/js309__.html",
+    "replay": "https://web.archive.org/web/20061102082240id_/http://www.sharpsburg-arsenal.com/Images/JS309__/js309__.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2494 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909105014",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS311_sixth_civilian_w_hat_boo/js311_sixth_civilian_w_hat_boo.html",
+    "replay": "https://web.archive.org/web/20060909105014id_/http://www.sharpsburg-arsenal.com:80/Images/JS311_sixth_civilian_w_hat_boo/js311_sixth_civilian_w_hat_boo.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2491 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060912153934",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS312_Cav_Trooper/js312_cav_trooper.html",
+    "replay": "https://web.archive.org/web/20060912153934id_/http://www.sharpsburg-arsenal.com:80/Images/JS312_Cav_Trooper/js312_cav_trooper.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2483 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010629",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS316_CDV_Stonewall_Jackson_/js316_cdv_stonewall_jackson_.html",
+    "replay": "https://web.archive.org/web/20060909010629id_/http://www.sharpsburg-arsenal.com:80/Images/JS316_CDV_Stonewall_Jackson_/js316_cdv_stonewall_jackson_.html",
+    "resolved": "https://web.archive.org/web/20060909010629id_/http://www.sharpsburg-arsenal.com:80/Images/JS316_CDV_Stonewall_Jackson_/js316_cdv_stonewall_jackson_.html",
+    "kind": "text/html",
+    "bytes": 1679,
+    "sha256": "cf27b8c421bad56242eda84a4049440a2260f3f7d11d20209c764935527cb5d2",
+    "file": "pages/20060909010629-js316_cdv_stonewall_jackson_.html"
+  },
+  {
+    "capture": "20060909203755",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS318_-_Meade/js318_-_meade.html",
+    "replay": "https://web.archive.org/web/20060909203755id_/http://www.sharpsburg-arsenal.com:80/Images/JS318_-_Meade/js318_-_meade.html",
+    "resolved": "https://web.archive.org/web/20060909203755id_/http://www.sharpsburg-arsenal.com:80/Images/JS318_-_Meade/js318_-_meade.html",
+    "kind": "text/html",
+    "bytes": 1593,
+    "sha256": "45f381380650631b1ca64182ea839170754083c54567390f748072ef6aeb5cb2",
+    "file": "pages/20060909203755-js318_-_meade.html"
+  },
+  {
+    "capture": "20060909103614",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS320_-_Reynolds/js320_-_reynolds.html",
+    "replay": "https://web.archive.org/web/20060909103614id_/http://www.sharpsburg-arsenal.com:80/Images/JS320_-_Reynolds/js320_-_reynolds.html",
+    "resolved": "https://web.archive.org/web/20060909103614id_/http://www.sharpsburg-arsenal.com:80/Images/JS320_-_Reynolds/js320_-_reynolds.html",
+    "kind": "text/html",
+    "bytes": 1611,
+    "sha256": "46174f3e717f4387d3778fc3673ca5b6c0ef1381bae1cb4eedbe643331439ac5",
+    "file": "pages/20060909103614-js320_-_reynolds.html"
+  },
+  {
+    "capture": "20061230160059",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS321_CDV_General_Grant/js321_cdv_general_grant.html",
+    "replay": "https://web.archive.org/web/20061230160059id_/http://www.sharpsburg-arsenal.com:80/Images/JS321_CDV_General_Grant/js321_cdv_general_grant.html",
+    "resolved": "https://web.archive.org/web/20061230160059id_/http://www.sharpsburg-arsenal.com:80/Images/JS321_CDV_General_Grant/js321_cdv_general_grant.html",
+    "kind": "text/html",
+    "bytes": 1037,
+    "sha256": "3c9e1c7c9b8a8eeb2646f50fd8dbc38e532cb18317bf0a66180078396c576930",
+    "file": "pages/20061230160059-js321_cdv_general_grant.html"
+  },
+  {
+    "capture": "20060909010508",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS322_CDV_General_Burnside/js322_cdv_general_burnside.html",
+    "replay": "https://web.archive.org/web/20060909010508id_/http://www.sharpsburg-arsenal.com:80/Images/JS322_CDV_General_Burnside/js322_cdv_general_burnside.html",
+    "resolved": "https://web.archive.org/web/20060909010508id_/http://www.sharpsburg-arsenal.com:80/Images/JS322_CDV_General_Burnside/js322_cdv_general_burnside.html",
+    "kind": "text/html",
+    "bytes": 1672,
+    "sha256": "1c6a0768efcf9c0dcd76e5069fb8c6ffa749ffb6456617d32a5bc83b0e412c1e",
+    "file": "pages/20060909010508-js322_cdv_general_burnside.html"
+  },
+  {
+    "capture": "20061102082237",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS326_/js326_.html",
+    "replay": "https://web.archive.org/web/20061102082237id_/http://www.sharpsburg-arsenal.com/Images/JS326_/js326_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2492 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010741",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS327_CDV_General_Joseph_Hooke/js327_cdv_general_joseph_hooke.html",
+    "replay": "https://web.archive.org/web/20060909010741id_/http://www.sharpsburg-arsenal.com:80/Images/JS327_CDV_General_Joseph_Hooke/js327_cdv_general_joseph_hooke.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2491 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205415",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS329_CDV_General_Beauregard_-/js329_cdv_general_beauregard_-.html",
+    "replay": "https://web.archive.org/web/20060909205415id_/http://www.sharpsburg-arsenal.com:80/Images/JS329_CDV_General_Beauregard_-/js329_cdv_general_beauregard_-.html",
+    "resolved": "https://web.archive.org/web/20060909205415id_/http://www.sharpsburg-arsenal.com:80/Images/JS329_CDV_General_Beauregard_-/js329_cdv_general_beauregard_-.html",
+    "kind": "text/html",
+    "bytes": 1793,
+    "sha256": "0b59cabbbe583fbb4810213165f67925b7be738c386709216957e5e509c73db9",
+    "file": "pages/20060909205415-js329_cdv_general_beauregard_-.html"
+  },
+  {
+    "capture": "20060909103946",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/JS330_ninth_ambro/js330_ninth_ambro.html",
+    "replay": "https://web.archive.org/web/20060909103946id_/http://www.sharpsburg-arsenal.com:80/Images/JS330_ninth_ambro/js330_ninth_ambro.html",
+    "resolved": "https://web.archive.org/web/20060909103946id_/http://www.sharpsburg-arsenal.com:80/Images/JS330_ninth_ambro/js330_ninth_ambro.html",
+    "kind": "text/html",
+    "bytes": 1601,
+    "sha256": "1d6fb8656c45feb65e60cae4d327809c1d2c25f1950fc310008f8569bc316f83",
+    "file": "pages/20060909103946-js330_ninth_ambro.html"
+  },
+  {
+    "capture": "20080517041114",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS358_CDV_Black_Lady/js358_cdv_black_lady.html",
+    "replay": "https://web.archive.org/web/20080517041114id_/http://www.sharpsburg-arsenal.com/Images/JS358_CDV_Black_Lady/js358_cdv_black_lady.html",
+    "resolved": "https://web.archive.org/web/20080517041114id_/http://www.sharpsburg-arsenal.com/Images/JS358_CDV_Black_Lady/js358_cdv_black_lady.html",
+    "kind": "text/html",
+    "bytes": 1050,
+    "sha256": "6e8ba357e68e52e91c882a77f1c05c355c43918441a34e084005224105036a34",
+    "file": "pages/20080517041114-js358_cdv_black_lady.html"
+  },
+  {
+    "capture": "20080517040537",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS362_Tintype_Elisha_Weakley_1/js362_tintype_elisha_weakley_1.html",
+    "replay": "https://web.archive.org/web/20080517040537id_/http://www.sharpsburg-arsenal.com/Images/JS362_Tintype_Elisha_Weakley_1/js362_tintype_elisha_weakley_1.html",
+    "resolved": "https://web.archive.org/web/20080517040537id_/http://www.sharpsburg-arsenal.com/Images/JS362_Tintype_Elisha_Weakley_1/js362_tintype_elisha_weakley_1.html",
+    "kind": "text/html",
+    "bytes": 1123,
+    "sha256": "ec771a703987e7f441e31640e56c4f64016557ddff50412852e8a0226592975c",
+    "file": "pages/20080517040537-js362_tintype_elisha_weakley_1.html"
+  },
+  {
+    "capture": "20080517041202",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS378_CDV_-_McClellan_Sold_by_/js378_cdv_-_mcclellan_sold_by_.html",
+    "replay": "https://web.archive.org/web/20080517041202id_/http://www.sharpsburg-arsenal.com/Images/JS378_CDV_-_McClellan_Sold_by_/js378_cdv_-_mcclellan_sold_by_.html",
+    "resolved": "https://web.archive.org/web/20080517041202id_/http://www.sharpsburg-arsenal.com/Images/JS378_CDV_-_McClellan_Sold_by_/js378_cdv_-_mcclellan_sold_by_.html",
+    "kind": "text/html",
+    "bytes": 1107,
+    "sha256": "088bfc04457726af06fcb4302bf008a5a06490036921ecd60838f249a8e7637c",
+    "file": "pages/20080517041202-js378_cdv_-_mcclellan_sold_by_.html"
+  },
+  {
+    "capture": "20080517041226",
+    "original": "http://www.sharpsburg-arsenal.com/Images/JS379_CDV_-_Soldier_holding_Ha/js379_cdv_-_soldier_holding_ha.html",
+    "replay": "https://web.archive.org/web/20080517041226id_/http://www.sharpsburg-arsenal.com/Images/JS379_CDV_-_Soldier_holding_Ha/js379_cdv_-_soldier_holding_ha.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060911171415",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Lincoln_CDV_/lincoln_cdv_.html",
+    "replay": "https://web.archive.org/web/20060911171415id_/http://www.sharpsburg-arsenal.com:80/Images/Lincoln_CDV_/lincoln_cdv_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010717",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/md_soldier_ambro_thomas_adams.html",
+    "replay": "https://web.archive.org/web/20060909010717id_/http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/md_soldier_ambro_thomas_adams.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2484 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909205427",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/quarter_plate_ambro_full_view_.html",
+    "replay": "https://web.archive.org/web/20060909205427id_/http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/quarter_plate_ambro_full_view_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909010753",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_wit/tintype_dbl_armed_soldiers_wit.html",
+    "replay": "https://web.archive.org/web/20060909010753id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_wit/tintype_dbl_armed_soldiers_wit.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20060909104545",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/tintype_soldier_and_wife_.html",
+    "replay": "https://web.archive.org/web/20060909104545id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/tintype_soldier_and_wife_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2510 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040213040304",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_artillery_tintype.html",
+    "replay": "https://web.archive.org/web/20040213040304id_/http://www.sharpsburg-arsenal.com:80/Images/24th_Artillery_Tintype/24th_artillery_tintype.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2486 ms: Could not connect to server"
+  },
+  {
+    "capture": "20020516053009",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Ambro_NH_Soldier/ambro_nh_soldier.html",
+    "replay": "https://web.archive.org/web/20020516053009id_/http://www.sharpsburg-arsenal.com:80/Images/Ambro_NH_Soldier/ambro_nh_soldier.html",
+    "resolved": "https://web.archive.org/web/20020516053009id_/http://www.sharpsburg-arsenal.com:80/Images/Ambro_NH_Soldier/ambro_nh_soldier.html",
+    "kind": "text/html",
+    "bytes": 917,
+    "sha256": "4b97c785ccc4954ebdf464188f27712cd6c5e1af33d8d70dbce86a26651ad18f",
+    "file": "pages/20020516053009-ambro_nh_soldier.html"
+  },
+  {
+    "capture": "20010308235329",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Confed_before_after_ambros/confed_before_after_ambros.html",
+    "replay": "https://web.archive.org/web/20010308235329id_/http://www.sharpsburg-arsenal.com:80/Images/Confed_before_after_ambros/confed_before_after_ambros.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2478 ms: Could not connect to server"
+  },
+  {
+    "capture": "20030701072844",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/eighth_plate_ambro_w_accout_/eighth_plate_ambro_w_accout_.html",
+    "replay": "https://web.archive.org/web/20030701072844id_/http://www.sharpsburg-arsenal.com:80/Images/eighth_plate_ambro_w_accout_/eighth_plate_ambro_w_accout_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2480 ms: Could not connect to server"
+  },
+  {
+    "capture": "20030826083951",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_.html",
+    "replay": "https://web.archive.org/web/20030826083951id_/http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_.html",
+    "resolved": "https://web.archive.org/web/20030826083951id_/http://www.sharpsburg-arsenal.com:80/Images/eigth_plate_ambro_young_man_w_/eigth_plate_ambro_young_man_w_.html",
+    "kind": "text/html",
+    "bytes": 1740,
+    "sha256": "4c1a136eac3213c6561391360717cc6544189f79565519a2b5dcf37f175d6da9",
+    "file": "pages/20030826083951-eigth_plate_ambro_young_man_w_.html"
+  },
+  {
+    "capture": "20010302083626",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/MD_Soldier_Ambro/md_soldier_ambro.html",
+    "replay": "https://web.archive.org/web/20010302083626id_/http://www.sharpsburg-arsenal.com:80/Images/MD_Soldier_Ambro/md_soldier_ambro.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2480 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040107183326",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/md_soldier_ambro_thomas_adams.html",
+    "replay": "https://web.archive.org/web/20040107183326id_/http://www.sharpsburg-arsenal.com:80/Images/MD_soldier_ambro_Thomas_Adams/md_soldier_ambro_thomas_adams.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2523 ms: Could not connect to server"
+  },
+  {
+    "capture": "20030701072619",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/quarter_plate_ambro_full_view_.html",
+    "replay": "https://web.archive.org/web/20030701072619id_/http://www.sharpsburg-arsenal.com:80/Images/Quarter_plate_ambro_full_view_/quarter_plate_ambro_full_view_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2479 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040611145949",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_/tintype_dbl_armed_soldiers_.html",
+    "replay": "https://web.archive.org/web/20040611145949id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_/tintype_dbl_armed_soldiers_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2492 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040611151321",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_wit/tintype_dbl_armed_soldiers_wit.html",
+    "replay": "https://web.archive.org/web/20040611151321id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_dbl_armed_soldiers_wit/tintype_dbl_armed_soldiers_wit.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2489 ms: Could not connect to server"
+  },
+  {
+    "capture": "20040416123348",
+    "original": "http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/tintype_soldier_and_wife_.html",
+    "replay": "https://web.archive.org/web/20040416123348id_/http://www.sharpsburg-arsenal.com:80/Images/Tintype_Soldier_and_Wife_/tintype_soldier_and_wife_.html",
+    "error": "RuntimeError: curl: (7) Failed to connect to web.archive.org:443 after 2528 ms: Could not connect to server"
+  }
+]

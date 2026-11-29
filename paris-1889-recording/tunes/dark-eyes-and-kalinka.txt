@@ -1,0 +1,12 @@
+romans_ochichernye.mid 14 None 1.317 7 42.35 71.0 0.43
+romans_ochichernye.mid 14 20 1.175 7 42.55 69.5 0.85
+romans_ochichernye.mid 14 24 1.321 9 39.05 79.5 1.07
+romans_ochichernye.mid 22 None 1.033 10 69.45 74.0 0.68
+romans_ochichernye.mid 22 20 0.962 10 74.15 71.5 0.43
+romans_ochichernye.mid 22 24 1.107 9 41.05 79.0 0.54
+kalinka.mid 14 None 1.596 10 44.05 66.0 0.25
+kalinka.mid 14 20 1.665 10 95.25 66.0 0.25
+kalinka.mid 14 24 1.774 12 103.05 66.0 0.25
+kalinka.mid 22 None 1.496 16 44.75 66.0 0.22
+kalinka.mid 22 20 1.364 15 95.45 66.0 0.28
+kalinka.mid 22 24 1.456 14 103.75 66.0 0.22

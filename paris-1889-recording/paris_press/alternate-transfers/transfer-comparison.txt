@@ -1,0 +1,80 @@
+Tacianu sisters, Paris, 29 August 1889 — comparison of published audio
+NPS object EDIS 93954, Wangemann case accession E-5777
+
+The National Park Service MP3 jumps over approximately 4.19 seconds of
+Norman Bruderhofer’s independently processed Cylinder Archive audio. The
+jump occurs around 156.60 seconds in the NPS file. The additional passage
+in Bruderhofer’s file is around 147.05–151.24 seconds. It is close to the
+end of the singing and contains a sustained, changing pitch with weaker
+harmonic components. No lyrics or specific song title were recovered.
+
+The NPS copy plays one equal-tempered semitone lower than Bruderhofer’s.
+After multiplying Bruderhofer’s times by 1.05946309, the local intercept
+in the NPS file is +0.80175 seconds before the join and −3.63350 seconds
+after it. The 4.43525-second difference at the NPS playback speed is
+about ten times the roughly 0.444-second rotational click period in
+the NPS audio. The cause and production stage of the jump are unknown.
+
+Within those alignments, short 175–2350 Hz waveform comparisons yield
+negative correlations as strong as about −0.88, consistent with the same
+digitized source and opposite waveform polarity. In a 450–3000 Hz check,
+the correlation in 24 ms windows changes from −0.834 (early fit) at
+156.585s to −0.889 (late fit) at 156.610s. Whole-file searches in two
+frequency bands did not find a waveform match for the intervening
+passage elsewhere in the NPS copy or for a repetition from an earlier
+part of Bruderhofer's file. Smaller timing differences also occur
+earlier, so the two local intercepts should not be used over the whole
+recording.
+
+In the approximate additional interval, the dominant ridge has a median
+frequency near 1250 Hz. Weaker ridges track roughly half and three-quarters
+of it. An exploratory phase-coherence check favors harmonics of a shared
+fundamental near 312 Hz and is consistent with the sung context. The
+amount of noise precludes a firm lyric reading, chord identification, or
+precise recovery of the four independent voice parts. The pitches depend
+on playback speed. Neither public rendering establishes original pitch.
+
+Puille describes receiving newly digitized Wangemann files on 25 May 2011
+after Patrick Feaster contacted him. He credits Bruderhofer for audio
+processing. NPS says curator Gerald Fabris captured the Wangemann
+cylinders on an Archéophone and saved high-resolution Broadcast Wave
+Format masters in 2011. The precise working file used by Bruderhofer
+was not identified. I found no public lossless master. NEDCC’s account
+of the 2014 IRENE pilot describes six Edison cylinders and gives the
+February 1889 Effie Stewart recording as a public example. It does not
+document a scan of EDIS 93954. Public NPS LIBRIS keyword searches for
+Tacianu and Russian Melody returned no results. Wangemann retrieved three
+other early recordings and 93954 retrieved an unrelated 1950 hearing.
+The public NPGallery search also disclosed no matching audio asset.
+
+The MP3 and Ogg from Cylinder Archive encode the same 156.086508-second
+audio at 44.1 kHz mono. At 8 kHz, sample alignment is zero and spot checks
+give bandpassed waveform correlations from .995 to .999. The 161.959184-
+second NPS MP3 is also 44.1 kHz mono. Measurements use durations decoded
+by FFmpeg, with codec delay omitted where gapless metadata is present.
+
+Public sources and SHA-256
+
+NPS recordings and metadata
+https://www.nps.gov/edis/learn/photosmultimedia/audio-theo-wangemann-1889-1890-european-recordings.htm
+
+NPS transfer history
+https://www.nps.gov/edis/learn/photosmultimedia/provenance-of-the-artifacts.htm
+
+NPS MP3, 2,591,347 bytes
+https://www.nps.gov/edis/learn/photosmultimedia/upload/01-tenhp_edison_c_E-5777_edis-93954_20110415-2.mp3
+46DF59E205BE5D1DBEF86CD57F1856F30D82F3A048D55920ABDE1DB5288A67FB
+
+Puille’s text with the credited recordings
+https://www.cylinder.de/resource_bismarck.html
+
+Cylinder Archive MP3, 2,139,817 bytes
+https://www.cylinder.de/ap/08470
+FB1FF03E45EB7CD7F74A5DB502FFE9C5ACFEFABE60530EF0B4381281D27B8D9D
+
+Cylinder Archive Ogg, 2,005,273 bytes
+https://www.cylinder.de/ap/08470_
+1BA34187B2700F1355588CA3A7CEC0BAFF046F56974A7667FBF42BB4C87A886C
+
+NEDCC's IRENE pilot report
+https://www.nedcc.org/audio-preservation/irene-blog/2014/04/18/edison/

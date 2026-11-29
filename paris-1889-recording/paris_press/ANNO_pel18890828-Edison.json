@@ -1,0 +1,91 @@
+{
+  "hitTime": 255,
+  "totalHits": 16,
+  "textQuery": "\"Edison\"",
+  "id": {
+    "acronym": "pel",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-28"
+    }
+  },
+  "totalHitsInSnippets": 4,
+  "snippetPages": [
+    {
+      "page": 5,
+      "pageLabel": "5",
+      "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Edison%22&ref=anno-search&seite=5",
+      "snippets": [
+        {
+          "page": 5,
+          "pageLabel": "5",
+          "text": "...Stellung einnehmen, wie dies hinsichtlich des Erfinders Th. A.<br/><span class=\"snp_txt_hl\">Edison</span> der Fall ist, dem die Gelehrten von Fach es &uuml;berdies<br/>nicht verzeihen k&ouml;nnen, da&szlig; er gar keinen regelrechten Schulunterricht,...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_pel18890828/image/00000005.jp2?hash=5af078d69f1680792424f608b5bec13c59557c6cc26219236e6d08fe2e928319329f9ab8be9a5ac9e0a4a1b9ded0&iiif=/ANNO_pel18890828/00000005.jpg/1311,637,1090,167/436,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Edison%22&ref=anno-search&seite=5",
+          "imageWidth": 4852,
+          "imageHeight": 6632,
+          "area": {
+            "left": 524,
+            "top": 254,
+            "right": 960,
+            "bottom": 321
+          },
+          "highlights": [
+            {
+              "left": 8,
+              "top": 26,
+              "right": 76,
+              "bottom": 40
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "pageLabel": "5",
+          "text": "...nicht einmal ein amerikanisches Lyceum absolvirt hat. <span class=\"snp_txt_hl\">Edison,</span> der<br/>&bdquo;Patent-Mann&quot; M Zros auf dem Gebiete der elektrischen und anderer...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_pel18890828/image/00000005.jp2?hash=5af078d69f1680792424f608b5bec13c59557c6cc26219236e6d08fe2e928319329f9ab8be9a5ac9e0a4a1b9ded0&iiif=/ANNO_pel18890828/00000005.jpg/1311,769,1091,125/436,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Edison%22&ref=anno-search&seite=5",
+          "imageWidth": 4852,
+          "imageHeight": 6632,
+          "area": {
+            "left": 524,
+            "top": 307,
+            "right": 960,
+            "bottom": 357
+          },
+          "highlights": [
+            {
+              "left": 358,
+              "top": 8,
+              "right": 400,
+              "bottom": 22
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "pageLabel": "5",
+          "text": "...Mannes bedeuten. In den vierzehn Tagen seines bisherigen<br/>Pariser Aufenthaltes haben <span class=\"snp_txt_hl\">Edison's</span> Bewunderer keine Gelegenheit<br/>vor&uuml;bergehen lassen, ihn zu f&ouml;tiren. Eine Deputation von Ingenieuren...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_pel18890828/image/00000005.jp2?hash=5af078d69f1680792424f608b5bec13c59557c6cc26219236e6d08fe2e928319329f9ab8be9a5ac9e0a4a1b9ded0&iiif=/ANNO_pel18890828/00000005.jpg/1309,1120,1091,165/436,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/pel18890828?query=%22Edison%22&ref=anno-search&seite=5",
+          "imageWidth": 4852,
+          "imageHeight": 6632,
+          "area": {
+            "left": 523,
+            "top": 448,
+            "right": 960,
+            "bottom": 514
+          },
+          "highlights": [
+            {
+              "left": 179,
+              "top": 26,
+              "right": 227,
+              "bottom": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

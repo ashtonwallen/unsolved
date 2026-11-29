@@ -1,0 +1,1563 @@
+{
+  "corpus_records": 1721,
+  "multi_sign_runs": 96,
+  "adjacent_distinct_pair_counts": {
+    "J>E": 32,
+    "E>F": 5,
+    "E>B": 2,
+    "J>K": 1,
+    "L2>L4": 1,
+    "E>L2": 6,
+    "H>K": 1,
+    "J>F": 1,
+    "K>E": 1,
+    "J>H": 1,
+    "J>A": 1,
+    "J>L2": 2,
+    "J>B": 4,
+    "B>L6": 1,
+    "K>L2": 4,
+    "L>L2": 2,
+    "E>L4": 1,
+    "E>L6": 1,
+    "A>B": 1,
+    "L>A": 1,
+    "F>K": 1,
+    "L>E": 1,
+    "E>Y": 1,
+    "F>L2": 1,
+    "E>J": 1
+  },
+  "preferred_order_violations": [
+    {
+      "tablet": "HT34",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "H",
+        "K"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT34-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "H>K"
+      ]
+    },
+    {
+      "tablet": "HT60",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "K",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT60-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "K>E"
+      ]
+    },
+    {
+      "tablet": "KH86",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "A",
+        "B",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/KH86-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "A>B"
+      ]
+    },
+    {
+      "tablet": "ZA8",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "E",
+        "J"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA8-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "E>J"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "tablet": "HT6a",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT6a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT6a",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT6a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT6a",
+      "period": "LMIB",
+      "line": 7,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT6a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT8a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT8a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT8b",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "E",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT8b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT9a",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT9a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT9a",
+      "period": "LMIB",
+      "line": 6,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT9a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT16",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "E",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT16-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT21",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT21-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT21",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT21-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT24b",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT24b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT24b",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT24b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT27a",
+      "period": "LMIB",
+      "line": 8,
+      "signs": [
+        "J",
+        "E",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT27a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT30",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT30-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT30",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT30-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT32",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "J",
+        "K"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT32-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT33",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "L2",
+        "L4"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT33-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT33",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "E",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT33-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT34",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "H",
+        "K"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT34-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "H>K"
+      ]
+    },
+    {
+      "tablet": "HT41a",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT41a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT42+59",
+      "period": "LMIB",
+      "line": 7,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT42+59-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT45b",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT45b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT50a",
+      "period": "LMIB",
+      "line": 6,
+      "signs": [
+        "E",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT50a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT51b",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "J",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT51b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT60",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "K",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT60-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "K>E"
+      ]
+    },
+    {
+      "tablet": "HT89",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT89-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT93a",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "H"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT93a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT93a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT93a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT94a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT94a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT94a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT94a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT96b",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT96b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT98a",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT98a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT98a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT98a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT98b",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT98b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT100",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT100-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT100",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT100-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT110b",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT110b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT115a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "D",
+        "D",
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT115a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT120",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "A"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT120-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124a",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT123+124a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124a",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT123+124a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124a",
+      "period": "LMIB",
+      "line": 7,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT123+124a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124b",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HT123+124b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124b",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT123+124b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT123+124b",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "E",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT123+124b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT129",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "J",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT129-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HT131a",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HT131a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HTWa1021",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/HTWa1021-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "HTZd157+156",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "E",
+        "F"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/HTZd157+156-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KEWc2",
+      "period": "MMIII",
+      "line": 2,
+      "signs": [
+        "B",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KEWc2-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH5",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "J",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH5-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH6",
+      "period": "LMIB",
+      "line": 8,
+      "signs": [
+        "J",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH6-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH7a",
+      "period": "",
+      "line": 6,
+      "signs": [
+        "J",
+        "E",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH7a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH7a",
+      "period": "",
+      "line": 7,
+      "signs": [
+        "B",
+        "L6"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH7a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH9",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "E",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH9-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH9",
+      "period": "LMIB",
+      "line": 5,
+      "signs": [
+        "E",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH9-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH11",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "K",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH11-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH11",
+      "period": "LMIB",
+      "line": 6,
+      "signs": [
+        "K",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH11-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH13",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "E",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH13-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH16",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "K",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH16-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH17",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH17-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH24",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "L",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH24-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH26",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "E",
+        "L4"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH26-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH56",
+      "period": "LMIB",
+      "line": 1,
+      "signs": [
+        "J",
+        "E",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH56-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH75",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "K",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH75-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH76",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "E",
+        "L6"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH76-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH86",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "A",
+        "B",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/KH86-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "A>B"
+      ]
+    },
+    {
+      "tablet": "KH86",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/KH86-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH91",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "J",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH91-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH96",
+      "period": "",
+      "line": 3,
+      "signs": [
+        "L",
+        "A",
+        "A"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/KH96-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "KH101",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/KH101-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH1b",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "F",
+        "K"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH1b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH3a",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/PH3a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH3a",
+      "period": "",
+      "line": 3,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/PH3a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH3a",
+      "period": "",
+      "line": 3,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/PH3a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH3b",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/PH3b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH7b",
+      "period": "",
+      "line": 4,
+      "signs": [
+        "L",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH7b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH9b",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "J",
+        "J"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH9b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH10",
+      "period": "MMII",
+      "line": 1,
+      "signs": [
+        "L",
+        "L"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH10-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH12a",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "L",
+        "L"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH12a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH12b",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "E",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH12b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH13a",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "E",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH13a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH13c",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "E",
+        "E"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH13c-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH22a",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "J",
+        "J"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/PH22a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "PH26",
+      "period": "MMII",
+      "line": 1,
+      "signs": [
+        "E",
+        "Y",
+        "Y",
+        "Y"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/PH26-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA7b",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "F",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA7b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA8",
+      "period": "LMIB",
+      "line": 2,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/ZA8-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA8",
+      "period": "LMIB",
+      "line": 3,
+      "signs": [
+        "B",
+        "B"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA8-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA8",
+      "period": "LMIB",
+      "line": 4,
+      "signs": [
+        "E",
+        "J"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA8-Facsimile.jpg"
+      ],
+      "preferred_order_violations": [
+        "E>J"
+      ]
+    },
+    {
+      "tablet": "ZA8",
+      "period": "LMIB",
+      "line": 6,
+      "signs": [
+        "B",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/ZA8-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA11a",
+      "period": "",
+      "line": 4,
+      "signs": [
+        "L",
+        "L2"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA11a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA18a",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/ZA18a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA18a",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "D",
+        "D"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/ZA18a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA18a",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "B",
+        "B"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/ZA18a-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "ZA18b",
+      "period": "",
+      "line": 2,
+      "signs": [
+        "J",
+        "E",
+        "L2"
+      ],
+      "near_damage": true,
+      "single_compound_glyph": false,
+      "image_paths": [
+        "images/ZA18b-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    },
+    {
+      "tablet": "LACHZa1",
+      "period": "",
+      "line": 1,
+      "signs": [
+        "J",
+        "E"
+      ],
+      "near_damage": false,
+      "single_compound_glyph": true,
+      "image_paths": [
+        "images/LACHZa1-Facsimile.jpg"
+      ],
+      "preferred_order_violations": []
+    }
+  ],
+  "warning": "Mechanical glyph adjacency only; damage, ligatures, chronology and phrase boundaries need epigraphic review."
+}

@@ -1,0 +1,86 @@
+NLI 577.4/102 — independent visual examination
+27 November 2026
+
+Source and coordinate convention
+
+  NLI image FL169348564 is the face with lines of relatively continuous
+  Hebrew writing. FL169348565 is the opposite face with larger Hebrew
+  characters and exercises. I call these recto and verso, respectively.
+  Images: https://iiif.nli.org.il/IIIFv21/FL169348564/full/full/0/default.jpg
+          https://iiif.nli.org.il/IIIFv21/FL169348565/full/full/0/default.jpg
+  Credit: The National Library of Israel, "Ktiv" Project.
+  The native files are 5428 x 7230. Coordinates below refer to the face as
+  captured at 1800 pixels wide, top-left origin. Multiply by 5428/1800
+  (~3.01556) for the native coordinate. Bounds are (x0, y0, x1, y1).
+
+Ground for observing an erased layer
+
+  I aligned the mirrored recto to verso using matched tears, holes, and
+  edge notches in compare_faces.py. A number of faint rows on verso are
+  at well-separated positions from the opposite face's Hebrew. Row V01
+  below is the cleanest illustration: its marks (mostly y1085–1105)
+  lie in the space between the nearby strong mirrored Hebrew lines
+  (approximately y1050–1065 and y1115–1130). V04 and V05 likewise contain
+  substantial runs of marks between rather than on those lines. Some
+  individual marks do overlap folds, smeared ink or a strongly written
+  stroke. The registration is a comparison aid, not a perfect subtraction.
+  This test addresses simple show-through, not other transfer mechanisms.
+
+Image-first reading
+
+  V01 (950, 1077, 1125, 1113). Several marks are dark in the source even
+  without contrast enhancement. Around x1007 there is a rounded bowl or
+  pair of left-leaning strokes with incomplete boundary. Around x1025
+  there is a cap with a substantial down-left slope. Similar dark-headed
+  slopes occur at x1055 and x1086. A possible cross near x1098 coincides
+  with a fold and is unsafe. Dark linking near the top around x1031–1053
+  could be a ligature or a crease. I did not assign a letter.
+
+  V02 (765, 1310, 1270, 1352). A comparatively long line of slanted and
+  upright stems immediately above a fold (roughly y1333–1340). The fold
+  makes joins to the baseline hard to see. A tear or overtext stroke near
+  x1010 crosses the faded row. Individual letter boundaries are unstable.
+
+  V03 (1020, 1513, 1360, 1558). Unevenly surviving strokes. Rounded or
+  hooked group around x1027–1140, but with texture gaps and uncertain letter
+  boundaries. Large nearby charcoal-dark spots are treated as later ink.
+  Some of this row shares y coordinates with different recto writing.
+
+  V04 (1015, 1565, 1275, 1601). The left portion around x1025–1125 has
+  several separated, consistently inclined stems. Short apparent tops,
+  varying stem lengths and unresolved bowls are visible. None suffices
+  to identify a particular Greek letter. The latter half is interrupted.
+
+  V05 (1088, 1821, 1270, 1862). Near x1100–1140 there appear to be two
+  joined or tightly spaced arch-like marks, and near x1140–1153 a heavier
+  stroke. Scattered ink points disrupt the remainder. Several marks are
+  separated vertically from the mirrored recto words.
+
+  V06 (885, 1868, 1235, 1906). A series of notable slim leaning strokes
+  around x1000–1080. Fold across the later part. Repeated slope does
+  not distinguish between repeated letters and similar pen strokes.
+
+  I tested displayed orientation and 180-degree rotation. The trace
+  preserves neither enough baseline-to-ascender shapes nor secure
+  diacritics to establish direction from these six rows alone. A visual
+  alphabetic string would overstate the evidence. I did not inspect
+  candidate passages as part of this examination.
+
+Reproduction and limits
+
+  inspect_views.py provides local contrast views of each RGB channel and
+  alternative residuals. compare_faces.py compares a given region with the
+  mirrored recto using ten hand identified geometric references. Run
+  'python compare_faces.py 890 1040 1280 1140 --width 850' for V01, or
+  'python compare_faces.py 1020 1450 1390 1900 --width 760' for lower writing.
+  row_strips.py isolates six run images with coarse and fine contrast. The
+  two orientations preserve the labels' original-coordinate values.
+  contrast_ink.py tests an RGB color residual. The green-band view is
+  usually cleaner; subtraction of neutral dark ink did not restore letters.
+  Heavy enhancement emphasizes isolated paper damage as well as ink.
+  No image layer has been generated or inpainted.
+
+  The NLI catalogue also points to a Ktiv alternate-version viewer.
+  On this check it emitted an error, and the two catalogue manifest
+  endpoints returned HTTP 403. Only the two public RGB photos above were
+  examined. An additional exposure or spectral data are not confirmed.

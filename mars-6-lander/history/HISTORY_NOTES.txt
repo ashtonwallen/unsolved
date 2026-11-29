@@ -1,0 +1,76 @@
+Mars 6 historical candidates
+November 28, 2026
+
+Gromov's 2013 object and the 2018 crater
+
+Anton Gromov posted his candidate on April 13, 2013. He described a form he thought resembled a lander still attached to its retrorocket and adjacent dark marks he interpreted as chains. He reported seeing neither the parachute nor the braking cone in the available vicinity. The original 407 × 351 image is still accessible at his personal server. Its separate context screenshot on Clip2Net now returns a hosting placeholder.
+
+The March 12, 2014 IKI release reproduced the candidate as Figure 1. Egorov's February 2016 retrospective reproduced the same patch. The 2018 Tsifra simulation report shows it again in Figure 11, with a scale bar and a link to the PDS observation PSP_003894_1560. The three compact features and surrounding ripples match in all four crops. A similarity fit from the 2018 figure to the original 2014 IKI JPEG gave 473 inliers from 496 SIFT ratio matches at a 2-pixel threshold. The 2018 proposed crater is the same site as the earlier proposed hardware and should not be counted as an independent lead.
+
+The 2018 simulation estimated diameters of 3.5–4.2 m in its harder model ground and 4.6–5.5 m in its softer model ground. Its Figure 11 describes a roughly 4 m pit and a second spot approximately 9 m away. Matching those dimensions identifies a possible impact morphology, with uncertain ground and impact assumptions and no estimate of how commonly a comparable pair occurs naturally.
+
+Original forum post https://forum.novosti-kosmonavtiki.ru/index.php?msg=1058933
+Original image http://tossha.ru/m6c1.png
+IKI release https://press.cosmos.ru/sorok-let-posadki-marsa-6
+IKI Figure 1 https://press.cosmos.ru/sites/default/files/pics/gromov.jpg
+Egorov retrospective https://zelenyikot.com/mars-6/
+Engineering report https://multiphysics.ru/stati/proekty/modelirovanie-padeniia-spuskaemogo-apparata-mars-6.htm
+July 2018 follow-up request https://nplus1.ru/blog/2018/07/21/mars-6-was-founded-or-no
+
+Image registration and location
+
+The map-projected QLOOK of the 2007 RED observation and detached PDS label are the reference. A multiscale, high-pass normalized cross correlation with the full IKI crop estimated an original-to-observation scale of 0.502 and 0 degrees rotation. The winning NCC was 0.8965. The next tried distinct location scored 0.1572. The PDS scene label defines equirectangular map resolution 236934.25865572 pixels/degree, standard parallel -20 degrees, longitude origin 180 degrees E, and 0.25 m projected pixels. QLOOK and RDR label dimensions are both 26189 samples × 43596 lines.
+
+With zero-based observation pixel-center coordinates x, y, use:
+    latitude = -(y - LINE_PROJECTION_OFFSET) / MAP_RESOLUTION
+    east_lon = 180 + (x - SAMPLE_PROJECTION_OFFSET) / (MAP_RESOLUTION * cos(20°))
+
+The original image centers are visually nominated, so extra decimals below enable reproduction rather than implying corresponding absolute pointing accuracy.
+
+Feature                                        2007 RDR zero-based x, y
+1. Left dark depression                       24148.818, 37133.673
+2. Middle dark point                         ~24179.945, 37140.200
+3. Right bright-dark feature                  ~24200.027, 37151.747
+
+The center of feature 1 is 23.822816° S planetocentric, 340.560678° E. The 2007 COG location re-matches the QLOOK terrain at NCC 0.936. Estimated full-resolution QLOOK pixel positions and COG pixel coordinates are in the registration receipts.
+
+The original product uses the spacecraft pointing attached to the PDS observation. The absolute position may have tens of meters of geolocation uncertainty, as the shifts between images demonstrate. Precise recovery of small relative positions uses registration, not a nominal coordinate lookup.
+
+2007 observation https://www.uahirise.org/PSP_003894_1560
+PDS source label https://hirise-pds.lpl.arizona.edu/PDS/RDR/PSP/ORB_003800_003899/PSP_003894_1560/PSP_003894_1560_RED.LBL
+PDS map QLOOK https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_003800_003899/PSP_003894_1560/PSP_003894_1560_RED.QLOOK.JP2
+USGS uncontrolled HiRISE products https://doi.org/10.5066/P944DLP8
+
+Repeat images and color
+
+The 2007 scene and three later observations cover this candidate. Aligning on surrounding terrain visually resolves the same three main features in August 2014, December 2017 and September 2018. The fitted anchor RMS residuals are 1.23, 0.39 and 1.08 pixels on the 0.25 m comparison grid. The December 2017 source has approximately half-meter sampling before upsampling. See gromov-registered-red.png. The 2018 repeat still does not resolve recognizable lander geometry, a parachute, or a braking shield at the cropped site. The bright-dark pattern is embedded in consistent local topography. Multiple views establish that it is a persistent surface feature with no obvious morphology unique to spacecraft. A natural microcrater, a rock with a shadow, and ordinary terrain interfaces remain plausible interpretations of portions of the patch. No clear radial ejecta pattern is resolved in these crops.
+
+To check the blue-green and near-infrared appearance of feature 3, the physical I/F scale/offset were applied to each band's public USGS data. The 5 × 5 averaged feature patch was compared to non-overlapping 5 × 5 patches in the same frame (face-to-face spacing five pixels), excluding 20 native pixels around the feature and keeping red I/F within ±4%. These samples are local controls and may remain spatially correlated. A second set extends from 20 to 193 native pixels and requires the local red gradient direction to agree within 45 degrees and gradient magnitude within 0.5–2 times that of the feature. Nodata and near-zero DNs are excluded.
+
+Date        ratio       feature  local median  n    gradient-matched median  n
+Aug 2014    IR/RED       0.9814     1.0155     144            1.0150          48
+Sep 2018    BG/RED       0.5398     0.5232     936            0.5230          13
+
+The 2014 ratio is below all 48 analogous gradient controls, and its IR/RED stays within the lowest 1.4% of the full matched-red controls under tested ±2 native pixel center shifts. The 2018 ratio exceeds all 13 analogous gradient controls and stays above the 90th percentile of the whole brightness-matched comparator under those shifts. The 2014 BG/RED has an ordinary nominal rank of 62.5% in its matched-red set. The 2017 nominal ratios differ from local controls but are more sensitive to plausible shifts on its coarser grid. The visible bands have different sampling and may mix bright faces with adjacent shadow differently. Since the strongest contrasts differ by band and geometry across years, these measurements neither identify a material nor favor a spacecraft interpretation by themselves.
+
+2014 repeat https://www.uahirise.org/ESP_037703_1560
+2017 repeat https://www.uahirise.org/ESP_053329_1560
+2018 repeat https://www.uahirise.org/ESP_056982_1560
+
+Konkov's candidate
+
+IKI Figure 2 credits Georgy Konkov for a separate candidate group photographed at nearly half the resolution of Gromov's. Its original source panel is available and is saved here. The two red annotations are centered near x,y=(148,132) and (462,394) in the 700 × 600 crop. The northern annotation covers a small dark spot. The southern annotation covers several dark and bright markings. The caption supplies no parent observation or map coordinates. The source terrain differs from the Gromov crop.
+
+The three 0.5 m projected-scale frames in Egorov's original six-frame list were screened at eightfold reduction for template scales 0.25–1.10 and near-north-up or reversed orientations, then refined at full resolution around the best distinct coarse maxima. No reliable match was recovered. Fine NCC maxima were 0.267 (ESP_026943_1560), 0.270 (ESP_031822_1560), and 0.264 (ESP_026376_1555). The scan was bounded by those three observations and the tested template scales and rotations. The archived volunteer registry linked from Egorov's post has 70 catalog pages. The likely first-frame and unlabeled pages contained no explicit attribution found in this pass. Eleven live screencaps from those pages were compared by SIFT, with at most two inliers against IKI Figure 2. The source observation and planetographic location of Konkov's circles remain unresolved.
+
+IKI Figure 2 https://press.cosmos.ru/sites/default/files/pics/konkov1.png
+Original six-frame volunteer list https://zelenyikot.com/searchmars6/
+Archived volunteer registry https://web.archive.org/web/20140317223320/http://www.veefore.ru/mars.php
+
+Replay
+
+Python 3.12 with numpy, opencv-python-headless, Pillow and rasterio.
+register_gromov.py registers the IKI crop to inputs/PSP_003894_1560_RED.QLOOK.JP2.
+compare_gromov.py reads public USGS COG windows and produces aligned repeat panels.
+inspect_gromov_colors.py measures feature 3 against local brightness and gradient controls.
+register_konkov.py scans the three contemporary 0.5 m nominal frames from the original volunteer search list.

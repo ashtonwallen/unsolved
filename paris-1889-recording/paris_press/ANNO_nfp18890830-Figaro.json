@@ -1,0 +1,97 @@
+{
+  "hitTime": 180,
+  "totalHits": 4,
+  "textQuery": "\"Figaro\"",
+  "id": {
+    "acronym": "nfp",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-30"
+    }
+  },
+  "totalHitsInSnippets": 4,
+  "snippetPages": [
+    {
+      "page": 6,
+      "pageLabel": "6",
+      "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Figaro%22&ref=anno-search&seite=6",
+      "snippets": [
+        {
+          "page": 6,
+          "pageLabel": "6",
+          "text": "...diese Anklage nicht ausbleiben.<br/>sEdison iu Pari&raquo;! Der <span class=\"snp_txt_hl\">&bdquo;Figaro&quot;</span> gab am 27. d. m<br/>Ehren Edison'&laquo; eine Soiree, zu der sich die Spitzen de&laquo; Tont-...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_nfp18890830/image/00000006.tif?hash=5af078d39f1681795824f47dbbbec13c59557c6cc261193d773908fe2e928319329f9ab8be9a5ac9e0a43bf1345a&iiif=/ANNO_nfp18890830/00000006.tif/2233,772,1061,170/424,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Figaro%22&ref=anno-search&seite=6",
+          "imageWidth": 3386,
+          "imageHeight": 5212,
+          "area": {
+            "left": 893,
+            "top": 308,
+            "right": 1317,
+            "bottom": 376
+          },
+          "highlights": [
+            {
+              "left": 234,
+              "top": 29,
+              "right": 309,
+              "bottom": 44
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "pageLabel": "6",
+          "text": "...Zwischenpausen vernebnien lie&szlig;. Der Phonograph sprach zuerst<br/>folgende-, ihm vom Chef-Redacteur des <span class=\"snp_txt_hl\">&bdquo;Figaro&quot;</span> dictirte&laquo; Compli&laquo;<br/>ment: &bdquo;DaS Journal <span class=\"snp_txt_hl\">&bdquo;Figaro&quot;,</span> sowie seine Freunde, Schrift,<br/>stellcr, K&uuml;nstler und Gelehrte, sie Alle entbieten dem ber&uuml;hmte&raquo;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_nfp18890830/image/00000006.tif?hash=5af078d39f1681795824f47dbbbec13c59557c6cc261193d773908fe2e928319329f9ab8be9a5ac9e0a43bf1345a&iiif=/ANNO_nfp18890830/00000006.tif/2231,1052,1062,197/424,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Figaro%22&ref=anno-search&seite=6",
+          "imageWidth": 3386,
+          "imageHeight": 5212,
+          "area": {
+            "left": 892,
+            "top": 420,
+            "right": 1317,
+            "bottom": 499
+          },
+          "highlights": [
+            {
+              "left": 256,
+              "top": 24,
+              "right": 310,
+              "bottom": 39
+            },
+            {
+              "left": 152,
+              "top": 39,
+              "right": 211,
+              "bottom": 54
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "pageLabel": "6",
+          "text": "...E&laquo; lebe Edison!&quot; Der Phonograph antwortete hierauf mit einem<br/>Complimentc Edison'&laquo; f&uuml;r de&raquo; <span class=\"snp_txt_hl\">&bdquo;Figaro&quot;,</span> &raquo;vrlcher mit eine&raquo;<br/>Hurrah f&uuml;r da&laquo; Boulevardblatt schlo&szlig;....",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_nfp18890830/image/00000006.tif?hash=5af078d39f1681795824f47dbbbec13c59557c6cc261193d773908fe2e928319329f9ab8be9a5ac9e0a43bf1345a&iiif=/ANNO_nfp18890830/00000006.tif/2229,1395,1064,157/425,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/nfp18890830?query=%22Figaro%22&ref=anno-search&seite=6",
+          "imageWidth": 3386,
+          "imageHeight": 5212,
+          "area": {
+            "left": 891,
+            "top": 558,
+            "right": 1317,
+            "bottom": 620
+          },
+          "highlights": [
+            {
+              "left": 222,
+              "top": 24,
+              "right": 282,
+              "bottom": 40
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

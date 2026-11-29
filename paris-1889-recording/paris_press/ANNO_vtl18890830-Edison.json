@@ -1,0 +1,74 @@
+{
+  "hitTime": 434,
+  "totalHits": 3,
+  "textQuery": "\"Edison\"",
+  "id": {
+    "acronym": "vtl",
+    "owner": "ANNO",
+    "annoDate": {
+      "date": "1889-08-30"
+    }
+  },
+  "totalHitsInSnippets": 3,
+  "snippetPages": [
+    {
+      "page": 5,
+      "pageLabel": "5",
+      "openURL": "http://data.onb.ac.at/ANNO/vtl18890830?query=%22Edison%22&ref=anno-search&seite=5",
+      "snippets": [
+        {
+          "page": 5,
+          "pageLabel": "5",
+          "text": "...sei. Ais der Correspondent des genannten Blattes bei<br/>Pasteur weilte, war der ber&uuml;hmte <span class=\"snp_txt_hl\">Edison</span> dort zu Gaste.<br/><span class=\"snp_txt_hl\">Edison</span> sagte, er freue sich ganz au&szlig;erordentlich, Wien<br/>kennen zu lernen; er werde in allern&auml;chster Zeit nach Wien...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_vtl18890830/image/00000005.tif?hash=5af078d09f16817f215f8408b0bec13c59557c6cc262193d773908fe2e928319329f9ab8be9a5ac9e0a4db48e476&iiif=/ANNO_vtl18890830/00000005.tif/1136,2679,1029,205/411,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/vtl18890830?query=%22Edison%22&ref=anno-search&seite=5",
+          "imageWidth": 3360,
+          "imageHeight": 4727,
+          "area": {
+            "left": 454,
+            "top": 1071,
+            "right": 866,
+            "bottom": 1153
+          },
+          "highlights": [
+            {
+              "left": 242,
+              "top": 25,
+              "right": 301,
+              "bottom": 40
+            },
+            {
+              "left": 8,
+              "top": 37,
+              "right": 51,
+              "bottom": 54
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "pageLabel": "5",
+          "text": "...kommen, um sich mehrere Tage daselbst aufzuhalten. Die<br/>Eischeinung <span class=\"snp_txt_hl\">Edison's</span> ist au&szlig;erordentlich sympathisch. Er<br/>hat eine unverkennbare &Auml;hnlichkeit mit Napoleon I.. ob&shy;...",
+          "imageURL": "https://digital.onb.ac.at/rep/access/ANNO_vtl18890830/image/00000005.tif?hash=5af078d09f16817f215f8408b0bec13c59557c6cc262193d773908fe2e928319329f9ab8be9a5ac9e0a4db48e476&iiif=/ANNO_vtl18890830/00000005.tif/1136,2839,1030,166/412,/0/default.jpg",
+          "openURL": "http://data.onb.ac.at/ANNO/vtl18890830?query=%22Edison%22&ref=anno-search&seite=5",
+          "imageWidth": 3360,
+          "imageHeight": 4727,
+          "area": {
+            "left": 454,
+            "top": 1135,
+            "right": 866,
+            "bottom": 1202
+          },
+          "highlights": [
+            {
+              "left": 91,
+              "top": 24,
+              "right": 145,
+              "bottom": 38
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

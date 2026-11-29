@@ -1,0 +1,20 @@
+[
+  {
+    "observation": "ESP_026943_1560",
+    "ncc": 0.2669154107570648,
+    "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_026943_1560_RED/ESP_026943_1560_RED.tif",
+    "match_accepted": false
+  },
+  {
+    "observation": "ESP_031822_1560",
+    "ncc": 0.2698511779308319,
+    "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_031822_1560_RED/ESP_031822_1560_RED.tif",
+    "match_accepted": false
+  },
+  {
+    "observation": "ESP_026376_1555",
+    "ncc": 0.26367607712745667,
+    "url": "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/hirise/uncontrolled/ESP_026376_1555_RED/ESP_026376_1555_RED.tif",
+    "match_accepted": false
+  }
+]

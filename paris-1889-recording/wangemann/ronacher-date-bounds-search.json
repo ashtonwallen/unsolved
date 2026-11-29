@@ -1,0 +1,3158 @@
+{
+  "queries": [
+    [
+      [
+        "Tacianu",
+        "1889-10-24",
+        "1889-11-08"
+      ],
+      [
+        {
+          "docId": "ANNO_wmj18891104",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-04"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891104?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891104",
+          "displayTitle": "Wiener Montags-Journal 4. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_dvb18891103",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891103?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891103",
+          "displayTitle": "Deutsches Volksblatt 3. November 1889",
+          "pageCount": 26,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891101",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891101?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891101",
+          "displayTitle": "Deutsches Volksblatt 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891027",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-27"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891027?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891027",
+          "displayTitle": "Deutsches Volksblatt 27. Oktober 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891107",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-07"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891107?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891107",
+          "displayTitle": "Die Presse 7. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_dvb18891025",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891025?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891025",
+          "displayTitle": "Deutsches Volksblatt 25. Oktober 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891106",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-06"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891106?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891106",
+          "displayTitle": "Deutsches Volksblatt 6. November 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        }
+      ]
+    ],
+    [
+      [
+        "Tacian*",
+        "1889-10-24",
+        "1889-11-08"
+      ],
+      [
+        {
+          "docId": "ANNO_dvb18891025",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891025?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891025",
+          "displayTitle": "Deutsches Volksblatt 25. Oktober 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891106",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-06"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891106?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891106",
+          "displayTitle": "Deutsches Volksblatt 6. November 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891027",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-27"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891027?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891027",
+          "displayTitle": "Deutsches Volksblatt 27. Oktober 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_wmj18891104",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-04"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891104?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891104",
+          "displayTitle": "Wiener Montags-Journal 4. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_apr18891107",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-07"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891107?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891107",
+          "displayTitle": "Die Presse 7. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_dvb18891101",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891101?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891101",
+          "displayTitle": "Deutsches Volksblatt 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891103",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891103?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891103",
+          "displayTitle": "Deutsches Volksblatt 3. November 1889",
+          "pageCount": 26,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        }
+      ]
+    ],
+    [
+      [
+        "Tatian*",
+        "1889-10-24",
+        "1889-11-08"
+      ],
+      []
+    ],
+    [
+      [
+        "Ronacher AND Belorini",
+        "1889-10-24",
+        "1889-11-08"
+      ],
+      [
+        {
+          "docId": "ANNO_wmj18891104",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-04"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891104?query=%22Ronacher%22+%22Belorini%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891104",
+          "displayTitle": "Wiener Montags-Journal 4. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        }
+      ]
+    ],
+    [
+      [
+        "Ronacher AND Pasqualinos",
+        "1889-10-24",
+        "1889-11-04"
+      ],
+      [
+        {
+          "docId": "ANNO_wmj18891104",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-04"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891104?query=%22Ronacher%22+%22Pasqualinos%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891104",
+          "displayTitle": "Wiener Montags-Journal 4. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_apr18891101",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891101?query=%22Ronacher%22+%22Pasqualinos%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891101",
+          "displayTitle": "Die Presse 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        }
+      ]
+    ],
+    [
+      [
+        "Ronacher AND Gesangsquartett",
+        "1889-10-24",
+        "1889-11-04"
+      ],
+      [
+        {
+          "docId": "ANNO_apr18891101",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891101?query=%22Ronacher%22+%22Gesangsquartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891101",
+          "displayTitle": "Die Presse 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        }
+      ]
+    ],
+    [
+      [
+        "Ronacher AND Quartett",
+        "1889-10-26",
+        "1889-11-04"
+      ],
+      [
+        {
+          "docId": "ANNO_nwg18891103",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891103?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891103",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 3. November 1889",
+          "pageCount": 32,
+          "totalHitsInDoc": 8,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_nwg18891101",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891101?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891101",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 1. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_apr18891101",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891101?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891101",
+          "displayTitle": "Die Presse 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_waz18891026",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-26"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891026?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891026",
+          "displayTitle": "Wiener Allgemeine Zeitung 26. Oktober 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_nwg18891028",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-28"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891028?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891028",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 28. Oktober 1889",
+          "pageCount": 12,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.3.2018"
+        },
+        {
+          "docId": "ANNO_nwg18891030",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-30"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891030?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891030",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 30. Oktober 1889",
+          "pageCount": 28,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.3.2018"
+        },
+        {
+          "docId": "ANNO_nfp18891103",
+          "uid": {
+            "acronym": "nfp",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nfp18891103?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nfp18891103",
+          "displayTitle": "Neue Freie Presse 3. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "30.6.2008"
+        },
+        {
+          "docId": "ANNO_nwg18891031",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891031?query=%22Ronacher%22+%22Quartett%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891031",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 31. Oktober 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.3.2018"
+        }
+      ]
+    ],
+    [
+      [
+        "Tacianu",
+        "1889-12-28",
+        "1890-01-31"
+      ],
+      [
+        {
+          "docId": "ANNO_wmj18891230",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-30"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891230?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891230",
+          "displayTitle": "Wiener Montags-Journal 30. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_wsb18900105",
+          "uid": {
+            "acronym": "wsb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wsb18900105?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wsb18900105",
+          "displayTitle": "Wiener Salonblatt 5. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.9.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891229",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-29"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891229?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891229",
+          "displayTitle": "Deutsches Volksblatt 29. Dezember 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_waz18891231",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891231?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891231",
+          "displayTitle": "Wiener Allgemeine Zeitung 31. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_dvb18900105",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900105?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900105",
+          "displayTitle": "Deutsches Volksblatt 5. Jänner 1890",
+          "pageCount": 22,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891231",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891231?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891231",
+          "displayTitle": "Deutsches Volksblatt 31. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900110",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900110?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900110",
+          "displayTitle": "Deutsches Volksblatt 10. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900112",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900112?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900112",
+          "displayTitle": "Deutsches Volksblatt 12. Jänner 1890",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900109",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900109?query=%22Tacianu%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900109",
+          "displayTitle": "Deutsches Volksblatt 9. Jänner 1890",
+          "pageCount": 18,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        }
+      ]
+    ],
+    [
+      [
+        "Tacian*",
+        "1889-12-28",
+        "1890-01-31"
+      ],
+      [
+        {
+          "docId": "ANNO_dvb18891229",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-29"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891229?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891229",
+          "displayTitle": "Deutsches Volksblatt 29. Dezember 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900112",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900112?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900112",
+          "displayTitle": "Deutsches Volksblatt 12. Jänner 1890",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900105",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900105?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900105",
+          "displayTitle": "Deutsches Volksblatt 5. Jänner 1890",
+          "pageCount": 22,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900110",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900110?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900110",
+          "displayTitle": "Deutsches Volksblatt 10. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900109",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900109?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900109",
+          "displayTitle": "Deutsches Volksblatt 9. Jänner 1890",
+          "pageCount": 18,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_wmj18891230",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-30"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891230?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891230",
+          "displayTitle": "Wiener Montags-Journal 30. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_wsb18900105",
+          "uid": {
+            "acronym": "wsb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wsb18900105?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wsb18900105",
+          "displayTitle": "Wiener Salonblatt 5. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.9.2012"
+        },
+        {
+          "docId": "ANNO_nfp18900118",
+          "uid": {
+            "acronym": "nfp",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-18"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nfp18900118?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nfp18900118",
+          "displayTitle": "Neue Freie Presse 18. Jänner 1890",
+          "pageCount": 20,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.9.2003"
+        },
+        {
+          "docId": "ANNO_waz18900114",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-14"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18900114?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18900114",
+          "displayTitle": "Wiener Allgemeine Zeitung 14. Jänner 1890",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.10.2022"
+        },
+        {
+          "docId": "ANNO_waz18900114",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-14"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18900114?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18900114",
+          "displayTitle": "Wiener Allgemeine Zeitung 14. Jänner 1890",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.10.2022"
+        },
+        {
+          "docId": "ANNO_waz18891231",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891231?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891231",
+          "displayTitle": "Wiener Allgemeine Zeitung 31. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_dvb18900102",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-02"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900102?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900102",
+          "displayTitle": "Deutsches Volksblatt 2. Jänner 1890",
+          "pageCount": 12,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891231",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891231?query=Tacian*&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891231",
+          "displayTitle": "Deutsches Volksblatt 31. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 1,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        }
+      ]
+    ],
+    [
+      [
+        "Damenquartett AND Ronacher",
+        "1889-12-21",
+        "1890-01-31"
+      ],
+      [
+        {
+          "docId": "ANNO_wmj18900120",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-20"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18900120?query=%22Damenquartett%22+%22Ronacher%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18900120",
+          "displayTitle": "Wiener Montags-Journal 20. Jänner 1890",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_apr18891229",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-29"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891229?query=%22Damenquartett%22+%22Ronacher%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891229",
+          "displayTitle": "Die Presse 29. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        }
+      ]
+    ],
+    [
+      [
+        "Tacianu AND Lieder",
+        "1889-10-01",
+        "1890-02-01"
+      ],
+      [
+        {
+          "docId": "ANNO_wcc18891110",
+          "uid": {
+            "acronym": "wcc",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wcc18891110?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wcc18891110",
+          "displayTitle": "Wiener Caricaturen 10. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.12.2010"
+        },
+        {
+          "docId": "ANNO_wmj18891104",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-04"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891104?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891104",
+          "displayTitle": "Wiener Montags-Journal 4. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_okc18891115",
+          "uid": {
+            "acronym": "okc",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-15"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/okc18891115?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_okc18891115",
+          "displayTitle": "Österreichische Kunst-Chronik 15. November 1889",
+          "pageCount": 32,
+          "totalHitsInDoc": 8,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "10.9.2014"
+        },
+        {
+          "docId": "ANNO_dvb18891208",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-08"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891208?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891208",
+          "displayTitle": "Deutsches Volksblatt 8. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900105",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900105?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900105",
+          "displayTitle": "Deutsches Volksblatt 5. Jänner 1890",
+          "pageCount": 22,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_waz18891231",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891231?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891231",
+          "displayTitle": "Wiener Allgemeine Zeitung 31. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_dvb18891103",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891103?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891103",
+          "displayTitle": "Deutsches Volksblatt 3. November 1889",
+          "pageCount": 26,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891201",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891201?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891201",
+          "displayTitle": "Deutsches Volksblatt 1. Dezember 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891101",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891101?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891101",
+          "displayTitle": "Deutsches Volksblatt 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891101",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891101?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891101",
+          "displayTitle": "Deutsches Volksblatt 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891231",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891231?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891231",
+          "displayTitle": "Deutsches Volksblatt 31. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891206",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-06"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891206?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891206",
+          "displayTitle": "Deutsches Volksblatt 6. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900110",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900110?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900110",
+          "displayTitle": "Deutsches Volksblatt 10. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891205",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891205?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891205",
+          "displayTitle": "Deutsches Volksblatt 5. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891225",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891225?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891225",
+          "displayTitle": "Deutsches Volksblatt 25. Dezember 1889",
+          "pageCount": 28,
+          "totalHitsInDoc": 11,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891119",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891119?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891119",
+          "displayTitle": "Deutsches Volksblatt 19. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891215",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-15"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891215?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891215",
+          "displayTitle": "Deutsches Volksblatt 15. Dezember 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_pel18891119",
+          "uid": {
+            "acronym": "pel",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/pel18891119?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_pel18891119",
+          "displayTitle": "Pester Lloyd 19. November 1889",
+          "pageCount": 10,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Budapest (Ofenpest, Ofen-Pest)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "16.11.2023"
+        },
+        {
+          "docId": "ANNO_dvb18891124",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-24"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891124?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891124",
+          "displayTitle": "Deutsches Volksblatt 24. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891119",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891119?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891119",
+          "displayTitle": "Die Presse 19. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_dvb18900112",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900112?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900112",
+          "displayTitle": "Deutsches Volksblatt 12. Jänner 1890",
+          "pageCount": 20,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900109",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900109?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900109",
+          "displayTitle": "Deutsches Volksblatt 9. Jänner 1890",
+          "pageCount": 18,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891107",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-07"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891107?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891107",
+          "displayTitle": "Die Presse 7. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_nwg18891009",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891009?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891009",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 9. Oktober 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.3.2018"
+        },
+        {
+          "docId": "ANNO_nwg18891212",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891212?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891212",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 12. Dezember 1889",
+          "pageCount": 28,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_apr18891211",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-11"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891211?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891211",
+          "displayTitle": "Die Presse 11. Dezember 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_nwg18891225",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891225?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891225",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 25. Dezember 1889",
+          "pageCount": 32,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_nfp18891110",
+          "uid": {
+            "acronym": "nfp",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nfp18891110?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nfp18891110",
+          "displayTitle": "Neue Freie Presse 10. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "30.6.2008"
+        },
+        {
+          "docId": "ANNO_dvb18891221",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-21"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891221?query=%22Tacianu%22+%22Lieder%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891221",
+          "displayTitle": "Deutsches Volksblatt 21. Dezember 1889",
+          "pageCount": 38,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        }
+      ]
+    ],
+    [
+      [
+        "Tacianu AND Letzte",
+        "1889-10-01",
+        "1890-02-01"
+      ],
+      [
+        {
+          "docId": "ANNO_wcc18891110",
+          "uid": {
+            "acronym": "wcc",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wcc18891110?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wcc18891110",
+          "displayTitle": "Wiener Caricaturen 10. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.12.2010"
+        },
+        {
+          "docId": "ANNO_bom18891110",
+          "uid": {
+            "acronym": "bom",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/bom18891110?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_bom18891110",
+          "displayTitle": "Die Bombe 10. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "1.9.2003"
+        },
+        {
+          "docId": "ANNO_wmj18891118",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-18"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891118?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891118",
+          "displayTitle": "Wiener Montags-Journal 18. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_wmj18891230",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-30"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891230?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891230",
+          "displayTitle": "Wiener Montags-Journal 30. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_wmj18891111",
+          "uid": {
+            "acronym": "wmj",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-11"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wmj18891111?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wmj18891111",
+          "displayTitle": "Wiener Montags-Journal 11. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "17.4.2013"
+        },
+        {
+          "docId": "ANNO_wsb18900105",
+          "uid": {
+            "acronym": "wsb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/wsb18900105?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_wsb18900105",
+          "displayTitle": "Wiener Salonblatt 5. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 2,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.9.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891118",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-18"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891118?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891118",
+          "displayTitle": "Deutsches Volksblatt 18. November 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891208",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-08"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891208?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891208",
+          "displayTitle": "Deutsches Volksblatt 8. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891205",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891205?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891205",
+          "displayTitle": "Die Presse 5. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_apr18891205",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891205?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891205",
+          "displayTitle": "Die Presse 5. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_okc18891115",
+          "uid": {
+            "acronym": "okc",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-15"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/okc18891115?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_okc18891115",
+          "displayTitle": "Österreichische Kunst-Chronik 15. November 1889",
+          "pageCount": 32,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "10.9.2014"
+        },
+        {
+          "docId": "ANNO_dvb18891229",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-29"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891229?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891229",
+          "displayTitle": "Deutsches Volksblatt 29. Dezember 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_waz18891231",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891231?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891231",
+          "displayTitle": "Wiener Allgemeine Zeitung 31. Dezember 1889",
+          "pageCount": 8,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_dvb18900105",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900105?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900105",
+          "displayTitle": "Deutsches Volksblatt 5. Jänner 1890",
+          "pageCount": 22,
+          "totalHitsInDoc": 8,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891201",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891201?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891201",
+          "displayTitle": "Deutsches Volksblatt 1. Dezember 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891103",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-03"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891103?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891103",
+          "displayTitle": "Deutsches Volksblatt 3. November 1889",
+          "pageCount": 26,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_waz18891208",
+          "uid": {
+            "acronym": "waz",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-08"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/waz18891208?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_waz18891208",
+          "displayTitle": "Wiener Allgemeine Zeitung 8. Dezember 1889",
+          "pageCount": 12,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "31.8.2018"
+        },
+        {
+          "docId": "ANNO_dvb18891205",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-05"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891205?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891205",
+          "displayTitle": "Deutsches Volksblatt 5. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 11,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891101",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-01"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891101?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891101",
+          "displayTitle": "Deutsches Volksblatt 1. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891115",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-15"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891115?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891115",
+          "displayTitle": "Deutsches Volksblatt 15. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891231",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-31"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891231?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891231",
+          "displayTitle": "Deutsches Volksblatt 31. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 10,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891206",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-06"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891206?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891206",
+          "displayTitle": "Deutsches Volksblatt 6. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 9,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900110",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900110?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900110",
+          "displayTitle": "Deutsches Volksblatt 10. Jänner 1890",
+          "pageCount": 16,
+          "totalHitsInDoc": 9,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891027",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-27"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891027?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891027",
+          "displayTitle": "Deutsches Volksblatt 27. Oktober 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891119",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891119?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891119",
+          "displayTitle": "Deutsches Volksblatt 19. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891212",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891212?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891212",
+          "displayTitle": "Die Presse 12. Dezember 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_dvb18900112",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900112?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900112",
+          "displayTitle": "Deutsches Volksblatt 12. Jänner 1890",
+          "pageCount": 20,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18900109",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1890-01-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18900109?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18900109",
+          "displayTitle": "Deutsches Volksblatt 9. Jänner 1890",
+          "pageCount": 18,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891025",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891025?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891025",
+          "displayTitle": "Deutsches Volksblatt 25. Oktober 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 11,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "22.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891119",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891119?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891119",
+          "displayTitle": "Die Presse 19. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_apr18891107",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-07"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891107?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891107",
+          "displayTitle": "Die Presse 7. November 1889",
+          "pageCount": 16,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_dvb18891106",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-06"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891106?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891106",
+          "displayTitle": "Deutsches Volksblatt 6. November 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_dvb18891215",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-15"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891215?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891215",
+          "displayTitle": "Deutsches Volksblatt 15. Dezember 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_pel18891119",
+          "uid": {
+            "acronym": "pel",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-19"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/pel18891119?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_pel18891119",
+          "displayTitle": "Pester Lloyd 19. November 1889",
+          "pageCount": 10,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Budapest (Ofenpest, Ofen-Pest)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "16.11.2023"
+        },
+        {
+          "docId": "ANNO_dvb18891110",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891110?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891110",
+          "displayTitle": "Deutsches Volksblatt 10. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 7,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_nwg18891009",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-10-09"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891009?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891009",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 9. Oktober 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "28.3.2018"
+        },
+        {
+          "docId": "ANNO_dvb18891124",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-24"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891124?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891124",
+          "displayTitle": "Deutsches Volksblatt 24. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_apr18891211",
+          "uid": {
+            "acronym": "apr",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-11"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/apr18891211?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_apr18891211",
+          "displayTitle": "Die Presse 11. Dezember 1889",
+          "pageCount": 20,
+          "totalHitsInDoc": 6,
+          "places": [
+            "Wien",
+            "Brno (Brünn)"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "25.2.2008"
+        },
+        {
+          "docId": "ANNO_nwg18891212",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-12"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891212?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891212",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 12. Dezember 1889",
+          "pageCount": 28,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_dvb18891225",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891225?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891225",
+          "displayTitle": "Deutsches Volksblatt 25. Dezember 1889",
+          "pageCount": 28,
+          "totalHitsInDoc": 5,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_nwg18891225",
+          "uid": {
+            "acronym": "nwg",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-25"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nwg18891225?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nwg18891225",
+          "displayTitle": "Neues Wiener Tagblatt (Tages-Ausgabe) 25. Dezember 1889",
+          "pageCount": 32,
+          "totalHitsInDoc": 4,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "3.4.2018"
+        },
+        {
+          "docId": "ANNO_dvb18891221",
+          "uid": {
+            "acronym": "dvb",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-12-21"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/dvb18891221?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_dvb18891221",
+          "displayTitle": "Deutsches Volksblatt 21. Dezember 1889",
+          "pageCount": 38,
+          "totalHitsInDoc": 10,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "23.11.2012"
+        },
+        {
+          "docId": "ANNO_nfp18891110",
+          "uid": {
+            "acronym": "nfp",
+            "owner": "ANNO",
+            "annoDate": {
+              "date": "1889-11-10"
+            }
+          },
+          "openUrl": "http://data.onb.ac.at/ANNO/nfp18891110?query=%22Tacianu%22+%22Letzte%22&ref=anno-search",
+          "thumbnailURL": "https://digital.onb.ac.at/rep/access/thumbnail/ANNO_nfp18891110",
+          "displayTitle": "Neue Freie Presse 10. November 1889",
+          "pageCount": 24,
+          "totalHitsInDoc": 3,
+          "places": [
+            "Wien"
+          ],
+          "languages": [
+            "Deutsch"
+          ],
+          "type": "Zeitung",
+          "indexDate": "30.6.2008"
+        }
+      ]
+    ]
+  ],
+  "snippets": [
+    [
+      "ANNO_wmj18891104",
+      []
+    ],
+    [
+      "ANNO_dvb18891103",
+      []
+    ],
+    [
+      "ANNO_dvb18891101",
+      []
+    ],
+    [
+      "ANNO_dvb18891027",
+      []
+    ],
+    [
+      "ANNO_apr18891107",
+      []
+    ],
+    [
+      "ANNO_dvb18891025",
+      []
+    ],
+    [
+      "ANNO_dvb18891106",
+      []
+    ],
+    [
+      "ANNO_apr18891101",
+      []
+    ],
+    [
+      "ANNO_nwg18891103",
+      []
+    ],
+    [
+      "ANNO_nwg18891101",
+      []
+    ],
+    [
+      "ANNO_waz18891026",
+      []
+    ],
+    [
+      "ANNO_nwg18891028",
+      []
+    ],
+    [
+      "ANNO_nwg18891030",
+      []
+    ],
+    [
+      "ANNO_nfp18891103",
+      []
+    ],
+    [
+      "ANNO_nwg18891031",
+      []
+    ],
+    [
+      "ANNO_wmj18891230",
+      []
+    ],
+    [
+      "ANNO_wsb18900105",
+      []
+    ],
+    [
+      "ANNO_dvb18891229",
+      []
+    ],
+    [
+      "ANNO_waz18891231",
+      []
+    ],
+    [
+      "ANNO_dvb18900105",
+      []
+    ],
+    [
+      "ANNO_dvb18891231",
+      []
+    ],
+    [
+      "ANNO_dvb18900110",
+      []
+    ],
+    [
+      "ANNO_dvb18900112",
+      []
+    ],
+    [
+      "ANNO_dvb18900109",
+      []
+    ],
+    [
+      "ANNO_nfp18900118",
+      []
+    ],
+    [
+      "ANNO_waz18900114",
+      []
+    ],
+    [
+      "ANNO_dvb18900102",
+      []
+    ],
+    [
+      "ANNO_wmj18900120",
+      []
+    ],
+    [
+      "ANNO_apr18891229",
+      []
+    ],
+    [
+      "ANNO_wcc18891110",
+      []
+    ],
+    [
+      "ANNO_okc18891115",
+      []
+    ],
+    [
+      "ANNO_dvb18891208",
+      []
+    ],
+    [
+      "ANNO_dvb18891201",
+      []
+    ],
+    [
+      "ANNO_dvb18891206",
+      []
+    ],
+    [
+      "ANNO_dvb18891205",
+      []
+    ],
+    [
+      "ANNO_dvb18891225",
+      []
+    ],
+    [
+      "ANNO_dvb18891119",
+      []
+    ],
+    [
+      "ANNO_dvb18891215",
+      []
+    ],
+    [
+      "ANNO_pel18891119",
+      []
+    ],
+    [
+      "ANNO_dvb18891124",
+      []
+    ],
+    [
+      "ANNO_apr18891119",
+      []
+    ],
+    [
+      "ANNO_nwg18891009",
+      []
+    ],
+    [
+      "ANNO_nwg18891212",
+      []
+    ],
+    [
+      "ANNO_apr18891211",
+      []
+    ],
+    [
+      "ANNO_nwg18891225",
+      []
+    ],
+    [
+      "ANNO_nfp18891110",
+      []
+    ],
+    [
+      "ANNO_dvb18891221",
+      []
+    ],
+    [
+      "ANNO_bom18891110",
+      []
+    ],
+    [
+      "ANNO_wmj18891118",
+      []
+    ],
+    [
+      "ANNO_wmj18891111",
+      []
+    ],
+    [
+      "ANNO_dvb18891118",
+      []
+    ],
+    [
+      "ANNO_apr18891205",
+      []
+    ],
+    [
+      "ANNO_waz18891208",
+      []
+    ],
+    [
+      "ANNO_dvb18891115",
+      []
+    ],
+    [
+      "ANNO_apr18891212",
+      []
+    ],
+    [
+      "ANNO_dvb18891110",
+      []
+    ]
+  ]
+}

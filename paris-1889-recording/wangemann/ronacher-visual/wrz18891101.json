@@ -1,0 +1,1459 @@
+{
+  "@context" : [ "http://iiif.io/api/presentation/3/context.json" ],
+  "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391",
+  "type" : "Manifest",
+  "label" : {
+    "none" : [ "Wiener Zeitung, 1889-11-01" ]
+  },
+  "behavior" : [ "paged" ],
+  "metadata" : [ {
+    "label" : {
+      "de" : [ "Titel" ],
+      "en" : [ "Title" ]
+    },
+    "value" : {
+      "de" : [ "Wiener Zeitung, 01.11.1889" ],
+      "en" : [ "Wiener Zeitung, 1889-11-01" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Erscheinungsort" ],
+      "en" : [ "Place" ]
+    },
+    "value" : {
+      "de" : [ "<span>Wien -- (GND: <a href=\"http://d-nb.info/gnd/4066009-6\">4066009-6</a>)</span>" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Jahr/Datierung" ],
+      "en" : [ "Year/Date" ]
+    },
+    "value" : {
+      "de" : [ "01.11.1889" ],
+      "en" : [ "1889-11-01" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Medientyp" ],
+      "en" : [ "Mediatype" ]
+    },
+    "value" : {
+      "de" : [ "Zeitung" ],
+      "en" : [ "Newspaper" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Schlagworte" ],
+      "en" : [ "Keywords" ]
+    },
+    "value" : {
+      "de" : [ "<span>Tageszeitung -- (GND: <a href=\"http://d-nb.info/gnd/4067510-5\">4067510-5</a>)</span>" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Sprachen" ],
+      "en" : [ "Languages" ]
+    },
+    "value" : {
+      "de" : [ "Deutsch" ],
+      "en" : [ "German" ]
+    }
+  }, {
+    "label" : {
+      "de" : [ "Signatur" ],
+      "en" : [ "Shelfmark number" ]
+    },
+    "value" : {
+      "de" : [ "kein Eintrag" ],
+      "en" : [ "no entry" ]
+    }
+  } ],
+  "thumbnail" : [ {
+    "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "type" : "Image",
+    "format" : "image/tiff",
+    "width" : 3200,
+    "height" : 4537,
+    "service" : [ {
+      "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHe3qDsb",
+      "type" : "ImageService3",
+      "profile" : "level2"
+    } ]
+  } ],
+  "navDate" : "1889-11-01T00:00:00Z",
+  "rights" : "https://rightsstatements.org/vocab/CNE/1.0/",
+  "requiredStatement" : {
+    "label" : {
+      "de" : [ "Bereitgestellt von" ],
+      "en" : [ "Attribution" ]
+    },
+    "value" : {
+      "de" : [ "Österreichische Nationalbibliothek" ],
+      "en" : [ "Austrian National Library" ]
+    }
+  },
+  "provider" : [ {
+    "id" : "https://anno.onb.ac.at",
+    "type" : "Agent",
+    "label" : {
+      "de" : [ "AustriaN Newspaper Online" ],
+      "en" : [ "AustriaN Newspaper Online" ]
+    },
+    "homepage" : [ {
+      "id" : "https://anno.onb.ac.at",
+      "type" : "Text",
+      "label" : {
+        "de" : [ "AustriaN Newspaper Online" ]
+      },
+      "format" : "text/html",
+      "language" : [ "de" ]
+    }, {
+      "id" : "https://anno.onb.ac.at",
+      "type" : "Text",
+      "label" : {
+        "en" : [ "AustriaN Newspaper Online" ]
+      },
+      "format" : "text/html",
+      "language" : [ "en" ]
+    } ],
+    "logo" : [ {
+      "id" : "https://api.onb.ac.at/logo.png",
+      "type" : "Image",
+      "format" : "image/png",
+      "height" : 200,
+      "width" : 200
+    } ]
+  } ],
+  "seeAlso" : [ {
+    "id" : "https://pdf-service.onb.ac.at/119BD391",
+    "type" : "PdfGenerator",
+    "label" : {
+      "de" : [ "PDF-Service" ],
+      "en" : [ "PDF-Service" ]
+    }
+  } ],
+  "service" : [ {
+    "id" : "https://api.onb.ac.at/iiif/search/v1/manifest/119BD391/search",
+    "type" : "SearchService1",
+    "profile" : "http://iiif.io/api/search/1/search"
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/search/v2/manifest/119BD391/search",
+    "type" : "SearchService2",
+    "profile" : "http://iiif.io/api/search/2/search"
+  } ],
+  "homepage" : [ {
+    "id" : "https://data.onb.ac.at/rep/119BD391",
+    "type" : "Text",
+    "label" : {
+      "de" : [ "https://data.onb.ac.at/rep/119BD391" ],
+      "en" : [ "https://data.onb.ac.at/rep/119BD391" ]
+    },
+    "format" : "text/html",
+    "language" : [ "de", "en" ]
+  } ],
+  "start" : {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/1",
+    "type" : "Canvas"
+  },
+  "items" : [ {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/1",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "1" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHe3ra75",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHe3ra75?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/1/annotation-page-item/uk4nGb4kQHe3qDsb",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQHe3qDsb",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHe3qDsb",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/1"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/1/annotation-page-annotation/uk4nGb4kQHe3ra75",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/2",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "2" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHkbPQFM",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHkbPQFM?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/2/annotation-page-item/uk4nGb4kQHkbN41s",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQHkbN41s",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHkbN41s/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHkbN41s",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/2"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/2/annotation-page-annotation/uk4nGb4kQHkbPQFM",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/3",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "3" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHs8vEPd",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHs8vEPd?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4538,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/3/annotation-page-item/uk4nGb4kQHs8ttA9",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQHs8ttA9",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4538,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHs8ttA9",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/3"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/3/annotation-page-annotation/uk4nGb4kQHs8vEPd",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/4",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "4" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHygT4Xu",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQHygT4Xu?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4538,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/4/annotation-page-item/uk4nGb4kQHygRiJR",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQHygRiJR",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHygRiJR/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4538,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQHygRiJR",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/4"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/4/annotation-page-annotation/uk4nGb4kQHygT4Xu",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/5",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "5" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJ6DytgB",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJ6DytgB?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/5/annotation-page-item/uk4nGb4kQJ6DxYSh",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQJ6DxYSh",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJ6DxYSh/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJ6DxYSh",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/5"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/5/annotation-page-annotation/uk4nGb4kQJ6DytgB",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/6",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "6" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJCmWipT",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJCmWipT?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/6/annotation-page-item/uk4nGb4kQJCmVNay",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQJCmVNay",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJCmVNay/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJCmVNay",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/6"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/6/annotation-page-annotation/uk4nGb4kQJCmWipT",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/7",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "7" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJKK3Yxj",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJKK3Yxj?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/7/annotation-page-item/uk4nGb4kQJKK2CjF",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQJKK2CjF",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJKK2CjF/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJKK2CjF",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/7"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/7/annotation-page-annotation/uk4nGb4kQJKK3Yxj",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/8",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "8" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJRraP71",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJRraP71?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/8/annotation-page-item/uk4nGb4kQJRrZ2sX",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQJRrZ2sX",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJRrZ2sX/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJRrZ2sX",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/8"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/8/annotation-page-annotation/uk4nGb4kQJRraP71",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/9",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "9" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJYQ7DFH",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQJYQ7DFH?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4538,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/9/annotation-page-item/uk4nGb4kQJYQ5s1o",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQJYQ5s1o",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4538,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQJYQ5s1o",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/9"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/9/annotation-page-annotation/uk4nGb4kQJYQ7DFH",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/10",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "10" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnQgQEVR",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnQgQEVR?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4538,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/10/annotation-page-item/uk4nGb4kQnQgNtFw",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQnQgNtFw",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnQgNtFw/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4538,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnQgNtFw",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/10"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/10/annotation-page-annotation/uk4nGb4kQnQgQEVR",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/11",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "11" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnXDw4dh",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnXDw4dh?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/11/annotation-page-item/uk4nGb4kQnXDuiQD",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQnXDuiQD",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnXDuiQD/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnXDuiQD",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/11"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/11/annotation-page-annotation/uk4nGb4kQnXDw4dh",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/12",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "12" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQndmTtmy",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQndmTtmy?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/12/annotation-page-item/uk4nGb4kQndmSYYV",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQndmSYYV",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQndmSYYV/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQndmSYYV",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/12"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/12/annotation-page-annotation/uk4nGb4kQndmTtmy",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/13",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "13" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnkJzivF",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnkJzivF?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/13/annotation-page-item/uk4nGb4kQnkJyNgm",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQnkJyNgm",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnkJyNgm",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/13"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/13/annotation-page-annotation/uk4nGb4kQnkJzivF",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/14",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "14" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnrrXZ4X",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnrrXZ4X?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/14/annotation-page-item/uk4nGb4kQnrrWCq3",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQnrrWCq3",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnrrWCq3",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/14"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/14/annotation-page-annotation/uk4nGb4kQnrrXZ4X",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/15",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "15" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnyQ4PCo",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQnyQ4PCo?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/15/annotation-page-item/uk4nGb4kQnyQ32yK",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQnyQ32yK",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQnyQ32yK",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/15"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/15/annotation-page-annotation/uk4nGb4kQnyQ4PCo",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/16",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "16" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQo5wbDM5",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQo5wbDM5?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/16/annotation-page-item/uk4nGb4kQo5wZs7b",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQo5wZs7b",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQo5wZs7b/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQo5wZs7b",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/16"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/16/annotation-page-annotation/uk4nGb4kQo5wbDM5",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/17",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "17" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoCV83VM",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoCV83VM?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/17/annotation-page-item/uk4nGb4kQoCV6hFs",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQoCV6hFs",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoCV6hFs",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/17"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/17/annotation-page-annotation/uk4nGb4kQoCV83VM",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/18",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "18" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoK2esdd",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoK2esdd?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4537,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/18/annotation-page-item/uk4nGb4kQoK2dXQ9",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQoK2dXQ9",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoK2dXQ9/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4537,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoK2dXQ9",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/18"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/18/annotation-page-annotation/uk4nGb4kQoK2esdd",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/19",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "19" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoRaBhmu",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kQoRaBhmu?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/19/annotation-page-item/uk4nGb4kQoRaAMYR",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kQoRaAMYR",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoRaAMYR/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kQoRaAMYR",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/19"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/19/annotation-page-annotation/uk4nGb4kQoRaBhmu",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/20",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "20" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHHrUj23",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHHrUj23?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4535,
+    "width" : 3200,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/20/annotation-page-item/uk4nGb4kRHHrTNnZ",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHHrTNnZ",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHHrTNnZ/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3200,
+          "height" : 4535,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHHrTNnZ",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/20"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/20/annotation-page-annotation/uk4nGb4kRHHrUj23",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/21",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "21" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHQQ1ZAK",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHQQ1ZAK?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4541,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/21/annotation-page-item/uk4nGb4kRHQPzCvq",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHQPzCvq",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHQPzCvq/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4541,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHQPzCvq",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/21"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/21/annotation-page-annotation/uk4nGb4kRHQQ1ZAK",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/22",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "22" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHWwYPJb",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHWwYPJb?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4541,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/22/annotation-page-item/uk4nGb4kRHWwX357",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHWwX357",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHWwX357/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4541,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHWwX357",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/22"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/22/annotation-page-annotation/uk4nGb4kRHWwYPJb",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/23",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "23" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHdV5DSs",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHdV5DSs?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4546,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/23/annotation-page-item/uk4nGb4kRHdV3sDP",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHdV3sDP",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHdV3sDP/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4546,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHdV3sDP",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/23"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/23/annotation-page-annotation/uk4nGb4kRHdV5DSs",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/24",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "24" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHk2c3b9",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHk2c3b9?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4546,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/24/annotation-page-item/uk4nGb4kRHk2ahMf",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHk2ahMf",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHk2ahMf/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4546,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHk2ahMf",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/24"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/24/annotation-page-annotation/uk4nGb4kRHk2c3b9",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/25",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "25" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHra8sjR",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHra8sjR?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4533,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/25/annotation-page-item/uk4nGb4kRHra7XVw",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHra7XVw",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4533,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHra7XVw",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/25"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/25/annotation-page-annotation/uk4nGb4kRHra8sjR",
+      "type" : "AnnotationPage"
+    } ]
+  }, {
+    "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/26",
+    "type" : "Canvas",
+    "label" : {
+      "none" : [ "26" ]
+    },
+    "seeAlso" : [ {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHy7fhsh",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "ALTO-XML" ]
+      },
+      "format" : "application/xml+alto",
+      "profile" : "http://www.loc.gov/standards/alto"
+    }, {
+      "id" : "https://api.onb.ac.at/rest/v1/ie/119BD391/file/uk4nGb4kRHy7fhsh?format=text",
+      "type" : "OCR",
+      "label" : {
+        "de" : [ "OCR-Text" ]
+      },
+      "format" : "text/plain"
+    } ],
+    "height" : 4533,
+    "width" : 3232,
+    "items" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/26/annotation-page-item/uk4nGb4kRHy7eMeD",
+      "type" : "AnnotationPage",
+      "items" : [ {
+        "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/annotation-painting/uk4nGb4kRHy7eMeD",
+        "type" : "Annotation",
+        "motivation" : "painting",
+        "body" : {
+          "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHy7eMeD/full/max/0/default.jpg",
+          "type" : "Image",
+          "format" : "image/tiff",
+          "width" : 3232,
+          "height" : 4533,
+          "service" : [ {
+            "id" : "https://api.onb.ac.at/iiif/image/v3/119BD391/uk4nGb4kRHy7eMeD",
+            "type" : "ImageService3",
+            "profile" : "level2"
+          } ]
+        },
+        "target" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/26"
+      } ]
+    } ],
+    "annotations" : [ {
+      "id" : "https://api.onb.ac.at/iiif/presentation/v3/manifest/119BD391/canvas/26/annotation-page-annotation/uk4nGb4kRHy7fhsh",
+      "type" : "AnnotationPage"
+    } ]
+  } ]
+}

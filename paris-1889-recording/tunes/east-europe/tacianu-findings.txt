@@ -1,0 +1,37 @@
+Tacianu family repertoire and the October 1889 Vienna playback
+
+The Neue Freie Presse morning edition of October 30, 1889, no. 9046, p. 5, describes Wangemann's Concordia Club playback of a Hungarian vocal quartet recorded in Paris. Hungarian audience members said they understood the text. The report does not directly label the language of the lyrics, but the statement is strong contemporary evidence for Hungarian words on the recording. Die Presse lists a Hungarian women's quartet in the same playback. The Budapest daily Egyetértés October 31, no. 300 p. 3, reports a Hungarian quartet in the same distinctive sequence, alongside Miss Hoffmann, Tewele, American clarinet and harmonium with piano. Neues Wiener Tagblatt on October 30 calls the Concordia demonstration the previous evening, dating the event to October 29. The agreement about a Paris-recorded Hungarian women's quartet played by the same phonograph operator makes the Tacianu cylinder the likely identification. These October reports give neither the singers' names nor the piece's title.
+https://data.onb.ac.at/ANNO/nfp18891030?seite=5
+https://api.onb.ac.at/iiif/image/v3/1225A449/uk4nGb4kQJ6DxYSh/1100,249,1070,665/1300,/0/default.jpg
+https://data.onb.ac.at/ANNO/apr18891030?seite=15
+https://data.onb.ac.at/ANNO/nwg18891030?seite=5
+https://epa.oszk.hu/06000/06048/04887/pdf/EPA06048_egyetertes_1889_300.pdf
+
+Named family repertoire
+
+Gazeta Transilvaniei no. 69, April 9, 1885 Gregorian, scan p. 2, bills four Tacianu sisters from Bucharest for three days at Brașov's Hotel Union. The paper says Rosa would sing difficult Romanian romances and couplets. No. 74, April 15, 1885 Gregorian, scan p. 3, announces Gondoleta, words by Vasile Alecsandri, for Rosa's Thursday farewell appearance in the hall of Hotel No. 1. The four sisters were billed singing Romanian songs and planned to continue to Făgăraș. This is a solo title linked to Rosa. The family lineup of 1889 and the cylinder title require separate evidence. The PDF text search obtained issues 61–90 except no. 77 and found the name only in nos. 69 and 74.
+https://www.bibliotecadeva.ro/periodice/gazetatransilvaniei/1885/03/gazeta_transilvaniei_1885_03_69.pdf
+https://www.bibliotecadeva.ro/periodice/gazetatransilvaniei/1885/04/gazeta_transilvaniei_1885_04_74.pdf
+
+At Budapest's Magyar Dalcsarnok, János Vajda heard the youngest Taciano sister sing Körösi lány. That review appeared on July 12, 1885, in Vasárnapi Ujság no. 28. The probable fuller title Hallod-e te kőrösi lány appeared in Limbay's Magyar Dal-Album, volume III no. 5, fourth item, by March 1882. I transcribed the Hungarian Academy's later representative melody and searched the Paris cylinder across tempo and transposition. The best 14, 22 and 34-note windows produced 6, 10 and 9 pitch hits, within or below shuffled controls, and their timing locations shifted. The method also struggled with a known different cylinder. The comparison supplies no positive identification.
+https://epa.oszk.hu/00000/00030/01636/pdf/01636.pdf
+https://epa.hu/04400/04452/00064/pdf/EPA04452_bars_02_evf_11_sz_1882_marcius_12.pdf
+https://www.nepzeneipeldatar.hu/bongeszes/?tid=4803
+https://www.nepzeneipeldatar.hu/kotta/15-035-00-00x.jpg
+
+Gondoleta settings
+
+A retrospective programme record names Alexandru Flechtenmacher's setting at an 1881 concert, and Bruto Amante lists it in 1888 among a collection of Romanian national melodies arranged for voice and piano. A contemporary 1883 bookseller advertisement lists Grigore Ventura's piano mazurka, and a different 1893 advertisement lists his romance. The September 17, 2019 Historic auction catalogue, lot 87, p. 55 (PDF page 28), reproduces the cover of his piano-vocal Rosei mele. Gondoleta. Mazurca-Romance, with words credited to Vasile Alecsandri. The title translates roughly as To my Rosa. The dedicatee is unknown. The newspaper only names poet and title, so both settings remain possible. No music page of either setting was identified in the digital catalogues checked. The auction catalogue's physical score and Flechtenmacher's named printed collection are concrete pursuit targets.
+https://dspace.bcucluj.ro/bitstream/123456789/82351/1/BCUCLUJ_FG_612888_1905.pdf
+https://www.miscarea.net/w/wp-content/uploads/2023/03/Bruto-Amante-La-Romania-Ilustrata-1888.pdf
+https://dspace.bcucluj.ro/jspui/bitstream/123456789/142931/1/BCUCLUJ_FP_C227_1883_023.pdf
+https://documente.bcucluj.ro/web/bibdigit/periodice/familia/1893/BCUCLUJ_FP_P68_1893_029_21.pdf
+https://historic.ro/CatalogPDF/catalog-george-enescu.pdf#page=28
+https://biblacad.ro/2023/12/19/manuscrise-muzicale-2/
+
+Family and touring route
+
+Egyetértés of December 7, 1886, no. 338, p. 4, says Sigmund Schweiger started a troupe in Brăila, trained three daughters and toured Romania. It describes Ilon(a) and Leona singing in Hungarian, German, French, Romanian, and Greek at the Magyar Dalcsarnok. It describes Rosa singing Hungarian popular songs and appearing at Vienna's Danzer-Orfeum, Berlin, and Breslau. The contemporary report and its quoted police release establish the Pruggmayer Orpheum in Hajós Street, Budapest. Its December 8 report quotes the family funeral notice, with parents Zsigmond and László Eszter and siblings Ilona, Margit, Jolán, Eleonora, Zsigmond, Mariska, and Katicza. Leona and Eleonora are likely alternate names for the same person. The older performers' possible participation in the 1889 quartet remains to be verified. Vilmos Balla's retrospective confirms the Prugmayer venue but calls the act a quintet and gives a conflicting age for Rosa.
+https://epa.oszk.hu/06000/06048/03845/pdf/EPA06048_egyetertes_1886_338.pdf
+https://epa.oszk.hu/06000/06048/03846/pdf/EPA06048_egyetertes_1886_339.pdf
+https://www.scribd.com/doc/67278134/Balla-Vilmos-A-Kaveforras-Regi-Pesti-Kavehazak-Legendai
