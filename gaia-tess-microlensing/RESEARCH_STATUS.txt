@@ -1,0 +1,71 @@
+GAIA-TESS MICROLENSING PILOT
+Updated November 28, 2026. Known event recovered. No new event confirmed.
+
+Question
+Can TESS full-frame images recover brief features of events selected from
+Gaia alerts? Gaia's sparse samples can miss peaks that TESS samples densely.
+The Gaia23bra discovery team already searches simultaneous Gaia alerts and
+TESS coverage. This pilot reproduces a known event and evaluates the method's
+usefulness on other targets.
+
+Known-event control
+Used Gaia23bra (AT2023hqh), Sector 64. The public MIT TESS Transients curve
+provides independent difference-imaging photometry of the known event.
+Subtracted its background model, binned into 12-minute intervals, and ranked
+2,866 eligible bins against local baseline windows 0.15-0.35 days to either
+side. Required at least 66 neighboring cadences in each baseline window and
+0.9-day separation between ranked peaks. The script takes no published peak
+times as input. The strongest peaks were at BJD 2460050.88750 and
+2460059.22083, within 10.8 and 1.2 minutes of the published crossing times.
+The excess fluxes were +197.41 and +122.89 electrons per second. The third
+ranked peak was +35.87. The Gaia samples alone miss the two sharp features.
+
+Reproduce from the gaia23bra directory using the ExoplanetWorkbench Python
+environment. This command regenerated the archived peak table byte for byte.
+  ../ExoplanetWorkbench\.venv\Scripts\python.exe rank_control.py mit-tess-transients.txt replay-peaks.csv
+  SHA-256 EF0AF6720970394ECFE63116F9D330F462440DA144ACFB37B40B390A43F30235
+The workbench's normal transit search looks for recurring dips. Its Python
+environment supported this one-off brightening analysis.
+
+Pilot candidate screen
+Selected microlensing-labelled alerts, ULENS cross-matches and generic
+Galactic-plane brightenings from 27,076 Gaia alerts. Of 774 initial entries,
+142 matched a TESS CCD and observed full-frame observing interval within 75
+days of their alert, and 58 had 200-second observations from Sector 56 onward.
+Fifty-five yielded usable Gaia light curves. Gaia23bra was listed as unknown,
+so a classification-only search would have missed the control. Gaia23ats is
+a known stellar-binary follow-up and Gaia23bey is already under study by the
+paper's authors. The analysis of three other targets is in candidate_screen.
+
+Checked MAST cutouts for Gaia24bnd in Sector 80 and Gaia23bvi and Gaia23bsc
+in Sector 65 with target-masked difference apertures and nearby controls.
+Independent extraction on raw Sector 64 pixels recovered the known Gaia23bra
+crossings at about +158 and +99 electrons per second. Gaia24bnd has no
+comparable strong peak at its Gaia-model peak or brightest Gaia visit, with
+stray light affecting the latter epoch. The largest tested residuals for
+Gaia23bvi and Gaia23bsc lie several TESS pixels from the target. This pilot
+leaves fainter or differently timed events open.
+
+Independent Gaia24bnd photometry
+Matched Gaia24bnd / AT2024msw to ZTF24aarutqp within about 0.18 arcsec.
+Twelve ZTF r-band alert detections archived by ALeRCE confirm a rise and
+decline from June 8 to July 16, 2024. The corrected magnitude reached about
+18.53 during June 24-29. This establishes a real transient. The sparse
+measurements cannot distinguish lensing from an outbursting variable.
+  https://alerce.online/object/ZTF24aarutqp
+
+Sources
+  https://doi.org/10.3847/2041-8213/ae7a50
+  https://arxiv.org/abs/2607.01853
+  https://gsaweb.ast.cam.ac.uk/alerts/alert/Gaia23bra/lightcurve.csv/
+  https://tess.mit.edu/public/tesstransients/light_curves/lc_2023hqh_cleaned
+  https://tess.mit.edu/public/tesstransients/pages/readme.html
+  https://mast.stsci.edu/tesscut/
+
+Next experiment if the search continues
+Cross-match a sample selected independently of Gaia, for example the ZTF
+DR17 microlensing catalogue, then validate recovery on known events and
+matched neighboring stars of similar brightness. A second photometric
+archive can also help distinguish recurrent variables from one-off events.
+For Gaia24bnd, full multiyear ZTF forced photometry is the outstanding check.
+  https://arxiv.org/abs/2311.18627

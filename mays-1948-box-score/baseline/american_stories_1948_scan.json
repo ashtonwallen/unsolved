@@ -1,0 +1,61 @@
+{
+  "source": "https://huggingface.co/datasets/biglam/AmericanStories-parquet/resolve/main/1948/train-00000-of-00001.parquet",
+  "verified_sha256": "1424a0ae56b6195cb86963b016c6348b1e74e1297f2e9883d9852f0d69ced323",
+  "corpus_article_count": 396660,
+  "dates": [
+    "1948-08-08",
+    "1948-08-29"
+  ],
+  "query_patterns": {
+    "Birmingham": "(?:black|blac[kh]|colou?red)\\s+[b8][aao]r[o0]ns?|birm[i1]ngh(?:a|o)m",
+    "Cleveland": "bu[cce]{0,2}[kcf][eac]{0,2}[yiv][eec]{0,2}s?|cleveland",
+    "venue": "alber[tl]a\\s+park|tusca[il1]o[o0]s[aoc]",
+    "player": "willie\\s+ma[yv]s|c[hb]et\\s+brewer|webbo\\s+clark|bill\\s+greason|wili?ie\\s+mays",
+    "sport": "\\bbas[eec]b[aao]ll|base\\s+ball|pitch|inning|baron|buckeye"
+  },
+  "issue_window_article_count": 20255,
+  "issue_window_title_count": 24,
+  "issue_window_newspaper_counts": {
+    "Evening star.": 13309,
+    "The Daily Alaska empire.": 2561,
+    "Milford chronicle.": 1117,
+    "The Nome nugget.": 726,
+    "Arizona sun.": 365,
+    "The Omaha guide.": 320,
+    "Smyrna times.": 279,
+    "The Seward polaris & Kenai Peninsula-Aleutian chain news.": 271,
+    "Kodiak mirror.": 247,
+    "The Wrangell sentinel.": 220,
+    "The Detroit tribune.": 198,
+    "Valley frontiersman.": 156,
+    "The Arizona post.": 117,
+    "The Lexington advertiser.": 89,
+    "The frontier.": 57,
+    "The Valley settler.": 40,
+    "The Chicago star.": 40,
+    "The Chronicle-star combined with the Moss Point advertiser.": 27,
+    "Montgomery County sentinel.": 26,
+    "The Western news.": 23,
+    "Minneapolis spokesman.": 19,
+    "Browning chief.": 18,
+    "The Chapel Hill weekly.": 15,
+    "Laurel outlook.": 15
+  },
+  "match_type_counts": {
+    "both_teams": 1,
+    "player": 1
+  },
+  "matches": [
+    {
+      "article_id": "21_1948-08-14_p2_sn93062828_0033289920A_1948081401_0609",
+      "newspaper_name": "The Omaha guide.",
+      "edition": "01",
+      "date": "1948-08-14",
+      "page": "p2",
+      "headline": "SPORTS\n\nNEGRO AMERICAN\n\n\nLEAGUE",
+      "byline": "",
+      "article": "eball's biggst show, the 10th\nannual West VS.. East Negro\nall star baseball game on this\nSunday, August q, here at the\nComkey Park.\n\n\nManagers Quincy Troupe\nof the Chicago American Gil\nants and Jose Fernandez Of the\nNew York Cubans today an\nnoun their squads which will\nappear in the classic.\n\n\nEach of the Squads will be\ncomprised Of 18 players, inclu-\nding the piolets and five pitch\ners, exclusive of coaches.\n\n\nThe East has chosen two\ncoaches, \"Vic\" Harris Of the\nWashington Homestead Grays\nand Marvin Barker Of the New\nYork Black Yankees. The\nWest, as yet, hasn't hade any\nannouncement as to its coaches\n\n\nStars from both Nergo Lea\nCUES, the American and the\nNational which annually stages\nthis big game. will be on hand\nfor the tiff. Officials Of both\ncircuits helped in choosing the\nplayers, having gone over all\nthe playing personnel with a\nfine tooth comb for the last\nmonth before making their pic\nthus assuring the fans present\nthe best baseball possible.\n\n\nHeading west squad is a trio\nOf sluggers that is a welcome\nto any manager. Shotstop Art\nWilson of the Birmingham\nBlack Barons, who has been\nleading the Negro American\nLeague all season, is presently\nbetting the ball at a .4O5 clip,\nand tops the circuit in runs\nscored with 68 and most hits,\nlis.\n\n\nThe other two are Lorenzo\npiper Davis and Outfielder\nWillard Brown of the Kansas\nCity Monarchs. The latter, who\nbat out Davis, stellar second\nbaseman of the Birmingham\nBlack Barons, for the runner\nup spot in hitting last week,\nhas an average of .374, four\nmore that Davis mark. Brown\nalso is the current home run\nleader in the NAL with 10 four\nply blows.\n\n\nThe East team will also\nhave a number of heavy hitters\nin its lineup, including \"Buck\"\nLeonard, giant first baseman\nof the Washington Homestead\nGrays.\nZ Each team will have excel\nlent fitching, as the leading\nhurlers from each curcuit have\nbeen chosen. Bill Powell of the\nBirmingham Black Barons, le\naiding twirler in the NAL with\nnine victories and two defeats\nis the Vests top moundman,\nThe East can be proud of Rob-\nert Romby of the Baltimore\nElite Giants and Patricio Scan\ntlebury of the New York Cub\nans.\n\n\nThe Eastern personnel halls\nfrom the Negro National Lea\nque clubs, while teams of the\nNegro American League furn.\nish the players for the West\nsquad.\n\n\nThe complete squads follow\n\n\nWest-Quincy Troupe, ma\nnager, {; Samuel Hill, rf, Gen\ntry Jessup, P, Chicago Amer\nlean Giants, Art Wilson, SIS;\nLorenzo Davis, 2b; Bill Powell\np,s Birmingham Black Barons,\nHerb Souell, 3b; Willard Bro.\nwn, If, Jose Colas, CT, Verdel\nMathis, P, James Lamarque,\np, Kansas City Monarchs; Rob\nBoyd, lb; Chet Brewer, p, Viii\nlie Grace, of, Leon Kellman, 3b\nCleveland Buckeyes; Ray Neil.\n2b: Samuel Harrison, c; King,\nClowns.\n\n\nEast-Jose Fernandez, man\nager, New York Cubans; \"Bu\nok\" Leonard, 1b; Luis Mar\nquez, Ct, Lucius Easter, If; \"Vic\nHarris, coach, Washington\nHomestead Grays; James Gill\nlam, 2b Thomas Butts, Lester\nLocket, II; Kob Romby, p, Bal\ntimore Elite Giants, Frank\nAustin, ss; William Cash, c,\nHenry Miller, p, Philadelphia\nStars; Oreste Minoso, 3b, Lou\nis Louden, c, Patricio Scantle-\nbury, p, Newark Egals; Robert\nGriffith, p, Marvin Barker, the\ncoach, New York Black YAM\nKEGS.\n\n\nUmpires chosen to work the\nclassic, are: Fred McGrary\nMules\" Suttles of the Nation\nal League, and Walter West\nand Virgil Bluitt of the Amer\nican League.\n\n\nTickets are being sold at the\nChicago Negro Amerinan Lea\nque office, 412 East 47th ST.; !;\nthe Pershing Hotel, 64OO S.\nCottage Grove Inn,",
+      "word_count": 620
+    }
+  ]
+}

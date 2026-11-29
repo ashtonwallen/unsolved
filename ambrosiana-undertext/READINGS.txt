@@ -1,0 +1,37 @@
+H 190 inf., fol. 36v, working alignments to 2 Corinthians 9
+November 29, 2026
+
+The left text runs horizontally in the 0-degree IIIF view. The coordinate
+references below use 036v-analysis-left.png (1610 by 1655 pixels). The
+original IIIF measurements and the crop method are in RESEARCH_STATUS.txt
+and reproduce.py. The readings are anchors, not a diplomatic transcription.
+Brackets mark uncertain or expanded text and ellipses mark omissions.
+
+y about 465, verse 4
+  ... uenerint [mecum] macedones et inuenerint uos ...
+  The name and the following verb together identify this earlier verse.
+
+y about 625–800, verse 5 into verse 6
+  Partial lines align with the exhortation to the brothers and the
+  promised blessing. Spelling and line boundaries need a closer reading.
+
+y about 785–985, verse 6 into verse 7
+  ... [s]eminat parce et ... / ... qui seminat in bene[dictionibus] ... /
+  ... de b[ene]dictioni[bus] ... et metet unusquisq[ue] ...
+
+y about 1040–1400, verse 7 and start of verse 8
+  ... corde suo non ex tristitia aut ex nece[-] /
+  ... hylarem enim datorem diligit d[eu]s. Potens /
+  ... omnem gratiam habundare facere in uobis ...
+  The letter after destina- in the verse 7 line was read as b by one
+  reader. Do not record a substantive variant before a diplomatic check.
+
+y about 1490–1650, end of verse 8 and start of verse 9
+  ... omnem sufficientiam habentes habundetis / in omne opus bonum. Sicut ...
+  The lower edge cuts through the verse 9 line. The start of 9:9 is
+  visible. Its extent beyond the opening is not established.
+
+Verse 3 is a plausible fit for some of the marks above verse 4, but its
+words were not confirmed. Because the leaf was cut from a bifolium, the
+right part need not continue immediately after the left. No right-hand
+text is used to support the identification.

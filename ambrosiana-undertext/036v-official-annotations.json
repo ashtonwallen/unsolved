@@ -1,0 +1,13 @@
+{"@type": "sc:AnnotationList",
+"@id": "https://palimpsest.stmarytx.edu/iiifp/Ambrosiana_H190inf/list/036v.json",
+"@context": "https://iiif.io/api/presentation/2/context.json",
+"resources": [
+	{"@label":"WebRTI Images Available",
+		"@type":"oa:Annotation","motivation":"sc:painting","resource":{
+		"@id":"https://palimpsest.stmarytx.edu/iiifp/Ambrosiana_H190inf/list/036v.json/annotation1",
+		"@type":"dctypes:Text",
+		"format":"text/html",
+		"chars":"WebRTI Images Available: <ol><li><a href=\"https://palimpsest.stmarytx.edu/webrti/Ambrosiana_H190inf_036v_AccurateColorRTI_20170710_0816_wrti.html\" target=\"_blank\">Accurate Color</a></li><li><a href=\"https://palimpsest.stmarytx.edu/webrti/Ambrosiana_H190inf_036v_ExtendedSpectrumRTI_20170710_0816_wrti.html\" target=\"_blank\">Extended Spectrum</a></li><li><a href=\"https://palimpsest.stmarytx.edu/webrti/Ambrosiana_H190inf_036v_KTK02RTI_20170710_0816_wrti.html\" target=\"_blank\">KTK Pseudo</a></li><li><a href=\"https://palimpsest.stmarytx.edu/webrti/Ambrosiana_H190inf_036v_KTK03RTI_20170710_0831_wrti.html\" target=\"_blank\">KTK Sharpie</a></li><li><a href=\"https://palimpsest.stmarytx.edu/webrti/Ambrosiana_H190inf_036v_RLE01RTI_20170710_0836_wrti.html\" target=\"_blank\">Easton Custom 1</a></li></ol>"},
+	"on":"https://palimpsest.stmarytx.edu/iiifp/Ambrosiana_H190inf/canvas/036v#xywh=20,20,500,500"}
+]
+}

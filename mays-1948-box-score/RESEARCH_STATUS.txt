@@ -1,0 +1,153 @@
+WILLIE MAYS'S MISSING 1948 BOX SCORE
+November 29, 2026
+
+Target: Birmingham Black Barons 3, Cleveland Buckeyes 2, August 11, 1948,
+at Alberta Park in Tuscaloosa, Alabama. Negro American League regular season.
+Retrosheet game BIR194808110. The search sought a contemporary box score,
+scored scorecard, or scorebook covering both clubs' individual statistics.
+
+Result: No complete box score or newly verified individual batting line.
+Status: Parked November 29, 2026. Revisit if the Birmingham World sports
+pages or the Hayes team records become accessible.
+Several contemporary sources document the game and Mays's home run.
+The clearest newly retrieved scan in this search is Atlanta Daily World,
+August 13, city edition, p. 7. Christopher Hauser's The Negro Leagues
+Chronology, p. 165 and note 27, already cites that issue. The scan adds
+a readily checkable reference to the evidence collected here.
+
+PRIMARY SOURCES EXAMINED
+
+Atlanta Daily World, August 13, 1948, p. 7, "Barons Defeat Buckeyes, 3 To 2."
+The Tuscaloosa dateline and Wednesday night reference identify the August 11
+game. The report describes Mays homering in the second inning and Greason
+striking out 12. The inning lines are Cleveland 011 000 000, Birmingham
+011 000 001. It lists the Cleveland battery as Brewer, Clark, and Harris,
+and Birmingham's as Greason and Bell. Those details match Retrosheet's
+partial record. The record's source lineage has not been established.
+The item gives no player-by-player batting table or team hit totals.
+On the same page, the score directly below it is the separate August 9
+game in Memphis. Its table gives 6-5, although the prose says 6-4.
+https://gahistoricnewspapers.galileo.usg.edu/lccn/sn82015425/1948-08-13/ed-1/seq-7/
+Scan: birmingham\adw-1948-08-13\page-7.jpg
+Crop: birmingham\adw-1948-08-13\page-7-barons-defeat-buckeyes-3-2.png
+
+Tuscaloosa News, August 12, 1948, p. 11, col. 3, "Black Barons Trim
+Buckeyes 3 To 2." The brief records Birmingham scoring the winning run
+in the bottom of the ninth. It gives no player statistics. The August 11
+issue previews the league game at Alberta Park on p. 15 and advertises
+the game in scan PA6. The August 12 brief and August 16 advertisement announce
+a different Alberta Park game against the New York Cubans.
+https://books.google.com/books?id=NuQ-AAAAIBAJ&pg=PA6
+https://books.google.com/books?id=NeQ-AAAAIBAJ&pg=PA9
+Crop: tuscaloosa\1948-08-12-p11-report.png
+Crop: tuscaloosa\1948-08-11-p15-preview.png
+
+Birmingham News, August 12, 1948, "Black Barons And Buckeyes Play At 'Wood,"
+as reproduced by MLB. Its paragraph on the prior night's Tuscaloosa game
+gives Greason four hits allowed and 12 strikeouts. It credits Birmingham with
+11 hits off Clarke, including Mays's homer. The Atlanta report lists Brewer
+before Clarke. Tom Thress attributes the homer to Brewer in his account
+based on Rity Thompson's Alabama Citizen, August 21, p. 2. Retrosheet lists
+Brewer pitching eight innings and allowing the homer. Treat the Birmingham
+News attribution as a competing contemporary report. The Atlanta battery
+order supports Brewer starting but does not directly identify the pitcher
+at the time of the home run. The full Alabama Citizen issue was unavailable
+for visual review here. The Chronicle reproduces and discusses the clipping.
+https://www.mlb.com/news/willie-mays-negro-leagues-homer-could-give-him-661
+https://sabr.org/journal/article/tracking-down-willie-mayss-1948-game-log/
+https://www.sfchronicle.com/sports/giants/article/The-case-of-Willie-Mays-missing-home-run-Will-15817614.php
+Image: birmingham\mlb-birmingham-news.jpg
+
+Howe News Bureau, official 1948 Negro American League season totals, p. 1.
+Mays's Birmingham row has 25 games, 84 at-bats, 22 hits and one home run.
+The totals were already noted in the Chronicle's 2020 reporting. They do
+not identify every plate appearance in the August 11 game. MLB's career
+total is 660 and its 1948 line has 13 games, 43 at-bats, 10 hits and zero
+home runs. Retrosheet's August 2026 game page displays partial data under
+its standard Boxscore label. The downloadable game record has blank box
+and play-by-play fields, and the game is absent from the box/event files.
+https://irp.cdn-website.com/33d0c3d0/files/uploaded/NAL1948.pdf#page=1
+https://www.retrosheet.org/NegroLeagues/boxesetc/1948/B08110BIR1948.htm
+https://www.mlb.com/player/willie-mays-118495
+https://www.mlb.com/news/willie-mays-negro-leagues-stats-adjustment
+
+SEARCH COVERAGE
+
+Tuscaloosa News: OCR screened 113 digitized spreads from August 9–23 via
+the public Google Books collection. Visually checked the August 12, 13 and
+15 issue layouts, the August 11 preview and ad, and the August 12 game item.
+Small type and poor contrast can be missed by OCR. Full scans, public image
+URLs, source identifiers and OCR text are in tuscaloosa. See scan_sources.csv.
+
+Atlanta Daily World: visually checked the August 11–13 city editions for
+sports locations and read the target item from the original image. The
+Georgia archive's August 10–14 issue listings returned only edition 1.
+Companion OCR search checked 72 pages in the August 11, 12, 14, 15, 17–22
+and 24 issues. The target report was the August 13 hit. Other hits concern
+other games, all-stars or society coverage.
+
+Ohio newspapers: searched 94 Columbus Ohio State News and 76 Dayton Ohio
+Daily Express OCR pages. Read or screened 15 relevant Youngstown Vindicator
+sports pages, located via 174 viewable overview scans. The digitized Toledo
+Blade skips August 11–27. Found no target box in those sources. The Cleveland
+Call and Post, Plain Dealer and Press issue images remain unresolved.
+See cleveland\CLEVELAND_SEARCH.md for exact dates, sports pages and holdings.
+
+Other Black press: searched 47 Baltimore Afro-American Late City spreads
+and screened 177 pages from California Eagle, Minneapolis Spokesman,
+Arkansas State Press, Arizona Sun, Savannah Tribune and Chicago Star.
+Neither box nor target recap surfaced in those issues. The digitized
+Indianapolis Recorder issues exist but two institutional viewer routes
+returned HTTP 403. The Chicago Defender, Pittsburgh Courier and other
+major Black press holdings remained access leads. See
+black_press\BLACK_PRESS_SEARCH.md for scope, gaps, and the recovered
+portion of a damaged Baltimore frame.
+
+Baseline and collections: checked 20,255 August 8–29 articles across 24
+titles in the American Stories re-OCR of Chronicling America, with no
+target game hit. That sample does not cover the needed Alabama dailies.
+Checked metadata for 748 entries across five Hall of Fame collections,
+including BA MSS 209 Series V scorecards, and Notre Dame's Black Barons
+records. No target entry surfaced in the Hall of Fame inventories. The
+Notre Dame records cover 1926–30. Gadsden Times public digitization skips
+1948. See baseline\README.txt for commands and receipts.
+
+UNEXAMINED ARCHIVAL LEADS
+
+1. Birmingham Public Library microfilm. Check Birmingham World sports
+   pages Aug 13, 17 and 20, plus the complete Aug 12 Birmingham News and
+   Aug 12–13 Birmingham Age-Herald and Birmingham Post sports pages.
+   The World shared the Scott Newspaper Syndicate with Atlanta and Memphis.
+   University of Georgia also lists Birmingham World 1948 on FILM AN3 .B5 W6.
+   https://www.cobpl.org/resources/Newspapers.aspx
+   https://www.libs.uga.edu/sites/default/files/reference/aanom2.pdf
+   Birmingham World office files are AR1102, 62 boxes, at BPL. Zipp Newman
+   sports editor's papers are AR388. Neither finding aid confirms a scorebook.
+   https://www.cobpl.org/resources/archives/collections.aspx?q=17
+
+2. Memphis Public Libraries, Memphis & Shelby County Room. Owner T. H.
+   Hayes's Black Barons records include scrapbooks and business papers.
+   Check the 1948 correspondence, game reports, and clippings directly.
+   The exhibit links Scrapbook I (item 173) and II (187). First volume has
+   at least some 1940 material. Exact date coverage for both remains open.
+   The CONTENTdm records and image endpoints returned access errors here.
+   https://www.memphislibrary.org/digmemphis/negro-leagues-baseball/
+   https://memphislibrary.contentdm.oclc.org/digital/collection/p13039coll1/id/3321/rec/3
+   https://memphislibrary.contentdm.oclc.org/digital/collection/negro-leagues/id/173/rec/129
+   https://memphislibrary.contentdm.oclc.org/digital/collection/negro-leagues/id/187/rec/130
+   Memphis World sports pages from August 13–20 are a separate microfilm
+   lead. The paper had ties to the Atlanta and Birmingham papers and local
+   reason to cover the teams' August 9 game and the rest of the series.
+   https://libguides.memphis.edu/historical_newspapers/tennesseenewspapers
+
+3. Cleveland Call and Post sports pages Aug 14 and 21. The latter has Doc
+   Young's Buckeyes article on PDF-viewer p. 18 with an Asheville headline
+   and unknown additional coverage. Plain Dealer Aug 12 p. 17 has a
+   Buckeyes index hit. The Cleveland Press archives include the period.
+   https://newspaperarchive.com/call-and-post-aug-21-1948-p-18/
+   https://cuyahogalibrary.org/research-discover/resources-a-z/cleveland-call-post
+   The complete Alabama Citizen Aug 14 and 21 issues are local checks.
+   https://www.lib.ua.edu/libraries/hoole/research-portals/from-jim-crow-to-black-power/information-sources/
+
+The stopping point is the accessible scans and indexing for this search.
+The box score remains unresolved. No archives or researchers were contacted.

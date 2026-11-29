@@ -1,0 +1,78 @@
+AMBROSIANA H 190 INF. UNDERWRITING
+November 29, 2026
+
+Finding
+
+The erased Latin writing on the left side of Biblioteca Ambrosiana,
+H 190 inf., fol. 36v, contains consecutive text from 2 Corinthians 9.
+The secure anchors run from verse 4 through verse 8. The last surviving
+line reaches the opening of verse 9. The top of the older writing may
+contain earlier verses. The right-hand portion of the reused bifolium
+has not been identified. The earlier text's date and original book type
+remain open. It could come from an epistle manuscript, a lectionary or a
+larger quotation. No scholarly confirmation or priority is claimed.
+
+The Jubilees Palimpsest Project invited identifications in 2017 and its
+2019 report described several unidentified texts under this manuscript.
+Bill Endres also described H 190 inf. as an unidentified palimpsest in
+Manuscript Studies 9(2), Fall 2024, p. 189.
+The fol. 36v IIIF annotation list gives image modes and has no text
+identification. J. N. Hillgarth catalogued the later writing on fols.
+1–50v as Julian of Toledo's Prognosticum and dated that manuscript to
+the twelfth century. The date applies to the later writing. The imaging
+team reports a reused bifolium that was cut down to form one leaf.
+
+What was checked
+
+- Inspected the official f. 36v processed fluorescence (Easton RLE01)
+  and independently processed KTK02 same-coordinate crops. In the IIIF
+  source's 0-degree image the older lines read horizontally and the
+  younger writing is vertical. No generative image processing was used.
+- The distinctive anchors ``hylarem enim datorem diligit d[eu]s`` and
+  ``habundare facere in uobis`` occur on adjacent horizontal lines. Their
+  exact order and the following sufficientiam clause identify 9:7–8.
+- Other horizontal lines above those show the Macedonians in verse 4
+  and the successive sowing clauses in verse 6. A second reader checked
+  the color and monochrome views after the passage was proposed. Verse 5
+  alignment is consistent, with lower confidence in individual letters.
+- The bottom of the leaf is damaged. The surviving words after the
+  verse 8 ending support the beginning of verse 9. No text was filled
+  in from the edition and called visible. See READINGS.txt.
+- Compared the known Julian overtext against Hillgarth and the readable
+  heading on the same image. The orientations distinguish the layers.
+  Fol. 14v's published CONFVGIO teaser remains an isolated word. No new
+  identification was made on fols. 14v or 42v.
+- Search terms used H 190 inf., H190inf, 36v, Corinthians, Corinthios,
+  Paolo, palimpsest, palinsesto, Vulgate and Vetus Latina. The public
+  Vetus Latina New Testament manuscript list lacks this shelfmark. No
+  prior identification of this passage surfaced. This does not cover
+  unpublished records or every manuscript edition.
+
+Evidence and reproduction
+
+036v-rle-left-lower.jpg and 036v-ktk02-left-lower.jpg are original crops
+served directly by St. Mary's University for the same native rectangle
+x=1316, y=3660, width=3740, height=1260. The output widths differ. The
+larger left-column view is 036v-analysis-left.png. Run python reproduce.py
+with NumPy, Pillow and SciPy installed to recreate the grayscale views.
+Use the color crops as evidence and the grayscale view to navigate the
+earlier lines. image_sources.tsv lists exact URLs.
+
+Primary f. 36v color crop for verses 7–8 and the start of 9
+https://jubilees.stmarytx.edu/iiif/Ambrosiana_H190inf_036v_RLE01_00.jp2/1316,3660,3740,1260/2350,/0/default.jpg
+Second processed mode, same field
+https://jubilees.stmarytx.edu/iiif/Ambrosiana_H190inf_036v_KTK02_00.jp2/1316,3660,3740,1260/1900,/0/default.jpg
+IIIF manifest
+https://jubilees.stmarytx.edu/iiifp/Ambrosiana_H190inf/manifest.json
+Project invitation and imaging notes
+https://palimpsest.stmarytx.edu/newsarchive.html
+https://palimpsest.stmarytx.edu/AmbrosianaArchive/Guides/Ambrosiana_H190inf_ProcessingNotes.html
+https://jubilees.stmarytx.edu/AmbrosianaArchive/Reports/WhitePaper-20191130.html
+https://doi.org/10.1353/mns.2024.a945373
+Latin comparison and manuscript references
+https://www.biblindex.org/en/bible/vulgata/2-co-9
+https://itseeweb.cal.bham.ac.uk/vetuslatina/NT-MSS/
+https://www.icatm.net/bibliotecabalmes/sites/default/files/public/analecta/AST_30.1/AST_30_1_5.pdf
+
+Status: Private working identification. External review, manuscript
+dating, diplomatic transcription and other underwriting remain open.
