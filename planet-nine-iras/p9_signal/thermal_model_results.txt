@@ -1,0 +1,9 @@
+T=42.25 K; apparent disk solid angle=3.785e-13 sr
+at 500 AU, radius=4.075 Earth radii
+at 600 AU, radius=4.890 Earth radii
+at 700 AU, radius=5.705 Earth radii
+95 GHz: 4.20 mJy (IRAS-only 95% profile 1.14 to 10.38 mJy)
+150 GHz: 10.14 mJy (IRAS-only 95% profile 2.78 to 24.88 mJy)
+220 GHz: 20.93 mJy (IRAS-only 95% profile 5.80 to 50.85 mJy)
+857 GHz: 213.28 mJy (IRAS-only 95% profile 67.24 to 468.52 mJy)
+90 um: 480.04 mJy (IRAS-only 95% profile 289.53 to 658.83 mJy)

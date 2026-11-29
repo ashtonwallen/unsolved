@@ -1,0 +1,72 @@
+{
+  "projected_crs": "EPSG:32639",
+  "comparison_threshold": 0.065,
+  "kumani": [
+    {
+      "threshold": 0.065,
+      "pixels": 115,
+      "easting": 379249.3043478261,
+      "northing": 4380161.739130435,
+      "lon": 49.59434340076511,
+      "lat": 39.56265665777554,
+      "qa_cloud_fraction": 0.3826086956521739,
+      "scene": "kumani_LT05_L2SP_166033_19930518_02_T1",
+      "distance_from_2023_m": 553
+    },
+    {
+      "threshold": 0.065,
+      "pixels": 80,
+      "easting": 379230.375,
+      "northing": 4380129.75,
+      "lon": 49.59412892606085,
+      "lat": 39.562365842070044,
+      "qa_cloud_fraction": 0.05,
+      "scene": "kumani_LT05_L2SP_166033_19930806_02_T1",
+      "distance_from_2023_m": 541
+    },
+    {
+      "threshold": 0.065,
+      "pixels": 67,
+      "easting": 379252.3880597015,
+      "northing": 4380100.298507462,
+      "lon": 49.59439046275599,
+      "lat": 39.56210364910823,
+      "qa_cloud_fraction": 0.0,
+      "scene": "kumani_LT05_L2SP_166033_20010321_02_T1",
+      "distance_from_2023_m": 570
+    },
+    {
+      "threshold": 0.065,
+      "pixels": 89,
+      "easting": 378706.5168539326,
+      "northing": 4380264.943820225,
+      "lon": 49.58800776253094,
+      "lat": 39.563509712508896,
+      "qa_cloud_fraction": 0.0,
+      "scene": "kumani_LC08_L2SP_166032_20230214_02_T1",
+      "distance_from_2023_m": 0
+    }
+  ],
+  "sangi-control": {
+    "max_pairwise_offset_m": 49,
+    "from_2023_m": [
+      44,
+      49,
+      47,
+      0
+    ]
+  },
+  "dashli-control": {
+    "max_pairwise_offset_m": 85,
+    "from_2023_m": [
+      72,
+      85,
+      60,
+      0
+    ]
+  },
+  "threshold_sensitivity_m": [
+    538,
+    600
+  ]
+}

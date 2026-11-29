@@ -1,0 +1,1 @@
+https://nida.esac.esa.int/nida-sl-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+4+tdt%2C+utc_start%2C+ra_deg%2C+dec%2C+aotname+FROM+ida.observations+WHERE+1%3DINTERSECTS%28CIRCLE%28%27ICRS%27%2C10.68470833%2C41.26875%2C0.083333%29%2Cs_region_fov%29

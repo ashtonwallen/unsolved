@@ -1,0 +1,6 @@
+IRAS apparent ecliptic latitude: -57.267820 deg
+AKARI apparent ecliptic latitude: -57.607013 deg
+Plane inclination for independent ranges and IRAS epochs: 115.064516 to 117.342658 deg
+With a 54 arcsec IRAS radius, 30 arcsec AKARI radius and 2 arcsec extra margin: 112.737057 to 119.670116 deg
+Caltech reference 100,000 inclinations: min=0.180000, max=46.840000 deg, overlap=0
+Smallest distance from candidate AKARI point to a reference J2018 position: 16.714454 deg

@@ -1,0 +1,122 @@
+[
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930110_02_T2",
+    "date": "1993-01-10",
+    "cloud": 75.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930126_02_T1",
+    "date": "1993-01-26",
+    "cloud": 4.0,
+    "clear_fraction": 1.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": 0,
+    "peak_nir": 0.0234,
+    "peak_swir": 0.0207
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930211_02_T2",
+    "date": "1993-02-11",
+    "cloud": 97.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930227_02_T1",
+    "date": "1993-02-27",
+    "cloud": 95.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930331_02_T1",
+    "date": "1993-03-31",
+    "cloud": 7.0,
+    "clear_fraction": 1.0,
+    "land_like_pixels": 739,
+    "largest_pixels": 738,
+    "contrast_largest_pixels": 0,
+    "peak_nir": 0.0523,
+    "peak_swir": 0.0362
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930416_02_T2",
+    "date": "1993-04-16",
+    "cloud": 99.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930502_02_T1",
+    "date": "1993-05-02",
+    "cloud": 88.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930518_02_T1",
+    "date": "1993-05-18",
+    "cloud": 24.0,
+    "clear_fraction": 0.745,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": 0,
+    "peak_nir": 0.0278,
+    "peak_swir": 0.0196
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930603_02_T2",
+    "date": "1993-06-03",
+    "cloud": 55.0,
+    "clear_fraction": 0.0,
+    "land_like_pixels": 0,
+    "largest_pixels": 0,
+    "contrast_largest_pixels": null,
+    "peak_nir": null,
+    "peak_swir": null
+  },
+  {
+    "site": "kumani",
+    "id": "LT05_L2SP_166033_19930619_02_T2",
+    "date": "1993-06-19",
+    "cloud": 53.0,
+    "clear_fraction": 0.311,
+    "land_like_pixels": 45,
+    "largest_pixels": 29,
+    "contrast_largest_pixels": 13,
+    "peak_nir": 0.071,
+    "peak_swir": 0.0551
+  }
+]

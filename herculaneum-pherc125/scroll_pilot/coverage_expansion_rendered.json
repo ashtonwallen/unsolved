@@ -1,0 +1,114 @@
+{
+  "meshes": [
+    {
+      "mesh": "z10544_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.5879976576135095,
+      "projected_area_cm2": 1.3611060050936001
+    },
+    {
+      "mesh": "z11136_w025",
+      "windows": 1,
+      "mesh_area_cm2": 1.489370580703628,
+      "projected_area_cm2": 1.3710276504744001
+    },
+    {
+      "mesh": "z11744_w045",
+      "windows": 1,
+      "mesh_area_cm2": 1.4263042271039899,
+      "projected_area_cm2": 1.3262049521728
+    },
+    {
+      "mesh": "z12944_w030",
+      "windows": 1,
+      "mesh_area_cm2": 1.468465820996662,
+      "projected_area_cm2": 1.3886622357272
+    },
+    {
+      "mesh": "z14144_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.5147329789801889,
+      "projected_area_cm2": 1.3871547065704
+    },
+    {
+      "mesh": "z14736_w025",
+      "windows": 1,
+      "mesh_area_cm2": 1.4676183098684745,
+      "projected_area_cm2": 1.411643290664
+    },
+    {
+      "mesh": "z14736_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.4714705308851226,
+      "projected_area_cm2": 1.3689065920096
+    },
+    {
+      "mesh": "z15344_w035",
+      "windows": 1,
+      "mesh_area_cm2": 1.462217039318506,
+      "projected_area_cm2": 1.390695647148
+    },
+    {
+      "mesh": "z15344_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.4995140086412773,
+      "projected_area_cm2": 1.3567061234848001
+    },
+    {
+      "mesh": "z15936_w040",
+      "windows": 1,
+      "mesh_area_cm2": 1.5202844460220506,
+      "projected_area_cm2": 1.447227990528
+    },
+    {
+      "mesh": "z15936_w045",
+      "windows": 1,
+      "mesh_area_cm2": 1.4935324872313425,
+      "projected_area_cm2": 1.3998635279504
+    },
+    {
+      "mesh": "z15936_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.49498894536262,
+      "projected_area_cm2": 1.3790736491136
+    },
+    {
+      "mesh": "z6336_w025",
+      "windows": 1,
+      "mesh_area_cm2": 1.4628400070474776,
+      "projected_area_cm2": 1.3384229501064
+    },
+    {
+      "mesh": "z7536_w025",
+      "windows": 1,
+      "mesh_area_cm2": 1.4375768884296027,
+      "projected_area_cm2": 1.3173175419112
+    },
+    {
+      "mesh": "z8144_w050",
+      "windows": 1,
+      "mesh_area_cm2": 1.4669644700015692,
+      "projected_area_cm2": 1.3553213001896
+    },
+    {
+      "mesh": "z8736_w030",
+      "windows": 1,
+      "mesh_area_cm2": 1.4575304102775568,
+      "projected_area_cm2": 1.3311131866368
+    },
+    {
+      "mesh": "z9344_w015",
+      "windows": 1,
+      "mesh_area_cm2": 1.376235359781552,
+      "projected_area_cm2": 1.3282558930024
+    },
+    {
+      "mesh": "z9936_w025",
+      "windows": 1,
+      "mesh_area_cm2": 1.4794907592818216,
+      "projected_area_cm2": 1.3587395349056
+    }
+  ],
+  "windows": 18,
+  "area_cm2_before_cross_mesh_overlap": 26.57713492754695
+}

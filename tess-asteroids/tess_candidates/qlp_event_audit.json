@@ -1,0 +1,346 @@
+[
+  {
+    "toi": "3724.01",
+    "btjd": 1838.1210110001266,
+    "sector": 19,
+    "input": "3724.01_s0019_qlp.fits",
+    "event_depth_catalog_ppm": 8780.0,
+    "duration_hours": 6.092,
+    "calibration": "TICA",
+    "channels": {
+      "SAP_FLUX": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 1.001894518658901,
+        "in_median_difference": -0.007632769320374488,
+        "in_mean_difference": -0.007286072003786271,
+        "flank_robust_scatter": 0.001110195505734542,
+        "flank_slope_per_hour": 0.00011341042435389566,
+        "median_depth_ppm": 7618.336240217614,
+        "mean_depth_ppm": 7272.294506151344,
+        "flank_scatter_ppm": 1108.0961968138208
+      },
+      "KSPSAP_FLUX_SML": {
+        "in_n": 11,
+        "flank_n": 19,
+        "baseline_at_midpoint": 0.9998761102404204,
+        "in_median_difference": -0.0065632613916469795,
+        "in_mean_difference": -0.006334002499883382,
+        "flank_robust_scatter": 0.00027916305951964596,
+        "flank_slope_per_hour": 1.376978032374904e-05,
+        "median_depth_ppm": 6564.074613272681,
+        "mean_depth_ppm": 6334.7873151608455,
+        "flank_scatter_ppm": 279.19764924928666
+      },
+      "KSPSAP_FLUX": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 1.0000030418758934,
+        "in_median_difference": -0.007829079535384031,
+        "in_mean_difference": -0.007463802018677155,
+        "flank_robust_scatter": 0.0010499496703217381,
+        "flank_slope_per_hour": 1.393399174435595e-05,
+        "median_depth_ppm": 7829.055720368167,
+        "mean_depth_ppm": 7463.779314786783,
+        "flank_scatter_ppm": 1049.9464765148618
+      },
+      "KSPSAP_FLUX_LAG": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 1.0000439818179423,
+        "in_median_difference": -0.00823946586647406,
+        "in_mean_difference": -0.00784356756214903,
+        "flank_robust_scatter": 0.0015334940247035268,
+        "flank_slope_per_hour": -2.1481253110431227e-06,
+        "median_depth_ppm": 8239.103495724103,
+        "mean_depth_ppm": 7843.222602960425,
+        "flank_scatter_ppm": 1533.4265818147776
+      },
+      "SAP_BKG": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 116.84441895852217,
+        "in_median_difference": 31.960270141041207,
+        "in_mean_difference": 8.806818757169475,
+        "flank_robust_scatter": 132.51869039182233,
+        "flank_slope_per_hour": 0.7973746147979266
+      },
+      "SAP_X": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 593.2670048732027,
+        "in_median_difference": 0.001682791333678324,
+        "in_mean_difference": 0.001570268405099672,
+        "flank_robust_scatter": 0.0010659199214791215,
+        "flank_slope_per_hour": -0.00014736669373645003
+      },
+      "SAP_Y": {
+        "in_n": 11,
+        "flank_n": 22,
+        "baseline_at_midpoint": 1267.84032862071,
+        "in_median_difference": 0.0003555791424787458,
+        "in_mean_difference": 0.0006325467415370605,
+        "flank_robust_scatter": 0.0007569692529823214,
+        "flank_slope_per_hour": -0.00028871969275564045
+      }
+    }
+  },
+  {
+    "toi": "5870.01",
+    "btjd": 2817.799422999844,
+    "sector": 55,
+    "input": "5870.01_s0055_qlp.fits",
+    "event_depth_catalog_ppm": 3736.0,
+    "duration_hours": 3.516,
+    "calibration": "TICA v1.1.2",
+    "channels": {
+      "SAP_FLUX": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1.0002788293400204,
+        "in_median_difference": -0.005161884100012504,
+        "in_mean_difference": -0.004857302054647926,
+        "flank_robust_scatter": 0.0009112581783038725,
+        "flank_slope_per_hour": 3.7800080115102876e-05,
+        "median_depth_ppm": 5160.445216478582,
+        "mean_depth_ppm": 4855.94807385132,
+        "flank_scatter_ppm": 911.004163614176
+      },
+      "KSPSAP_FLUX_SML": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1.0003499327002838,
+        "in_median_difference": -0.005058626590312809,
+        "in_mean_difference": -0.004751452928194899,
+        "flank_robust_scatter": 0.0007405940628873439,
+        "flank_slope_per_hour": -4.310572550893235e-05,
+        "median_depth_ppm": 5056.857030677114,
+        "mean_depth_ppm": 4749.790821067099,
+        "flank_scatter_ppm": 740.3349954632668
+      },
+      "KSPSAP_FLUX": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1.0003670037778924,
+        "in_median_difference": -0.0052300979536429315,
+        "in_mean_difference": -0.004931611806075278,
+        "flank_robust_scatter": 0.0009474702859174207,
+        "flank_slope_per_hour": -2.7741781341892378e-05,
+        "median_depth_ppm": 5228.179192127922,
+        "mean_depth_ppm": 4929.802549915196,
+        "flank_scatter_ppm": 947.1226883126823
+      },
+      "KSPSAP_FLUX_LAG": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1.0005246077021426,
+        "in_median_difference": -0.005155194716249811,
+        "in_mean_difference": -0.004932525112605321,
+        "flank_robust_scatter": 0.0010071793255451227,
+        "flank_slope_per_hour": -3.492595693456727e-05,
+        "median_depth_ppm": 5152.491679429557,
+        "mean_depth_ppm": 4929.93882872468,
+        "flank_scatter_ppm": 1006.6512285572503
+      },
+      "SAP_BKG": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 3524.311612467676,
+        "in_median_difference": 19.748174920222937,
+        "in_mean_difference": 135.77683456232126,
+        "flank_robust_scatter": 175.54378088559207,
+        "flank_slope_per_hour": 5.462096064249778
+      },
+      "SAP_X": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1353.0149720104873,
+        "in_median_difference": -0.00038571043660340365,
+        "in_mean_difference": -0.0001869104316085668,
+        "flank_robust_scatter": 0.0007290436889570174,
+        "flank_slope_per_hour": 0.0002487446987090276
+      },
+      "SAP_Y": {
+        "in_n": 16,
+        "flank_n": 28,
+        "baseline_at_midpoint": 1118.8209304215336,
+        "in_median_difference": -0.0001255301107221385,
+        "in_mean_difference": 0.00011432180563986094,
+        "flank_robust_scatter": 0.0007565677505737767,
+        "flank_slope_per_hour": 0.00023411224995088627
+      }
+    }
+  },
+  {
+    "toi": "5893.01",
+    "btjd": 2817.1711189998314,
+    "sector": 55,
+    "input": "5893.01_s0055_qlp.fits",
+    "event_depth_catalog_ppm": 7997.0,
+    "duration_hours": 5.718,
+    "calibration": "TICA v1.1.2",
+    "channels": {
+      "SAP_FLUX": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 0.9994821611579624,
+        "in_median_difference": -0.007190757012572435,
+        "in_mean_difference": -0.007170050586924603,
+        "flank_robust_scatter": 0.0016180833804005405,
+        "flank_slope_per_hour": 7.046239815951495e-05,
+        "median_depth_ppm": 7194.482595108546,
+        "mean_depth_ppm": 7173.7654413137825,
+        "flank_scatter_ppm": 1618.9217209498665
+      },
+      "KSPSAP_FLUX_SML": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 1.0000654116950418,
+        "in_median_difference": -0.006765037532016627,
+        "in_mean_difference": -0.006736424496384134,
+        "flank_robust_scatter": 0.001633415725134047,
+        "flank_slope_per_hour": 2.6248929943328882e-05,
+        "median_depth_ppm": 6764.59504838824,
+        "mean_depth_ppm": 6735.98388426049,
+        "flank_scatter_ppm": 1633.3088876311804
+      },
+      "KSPSAP_FLUX": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 1.0001082419067142,
+        "in_median_difference": -0.00716525380550076,
+        "in_mean_difference": -0.007146310212648171,
+        "flank_robust_scatter": 0.0016557077609312193,
+        "flank_slope_per_hour": 4.5889363505530954e-05,
+        "median_depth_ppm": 7164.478308708012,
+        "mean_depth_ppm": 7145.536766124109,
+        "flank_scatter_ppm": 1655.5285633629012
+      },
+      "KSPSAP_FLUX_LAG": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 1.0001970423388657,
+        "in_median_difference": -0.007561061661252366,
+        "in_mean_difference": -0.007370482462280564,
+        "flank_robust_scatter": 0.0013942428560577331,
+        "flank_slope_per_hour": 6.41788513257738e-05,
+        "median_depth_ppm": 7559.572105483878,
+        "mean_depth_ppm": 7369.030451285269,
+        "flank_scatter_ppm": 1393.9681853061961
+      },
+      "SAP_BKG": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 623.1376438769928,
+        "in_median_difference": 128.14581650835692,
+        "in_mean_difference": 126.01414127727577,
+        "flank_robust_scatter": 260.38915157428903,
+        "flank_slope_per_hour": -23.690276060923086
+      },
+      "SAP_X": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 367.7168968966678,
+        "in_median_difference": 0.0005676899839102134,
+        "in_mean_difference": 0.0005518800098358993,
+        "flank_robust_scatter": 0.001177067829594148,
+        "flank_slope_per_hour": 0.00029408823818873216
+      },
+      "SAP_Y": {
+        "in_n": 22,
+        "flank_n": 44,
+        "baseline_at_midpoint": 1071.4076273065973,
+        "in_median_difference": -0.0002227085753929714,
+        "in_mean_difference": -0.0004636160716700033,
+        "flank_robust_scatter": 0.0010103626876219322,
+        "flank_slope_per_hour": 0.00017705238268218135
+      }
+    }
+  },
+  {
+    "toi": "2472.01",
+    "btjd": 2198.8525390001014,
+    "sector": 32,
+    "input": "2472.01_s0032_qlp.fits",
+    "event_depth_catalog_ppm": 390.0,
+    "duration_hours": 6.71,
+    "calibration": "TICA v0.2.1",
+    "channels": {
+      "SAP_FLUX": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 0.9995018175267563,
+        "in_median_difference": -0.0005792636166445098,
+        "in_mean_difference": -0.0006099963829610169,
+        "flank_robust_scatter": 0.00030038613239055304,
+        "flank_slope_per_hour": -1.5649414688130186e-06,
+        "median_depth_ppm": 579.5523394623573,
+        "mean_depth_ppm": 610.3004239356347,
+        "flank_scatter_ppm": 300.5358540856398
+      },
+      "KSPSAP_FLUX_SML": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 1.00013641559042,
+        "in_median_difference": -0.0004103319905555125,
+        "in_mean_difference": -0.0004175184365469724,
+        "flank_robust_scatter": 0.000270066518969213,
+        "flank_slope_per_hour": -2.129107859848886e-06,
+        "median_depth_ppm": 410.2760225096667,
+        "mean_depth_ppm": 417.4614882915695,
+        "flank_scatter_ppm": 270.02968271061513
+      },
+      "KSPSAP_FLUX": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 1.0001507156256668,
+        "in_median_difference": -0.0004317529958284272,
+        "in_mean_difference": -0.00044645122191187624,
+        "flank_robust_scatter": 0.0003133494927364389,
+        "flank_slope_per_hour": -2.3148950470638515e-06,
+        "median_depth_ppm": 431.68793371140504,
+        "mean_depth_ppm": 446.3839448763366,
+        "flank_scatter_ppm": 313.3022731883125
+      },
+      "KSPSAP_FLUX_LAG": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 1.000150171263627,
+        "in_median_difference": -0.0004522758651595016,
+        "in_mean_difference": -0.00045962042568533485,
+        "flank_robust_scatter": 0.0003106754932220331,
+        "flank_slope_per_hour": -2.624675475622709e-06,
+        "median_depth_ppm": 452.2079565192489,
+        "mean_depth_ppm": 459.5514142687526,
+        "flank_scatter_ppm": 310.62884569575596
+      },
+      "SAP_BKG": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": -226.55853899431696,
+        "in_median_difference": -1.4050798489773513,
+        "in_mean_difference": -4.397163053967789,
+        "flank_robust_scatter": 61.81481057200889,
+        "flank_slope_per_hour": -0.3078051014907667
+      },
+      "SAP_X": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 1124.9868017951596,
+        "in_median_difference": -1.2523743407655274e-05,
+        "in_mean_difference": 6.266814569114234e-05,
+        "flank_robust_scatter": 0.0010026919478738818,
+        "flank_slope_per_hour": -0.00038788173365622526
+      },
+      "SAP_Y": {
+        "in_n": 35,
+        "flank_n": 71,
+        "baseline_at_midpoint": 947.7336138257573,
+        "in_median_difference": -0.0002974336661054622,
+        "in_mean_difference": 1.6664751732215727e-05,
+        "flank_robust_scatter": 0.0014314463274052286,
+        "flank_slope_per_hour": 0.00015312881896358742
+      }
+    }
+  }
+]

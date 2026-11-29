@@ -1,0 +1,23 @@
+EYE FILMMUSEUM BITS & PIECES 55 - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: DONE. Frame evidence for an identification a viewer had already made.
+
+SUMMARY
+Compared the archive's diving fragment frame by frame with a surviving
+print. Matches at 8:31 and 8:47 identify White Shadows in the South Seas
+(1928), and the intertitle names pearl diving. A viewer had already named the
+film. This project's contribution is the frame evidence. An email draft
+credited the viewer.
+
+FILES
+footage\                             frame samples, reference cuts, Film Daily scans
+outputs\eye-bits-and-pieces-55-match.png
+
+SOURCES
+https://www.youtube.com/watch?v=--Lk5sw8QJc&t=7s
+https://archive.org/details/white-shadows-in-the-south-seas_1928_202506?start=511
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

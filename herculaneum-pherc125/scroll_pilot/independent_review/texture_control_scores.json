@@ -1,0 +1,211 @@
+{
+  "training_polarity": {
+    "mean_brightness": -1,
+    "local_variance": -1,
+    "depth_variation": -1,
+    "edge_energy": -1,
+    "spot_energy": -1,
+    "row_autocorrelation": 1,
+    "column_autocorrelation": -1
+  },
+  "controls": {
+    "w035_training": {
+      "ink_fraction": 0.2839952945400602,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.29615150876186147,
+          "roc_auc": 0.5093373370647869
+        },
+        "local_variance": {
+          "average_precision": 0.32670359877824195,
+          "roc_auc": 0.541976459896865
+        },
+        "depth_variation": {
+          "average_precision": 0.3072618487286557,
+          "roc_auc": 0.5158806045288323
+        },
+        "edge_energy": {
+          "average_precision": 0.3564155143207011,
+          "roc_auc": 0.5939500712870216
+        },
+        "spot_energy": {
+          "average_precision": 0.3892638480823419,
+          "roc_auc": 0.6322024871931999
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.3313551938412046,
+          "roc_auc": 0.5710184825721898
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.28902677041386876,
+          "roc_auc": 0.5081084167622504
+        }
+      }
+    },
+    "official_w00_holdout": {
+      "ink_fraction": 0.36380585763965667,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.32981479592103297,
+          "roc_auc": 0.45028380579264493
+        },
+        "local_variance": {
+          "average_precision": 0.325338106424262,
+          "roc_auc": 0.45751179206771514
+        },
+        "depth_variation": {
+          "average_precision": 0.33439943623103774,
+          "roc_auc": 0.4750011402444525
+        },
+        "edge_energy": {
+          "average_precision": 0.31770407722262395,
+          "roc_auc": 0.44662026489475404
+        },
+        "spot_energy": {
+          "average_precision": 0.3190165924974449,
+          "roc_auc": 0.4550364152687876
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.35429881467498253,
+          "roc_auc": 0.5052904997159647
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.36439057859471535,
+          "roc_auc": 0.5221042768894901
+        }
+      }
+    },
+    "native_tile_00": {
+      "ink_fraction": 0.28530139269774696,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.22633721712850882,
+          "roc_auc": 0.3852877824519755
+        },
+        "local_variance": {
+          "average_precision": 0.2717518890258947,
+          "roc_auc": 0.45620957823435315
+        },
+        "depth_variation": {
+          "average_precision": 0.23395195854469936,
+          "roc_auc": 0.3952306480356945
+        },
+        "edge_energy": {
+          "average_precision": 0.2690398121781657,
+          "roc_auc": 0.47148787858686947
+        },
+        "spot_energy": {
+          "average_precision": 0.28199466733113854,
+          "roc_auc": 0.5103664086949669
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.28153212049035503,
+          "roc_auc": 0.5279160790438149
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.31907012572175203,
+          "roc_auc": 0.5543760788349203
+        }
+      }
+    },
+    "native_tile_01": {
+      "ink_fraction": 0.08483901935779685,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.06211602058179961,
+          "roc_auc": 0.3786976755451924
+        },
+        "local_variance": {
+          "average_precision": 0.23382585870028907,
+          "roc_auc": 0.8100269619083288
+        },
+        "depth_variation": {
+          "average_precision": 0.2694840536311322,
+          "roc_auc": 0.853210891370267
+        },
+        "edge_energy": {
+          "average_precision": 0.20371441564986653,
+          "roc_auc": 0.7868175193410171
+        },
+        "spot_energy": {
+          "average_precision": 0.1545667450227295,
+          "roc_auc": 0.7450550668082205
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.06342741729228163,
+          "roc_auc": 0.3880099272750629
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.08991031232791503,
+          "roc_auc": 0.5690649392937283
+        }
+      }
+    },
+    "native_tile_03": {
+      "ink_fraction": 0.33046554084892743,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.242841430915055,
+          "roc_auc": 0.3255088807200901
+        },
+        "local_variance": {
+          "average_precision": 0.3998310323773252,
+          "roc_auc": 0.6333473334208308
+        },
+        "depth_variation": {
+          "average_precision": 0.3405483307590048,
+          "roc_auc": 0.5036512303159584
+        },
+        "edge_energy": {
+          "average_precision": 0.37903240129661797,
+          "roc_auc": 0.6185659520465868
+        },
+        "spot_energy": {
+          "average_precision": 0.3408036242343474,
+          "roc_auc": 0.5565242949763606
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.42794590010059963,
+          "roc_auc": 0.6373959802890311
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.5418644354204875,
+          "roc_auc": 0.711953247307944
+        }
+      }
+    },
+    "native_tile_04": {
+      "ink_fraction": 0.2650737734211467,
+      "features": {
+        "mean_brightness": {
+          "average_precision": 0.26445433110382055,
+          "roc_auc": 0.47782351430224856
+        },
+        "local_variance": {
+          "average_precision": 0.256734130635303,
+          "roc_auc": 0.5052839086622382
+        },
+        "depth_variation": {
+          "average_precision": 0.2292454159686182,
+          "roc_auc": 0.43626940510859047
+        },
+        "edge_energy": {
+          "average_precision": 0.2856858378846462,
+          "roc_auc": 0.5503527712536843
+        },
+        "spot_energy": {
+          "average_precision": 0.31476922038931954,
+          "roc_auc": 0.5601233993255579
+        },
+        "row_autocorrelation": {
+          "average_precision": 0.24913410369994266,
+          "roc_auc": 0.48364724500974976
+        },
+        "column_autocorrelation": {
+          "average_precision": 0.22234557414030903,
+          "roc_auc": 0.42823267347079674
+        }
+      }
+    }
+  }
+}

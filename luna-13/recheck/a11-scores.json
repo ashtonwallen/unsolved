@@ -1,0 +1,55 @@
+{
+  "site": "a11",
+  "reference": "M175124932RC",
+  "frames": [
+    "M175124932RC",
+    "M129133239RC",
+    "M177481212RC",
+    "M1277607697LC",
+    "M1157600009RC"
+  ],
+  "published_pixel": [
+    891,
+    892
+  ],
+  "registered_truth_pixel": [
+    887,
+    892
+  ],
+  "joint": {
+    "number_of_ranked_peaks": 36773,
+    "within_m": 4.5,
+    "nearest_top100_m": 85.853,
+    "rank": 12417,
+    "score": 0.31619834899902344,
+    "offset_m": 0.92,
+    "at_pixel": [
+      886,
+      893
+    ]
+  },
+  "bright": {
+    "number_of_ranked_peaks": 33827,
+    "within_m": 4.5,
+    "nearest_top100_m": 1.952,
+    "rank": 18,
+    "score": 6.111540794372559,
+    "offset_m": 1.952,
+    "at_pixel": [
+      887,
+      889
+    ]
+  },
+  "shadow": {
+    "number_of_ranked_peaks": 33915,
+    "within_m": 4.5,
+    "nearest_top100_m": 43.085,
+    "rank": 21313,
+    "score": 0.34995943307876587,
+    "offset_m": 0.651,
+    "at_pixel": [
+      886,
+      892
+    ]
+  }
+}

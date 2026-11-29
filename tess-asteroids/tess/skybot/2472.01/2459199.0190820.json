@@ -1,0 +1,76 @@
+{
+  "epoch_utc_jd": 2459199.0190820163,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459199.01908202&-ra=67.042733&-dec=-3.145653&-rd=0.4&-observer=%40tess&-mime=json&-output=basic&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Num": 438025,
+      "Name": "2004 CA52",
+      "RA (hms)": "04 27 47.1912",
+      "DEC (dms)": "-03 07 50.803",
+      "Class": "MB>Inner",
+      "VMag (mag)": 19.9,
+      "Err (arcsec)": 0.242,
+      "d (arcsec)": 349.577,
+      "dRA (arcsec/h)": -39.7268,
+      "dDEC (arcsec/h)": 25.1963,
+      "dg (ua)": 1.29759954067,
+      "dh (ua)": 2.20212219023,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2004 CA52\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2004_CA52"
+      }
+    },
+    {
+      "Name": "2019 PJ13",
+      "RA (hms)": "04 28 59.9587",
+      "DEC (dms)": "-03 00 36.005",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.1,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 890.349,
+      "dRA (arcsec/h)": -26.1169,
+      "dDEC (arcsec/h)": 2.0328,
+      "dg (ua)": 2.20225551192,
+      "dh (ua)": 3.09126969531,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2019 PJ13\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2019_PJ13"
+      }
+    },
+    {
+      "Name": "2010 BL8",
+      "RA (hms)": "04 28 59.9565",
+      "DEC (dms)": "-03 00 35.923",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.2,
+      "Err (arcsec)": 0.024,
+      "d (arcsec)": 890.366,
+      "dRA (arcsec/h)": -26.1169,
+      "dDEC (arcsec/h)": 2.0328,
+      "dg (ua)": 2.20225531472,
+      "dh (ua)": 3.09126959507,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 BL8\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_BL8"
+      }
+    },
+    {
+      "Num": 280976,
+      "Name": "2006 DQ46",
+      "RA (hms)": "04 27 0.7441",
+      "DEC (dms)": "-03 10 26.524",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.1,
+      "Err (arcsec)": 0.017,
+      "d (arcsec)": 1046.103,
+      "dRA (arcsec/h)": -26.003,
+      "dDEC (arcsec/h)": -0.914,
+      "dg (ua)": 2.22803613689,
+      "dh (ua)": 3.11425444013,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2006 DQ46\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2006_DQ46"
+      }
+    }
+  ]
+}

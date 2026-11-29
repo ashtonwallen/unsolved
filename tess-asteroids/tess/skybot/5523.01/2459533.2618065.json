@@ -1,0 +1,587 @@
+{
+  "epoch_utc_jd": 2459533.261806534,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459533.26180653&-ra=169.117028&-dec=-3.975441&-rd=0.4&-observer=%40tess&-mime=json&-output=basic&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Num": 367395,
+      "Name": "2008 OD25",
+      "RA (hms)": "11 16 25.3826",
+      "DEC (dms)": "-04 00 50.549",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.2,
+      "Err (arcsec)": 0.03,
+      "d (arcsec)": 144.733,
+      "dRA (arcsec/h)": 34.8818,
+      "dDEC (arcsec/h)": -20.3955,
+      "dg (ua)": 3.60821497165,
+      "dh (ua)": 3.24814869705,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2008 OD25\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2008_OD25"
+      }
+    },
+    {
+      "Num": 220716,
+      "Name": "2004 SX25",
+      "RA (hms)": "11 16 21.9849",
+      "DEC (dms)": "-04 02 26.760",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.1,
+      "Err (arcsec)": 0.005,
+      "d (arcsec)": 252.275,
+      "dRA (arcsec/h)": 42.7422,
+      "dDEC (arcsec/h)": -20.135,
+      "dg (ua)": 3.19569457743,
+      "dh (ua)": 2.85283391527,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2004 SX25\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2004_SX25"
+      }
+    },
+    {
+      "Name": "2011 EY82",
+      "RA (hms)": "11 16 14.2437",
+      "DEC (dms)": "-04 01 4.815",
+      "Class": "MB>Inner",
+      "VMag (mag)": 22.8,
+      "Err (arcsec)": 0.029,
+      "d (arcsec)": 257.655,
+      "dRA (arcsec/h)": 59.6344,
+      "dDEC (arcsec/h)": -33.5272,
+      "dg (ua)": 2.49749939894,
+      "dh (ua)": 2.198662719,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2011 EY82\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2011_EY82"
+      }
+    },
+    {
+      "Name": "2014 NJ52",
+      "RA (hms)": "11 16 14.1827",
+      "DEC (dms)": "-03 54 24.032",
+      "Class": "MB>Outer",
+      "VMag (mag)": 25.3,
+      "Err (arcsec)": 0.273,
+      "d (arcsec)": 323.382,
+      "dRA (arcsec/h)": 23.1572,
+      "dDEC (arcsec/h)": -17.4573,
+      "dg (ua)": 4.40576513058,
+      "dh (ua)": 4.02366091388,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 NJ52\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_NJ52"
+      }
+    },
+    {
+      "Name": "2008 VS90",
+      "RA (hms)": "11 16 33.2583",
+      "DEC (dms)": "-04 04 33.122",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.9,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 369.723,
+      "dRA (arcsec/h)": 34.8188,
+      "dDEC (arcsec/h)": -17.811,
+      "dg (ua)": 3.70637086744,
+      "dh (ua)": 3.3419858617,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2008 VS90\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2008_VS90"
+      }
+    },
+    {
+      "Name": "2016 AT268",
+      "RA (hms)": "11 16 42.1789",
+      "DEC (dms)": "-04 04 9.293",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.7,
+      "Err (arcsec)": 0.034,
+      "d (arcsec)": 398.131,
+      "dRA (arcsec/h)": 36.4092,
+      "dDEC (arcsec/h)": -21.2538,
+      "dg (ua)": 3.48970799217,
+      "dh (ua)": 3.13269560653,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2016 AT268\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2016_AT268"
+      }
+    },
+    {
+      "Name": "2014 KQ68",
+      "RA (hms)": "11 16 22.4117",
+      "DEC (dms)": "-03 51 57.469",
+      "Class": "MB>Middle",
+      "VMag (mag)": 23.9,
+      "Err (arcsec)": 0.042,
+      "d (arcsec)": 403.165,
+      "dRA (arcsec/h)": 32.9833,
+      "dDEC (arcsec/h)": -16.047,
+      "dg (ua)": 3.7370451824,
+      "dh (ua)": 3.37346790546,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 KQ68\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_KQ68"
+      }
+    },
+    {
+      "Num": 409196,
+      "Name": "2003 UM373",
+      "RA (hms)": "11 15 59.3926",
+      "DEC (dms)": "-03 56 38.202",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.5,
+      "Err (arcsec)": 0.007,
+      "d (arcsec)": 444.103,
+      "dRA (arcsec/h)": 38.5438,
+      "dDEC (arcsec/h)": -19.2831,
+      "dg (ua)": 3.41728766048,
+      "dh (ua)": 3.06669464054,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 UM373\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_UM373"
+      }
+    },
+    {
+      "Num": 229952,
+      "Name": "1998 XM25",
+      "RA (hms)": "11 16 56.0611",
+      "DEC (dms)": "-04 07 13.609",
+      "Class": "MB>Inner",
+      "VMag (mag)": 22.3,
+      "Err (arcsec)": 0.048,
+      "d (arcsec)": 669.111,
+      "dRA (arcsec/h)": 43.3593,
+      "dDEC (arcsec/h)": -24.9856,
+      "dg (ua)": 2.88803504683,
+      "dh (ua)": 2.55873847186,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"1998 XM25\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/1998_XM25"
+      }
+    },
+    {
+      "Name": "2011 UF323",
+      "RA (hms)": "11 15 47.4490",
+      "DEC (dms)": "-04 03 34.674",
+      "Class": "MB>Middle",
+      "VMag (mag)": 23.2,
+      "Err (arcsec)": 0.143,
+      "d (arcsec)": 679.42,
+      "dRA (arcsec/h)": 40.1002,
+      "dDEC (arcsec/h)": -21.7153,
+      "dg (ua)": 3.19315184137,
+      "dh (ua)": 2.85261651075,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2011 UF323\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2011_UF323"
+      }
+    },
+    {
+      "Num": 400995,
+      "Name": "2011 GN41",
+      "RA (hms)": "11 17 13.6755",
+      "DEC (dms)": "-03 59 1.992",
+      "Class": "Hungaria",
+      "VMag (mag)": 22.2,
+      "Err (arcsec)": 0.125,
+      "d (arcsec)": 682.863,
+      "dRA (arcsec/h)": 70.1136,
+      "dDEC (arcsec/h)": -17.8978,
+      "dg (ua)": 2.22847695243,
+      "dh (ua)": 1.95053677859,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2011 GN41\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2011_GN41"
+      }
+    },
+    {
+      "Name": "2009 BE15",
+      "RA (hms)": "11 17 9.9216",
+      "DEC (dms)": "-03 52 47.977",
+      "Class": "MB>Middle",
+      "VMag (mag)": 22.8,
+      "Err (arcsec)": 950780,
+      "d (arcsec)": 714.15,
+      "dRA (arcsec/h)": 45.7861,
+      "dDEC (arcsec/h)": -32.2643,
+      "dg (ua)": 2.91867052078,
+      "dh (ua)": 2.58797326011,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2009 BE15\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2009_BE15"
+      }
+    },
+    {
+      "Num": 115519,
+      "Name": "2003 UN37",
+      "RA (hms)": "11 16 45.4846",
+      "DEC (dms)": "-04 10 0.878",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.5,
+      "Err (arcsec)": 0.007,
+      "d (arcsec)": 736.809,
+      "dRA (arcsec/h)": 36.4536,
+      "dDEC (arcsec/h)": -23.5131,
+      "dg (ua)": 3.45221992202,
+      "dh (ua)": 3.0959420613,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 UN37\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_UN37"
+      }
+    },
+    {
+      "Name": "2016 CT97",
+      "RA (hms)": "11 17 0.2828",
+      "DEC (dms)": "-03 47 46.520",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.3,
+      "Err (arcsec)": 0.034,
+      "d (arcsec)": 805.157,
+      "dRA (arcsec/h)": 36.9467,
+      "dDEC (arcsec/h)": -22.2427,
+      "dg (ua)": 3.50391277213,
+      "dh (ua)": 3.14662910618,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2016 CT97\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2016_CT97"
+      }
+    },
+    {
+      "Num": 64227,
+      "Name": "2001 TG115",
+      "RA (hms)": "11 15 41.0169",
+      "DEC (dms)": "-03 48 48.918",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21,
+      "Err (arcsec)": 0.017,
+      "d (arcsec)": 914.176,
+      "dRA (arcsec/h)": 32.6955,
+      "dDEC (arcsec/h)": -18.8652,
+      "dg (ua)": 3.7048584721,
+      "dh (ua)": 3.34539714955,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2001 TG115\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2001_TG115"
+      }
+    },
+    {
+      "Name": "2016 AV168",
+      "RA (hms)": "11 15 24.3030",
+      "DEC (dms)": "-04 04 34.213",
+      "Class": "MB>Outer",
+      "VMag (mag)": 23.1,
+      "Err (arcsec)": 0.228,
+      "d (arcsec)": 1020.972,
+      "dRA (arcsec/h)": 36.6246,
+      "dDEC (arcsec/h)": -20.9782,
+      "dg (ua)": 3.52914132861,
+      "dh (ua)": 3.17573749312,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2016 AV168\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2016_AV168"
+      }
+    },
+    {
+      "Num": 392979,
+      "Name": "2012 XW46",
+      "RA (hms)": "11 16 13.2197",
+      "DEC (dms)": "-03 41 29.598",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.7,
+      "Err (arcsec)": 0.293,
+      "d (arcsec)": 1045.94,
+      "dRA (arcsec/h)": 46.9472,
+      "dDEC (arcsec/h)": -25.2651,
+      "dg (ua)": 2.89465282493,
+      "dh (ua)": 2.57020446721,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2012 XW46\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2012_XW46"
+      }
+    },
+    {
+      "Num": 287127,
+      "Name": "2002 RZ184",
+      "RA (hms)": "11 17 35.1149",
+      "DEC (dms)": "-04 04 45.992",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.1,
+      "Err (arcsec)": 0.494,
+      "d (arcsec)": 1070.555,
+      "dRA (arcsec/h)": 49.8323,
+      "dDEC (arcsec/h)": -26.6969,
+      "dg (ua)": 2.68235960148,
+      "dh (ua)": 2.36383094081,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 RZ184\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_RZ184"
+      }
+    },
+    {
+      "Name": "2013 HL125",
+      "RA (hms)": "11 16 9.0972",
+      "DEC (dms)": "-04 17 3.141",
+      "Class": "MB>Middle",
+      "VMag (mag)": 24.1,
+      "Err (arcsec)": 0.003,
+      "d (arcsec)": 1147.298,
+      "dRA (arcsec/h)": 32.4069,
+      "dDEC (arcsec/h)": -19.0158,
+      "dg (ua)": 3.75330058033,
+      "dh (ua)": 3.38780777106,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2013 HL125\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2013_HL125"
+      }
+    },
+    {
+      "Num": 496365,
+      "Name": "2013 RJ32",
+      "RA (hms)": "11 15 38.6571",
+      "DEC (dms)": "-03 43 35.423",
+      "Class": "MB>Cybele",
+      "VMag (mag)": 22.5,
+      "Err (arcsec)": 0.192,
+      "d (arcsec)": 1162.066,
+      "dRA (arcsec/h)": 25.0051,
+      "dDEC (arcsec/h)": -18.2258,
+      "dg (ua)": 4.26815690334,
+      "dh (ua)": 3.89270344943,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2013 RJ32\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2013_RJ32"
+      }
+    },
+    {
+      "Name": "2014 BP60",
+      "RA (hms)": "11 17 43.5687",
+      "DEC (dms)": "-04 05 44.727",
+      "Class": "Hungaria",
+      "VMag (mag)": 23,
+      "Err (arcsec)": 0.625,
+      "d (arcsec)": 1209.644,
+      "dRA (arcsec/h)": 65.8507,
+      "dDEC (arcsec/h)": -16.8676,
+      "dg (ua)": 2.26463541983,
+      "dh (ua)": 1.98034639101,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 BP60\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_BP60"
+      }
+    },
+    {
+      "Num": 298430,
+      "Name": "2003 TF57",
+      "RA (hms)": "11 17 48.1227",
+      "DEC (dms)": "-03 51 58.995",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.8,
+      "Err (arcsec)": 0.171,
+      "d (arcsec)": 1260.446,
+      "dRA (arcsec/h)": 40.292,
+      "dDEC (arcsec/h)": -27.4202,
+      "dg (ua)": 3.13508209847,
+      "dh (ua)": 2.79035240039,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 TF57\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_TF57"
+      }
+    },
+    {
+      "Num": 46253,
+      "Name": "2001 HW34",
+      "RA (hms)": "11 16 4.8359",
+      "DEC (dms)": "-03 38 16.893",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.3,
+      "Err (arcsec)": 0.036,
+      "d (arcsec)": 1263.575,
+      "dRA (arcsec/h)": 33.3576,
+      "dDEC (arcsec/h)": -18.0675,
+      "dg (ua)": 3.75837440009,
+      "dh (ua)": 3.39648102127,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2001 HW34\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2001_HW34"
+      }
+    },
+    {
+      "Num": 406803,
+      "Name": "2008 UX64",
+      "RA (hms)": "11 15 30.7762",
+      "DEC (dms)": "-03 42 52.595",
+      "Class": "MB>Cybele",
+      "VMag (mag)": 21.6,
+      "Err (arcsec)": 0.299,
+      "d (arcsec)": 1271.784,
+      "dRA (arcsec/h)": 44.3272,
+      "dDEC (arcsec/h)": -25.3289,
+      "dg (ua)": 2.78027542842,
+      "dh (ua)": 2.46559940566,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2008 UX64\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2008_UX64"
+      }
+    },
+    {
+      "Num": 409674,
+      "Name": "2005 YJ266",
+      "RA (hms)": "11 16 22.1244",
+      "DEC (dms)": "-04 19 48.276",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.7,
+      "Err (arcsec)": 0.022,
+      "d (arcsec)": 1279.817,
+      "dRA (arcsec/h)": 43.0012,
+      "dDEC (arcsec/h)": -27.7981,
+      "dg (ua)": 3.06346315675,
+      "dh (ua)": 2.7255829904,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2005 YJ266\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2005_YJ266"
+      }
+    },
+    {
+      "Num": 517164,
+      "Name": "2013 NU26",
+      "RA (hms)": "11 15 43.0870",
+      "DEC (dms)": "-03 40 18.508",
+      "Class": "MB>Outer",
+      "VMag (mag)": 23.3,
+      "Err (arcsec)": 0.003,
+      "d (arcsec)": 1283.923,
+      "dRA (arcsec/h)": 30.8551,
+      "dDEC (arcsec/h)": -20.8034,
+      "dg (ua)": 3.80671938292,
+      "dh (ua)": 3.44448928914,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2013 NU26\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2013_NU26"
+      }
+    },
+    {
+      "Num": 230416,
+      "Name": "2002 NG26",
+      "RA (hms)": "11 15 9.2321",
+      "DEC (dms)": "-04 07 58.854",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.9,
+      "Err (arcsec)": 0.001,
+      "d (arcsec)": 1309.162,
+      "dRA (arcsec/h)": 25.452,
+      "dDEC (arcsec/h)": -19.507,
+      "dg (ua)": 4.20655938901,
+      "dh (ua)": 3.83244141561,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 NG26\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_NG26"
+      }
+    },
+    {
+      "Name": "2010 TJ54",
+      "RA (hms)": "11 16 37.8050",
+      "DEC (dms)": "-03 36 44.999",
+      "Class": "NEA>Amor",
+      "VMag (mag)": 23.9,
+      "Err (arcsec)": 0.327,
+      "d (arcsec)": 1314.678,
+      "dRA (arcsec/h)": 61.8812,
+      "dDEC (arcsec/h)": -27.4879,
+      "dg (ua)": 2.11146158938,
+      "dh (ua)": 1.85094251723,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 TJ54\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_TJ54"
+      }
+    },
+    {
+      "Num": 462442,
+      "Name": "2008 UY59",
+      "RA (hms)": "11 17 15.3405",
+      "DEC (dms)": "-04 17 0.807",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.3,
+      "Err (arcsec)": 0.032,
+      "d (arcsec)": 1315.377,
+      "dRA (arcsec/h)": 33.5762,
+      "dDEC (arcsec/h)": -19.6393,
+      "dg (ua)": 3.758967501,
+      "dh (ua)": 3.3889163578,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2008 UY59\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2008_UY59"
+      }
+    },
+    {
+      "Num": 215946,
+      "Name": "2005 MA23",
+      "RA (hms)": "11 16 12.7905",
+      "DEC (dms)": "-03 36 14.908",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.7,
+      "Err (arcsec)": 0.074,
+      "d (arcsec)": 1356.163,
+      "dRA (arcsec/h)": 33.9843,
+      "dDEC (arcsec/h)": -22.3907,
+      "dg (ua)": 3.57607146148,
+      "dh (ua)": 3.22024875486,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2005 MA23\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2005_MA23"
+      }
+    },
+    {
+      "Num": 416207,
+      "Name": "2002 TZ349",
+      "RA (hms)": "11 17 59.2826",
+      "DEC (dms)": "-04 03 31.343",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.9,
+      "Err (arcsec)": 0.035,
+      "d (arcsec)": 1397.134,
+      "dRA (arcsec/h)": 32.9114,
+      "dDEC (arcsec/h)": -19.4174,
+      "dg (ua)": 3.77303621542,
+      "dh (ua)": 3.40083013921,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 TZ349\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_TZ349"
+      }
+    },
+    {
+      "Name": "2003 UK",
+      "RA (hms)": "11 17 38.2587",
+      "DEC (dms)": "-04 14 10.460",
+      "Class": "MB>Middle",
+      "VMag (mag)": 23.6,
+      "Err (arcsec)": 0.79,
+      "d (arcsec)": 1408.469,
+      "dRA (arcsec/h)": 34.0848,
+      "dDEC (arcsec/h)": -13.287,
+      "dg (ua)": 3.59011143278,
+      "dh (ua)": 3.22468453925,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 UK\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_UK"
+      }
+    },
+    {
+      "Num": 520849,
+      "Name": "2014 UX238",
+      "RA (hms)": "11 16 18.2976",
+      "DEC (dms)": "-03 34 50.260",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.3,
+      "Err (arcsec)": 0.047,
+      "d (arcsec)": 1428.882,
+      "dRA (arcsec/h)": 37.4477,
+      "dDEC (arcsec/h)": -22.309,
+      "dg (ua)": 3.46420877617,
+      "dh (ua)": 3.11244866565,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 UX238\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_UX238"
+      }
+    }
+  ]
+}

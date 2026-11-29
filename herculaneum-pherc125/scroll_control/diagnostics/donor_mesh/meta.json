@@ -1,0 +1,165 @@
+{
+  "uuid": "flattened.tifxyz",
+  "name": "flattened.tifxyz",
+  "type": "seg",
+  "format": "tifxyz",
+  "scale": [
+    0.05,
+    0.05
+  ],
+  "bbox": [
+    [
+      2253.0751953125,
+      1786.8150634765625,
+      -7.452993869781494
+    ],
+    [
+      4837.37939453125,
+      4287.32568359375,
+      3369.143798828125
+    ]
+  ],
+  "area_vx2": 9718800.0,
+  "area_cm2": 8.979252190272001,
+  "fit_config": {
+    "args": {
+      "model-init": "flatten",
+      "flatten_solver": "forward",
+      "flatten_initial_inversion": false,
+      "flatten_output_step": 20.0,
+      "flatten_output_margin": 0.0,
+      "flatten_edge_step_global_scale": 100.0,
+      "device": "cpu",
+      "model-output": "/home/ubuntu/donor-labels-20260906/expansion/segmentation-review/841-expanded-layer-05/flatten-model.pt",
+      "input": null,
+      "downscale": 4.0,
+      "crop": null,
+      "seed": null,
+      "model-w": null,
+      "model-w-unit": "voxels",
+      "model-h": null,
+      "winding-volume": null,
+      "cuda-gridsample": 1,
+      "erode-valid-mask": 0,
+      "sparse-prefetch-backend": "tensorstore",
+      "corr-point-roi": false,
+      "corr-point-roi-init-margin": 80,
+      "corr-point-roi-output-radius": 20,
+      "mesh-step": 100,
+      "winding-step": 25,
+      "subsample-mesh": 4,
+      "subsample-winding": 4,
+      "depth": 3,
+      "mesh-h": 32,
+      "mesh-w": 32,
+      "init-mode": "cylinder_seed",
+      "z-center": 0.0,
+      "pyramid-d": true,
+      "model-input": null,
+      "snapshot-interval": 1000,
+      "normal-mask-zero": 0,
+      "out-dir": null,
+      "tifxyz-init": null,
+      "self-map-init": "off",
+      "flatten-solver": "forward",
+      "approval-inpaint": false,
+      "approval-inpaint-corr-spacing": null,
+      "approval-inpaint-padding-frac": 0.25,
+      "approval-inpaint-output-mask": false,
+      "approval-inpaint-output-mask-dilate": 3,
+      "approval-inpaint-tifxyz": null,
+      "tifxyz-flow-gate-channels": false,
+      "progress": false
+    },
+    "base": {
+      "flatten_sdir": 1.0,
+      "flatten_edge_step": 1.0,
+      "flatten_avg_offset": 1.0,
+      "flatten_orient": 2.0
+    },
+    "stages": [
+      {
+        "name": "flatten",
+        "steps": 4500,
+        "lr": 0.01,
+        "params": [
+          "map_flatten_ms"
+        ],
+        "min_scaledown": 0,
+        "args": {
+          "compile_flatten": false,
+          "compile_flatten_combined": false,
+          "flatten_diagnostics": false,
+          "fused_flatten_adam_clamp": false,
+          "flatten_support": true,
+          "flatten_support_radius": 1,
+          "flatten_orient_min_det": 0.01,
+          "flatten_filter_source_angles": false,
+          "flatten_max_update": 0.1,
+          "flatten_sdir_eps": 1e-08,
+          "status_interval": 100,
+          "auto_steps_window": 2000,
+          "auto_steps_max": 100000,
+          "auto_steps_rel_threshold": 1e-05,
+          "flatten_renorm_interval": 500
+        }
+      },
+      {
+        "name": "flatten",
+        "steps": 1000,
+        "lr": 0.001,
+        "params": [
+          "map_flatten_ms"
+        ],
+        "min_scaledown": 0,
+        "args": {
+          "compile_flatten": false,
+          "compile_flatten_combined": false,
+          "flatten_diagnostics": false,
+          "fused_flatten_adam_clamp": false,
+          "flatten_support": true,
+          "flatten_support_radius": 1,
+          "flatten_orient_min_det": 0.01,
+          "flatten_filter_source_angles": false,
+          "flatten_max_update": 0.1,
+          "flatten_sdir_eps": 1e-08,
+          "status_interval": 100,
+          "auto_steps_window": 2000,
+          "auto_steps_max": 100000,
+          "auto_steps_rel_threshold": 1e-05
+        }
+      },
+      {
+        "name": "flatten",
+        "steps": 1000,
+        "lr": 0.0001,
+        "params": [
+          "map_flatten_ms"
+        ],
+        "min_scaledown": 0,
+        "args": {
+          "compile_flatten": false,
+          "compile_flatten_combined": false,
+          "flatten_diagnostics": false,
+          "fused_flatten_adam_clamp": false,
+          "flatten_support": true,
+          "flatten_support_radius": 1,
+          "flatten_orient_min_det": 0.01,
+          "flatten_filter_source_angles": false,
+          "flatten_max_update": 0.1,
+          "flatten_sdir_eps": 1e-08,
+          "status_interval": 100,
+          "auto_steps_window": 2000,
+          "auto_steps_max": 100000,
+          "auto_steps_rel_threshold": 1e-05
+        }
+      }
+    ],
+    "external_surfaces": [
+      {
+        "path": "/home/ubuntu/donor-labels-20260906/expansion/841-growth/outputs-m7/layer-05"
+      }
+    ],
+    "voxel_size_um": 9.612
+  }
+}

@@ -1,0 +1,35 @@
+IRAS–AKARI Planet Nine candidate audit
+
+Candidate coordinates and observing windows are from Table 2 and Figures 5–6 of Phan et al. (2025).
+https://doi.org/10.1017/pasa.2025.10024
+https://arxiv.org/abs/2504.17288
+
+IRAS 60 and 100 µm scans
+The twelve scan60 tables are calibrated, resampled SCANPI profiles queried at J2000 02h22m57.78s −48d30m44.91s. The summary preserves exact visit times and scan position angles. The figure combines scans taken July 9–10 and August 28–September 1 separately. Scans within a visit may have correlated noise. The point-source template was obtained from SCANPI’s third-band fit to scan 4. The shaded offset bands use the orbit family anchored to July 9 and allow either scan-axis sign. The profiles are diagnostic rather than absolute flux measurements or formal significance tests.
+At 100 µm, both visit groups have a peak near the IRAS position. One September 1 detector scan contains a large off-center feature at about −6.25 arcminutes, beyond the nominal predicted shift. It does not repeat in the other late scans and has no corresponding peak in the grouped 60 µm profiles. The supplemental screen shows the result with and without that single scan.
+https://irsa.ipac.caltech.edu/applications/Scanpi/docs/ScanpiProgramInterface.html
+https://irsa.ipac.caltech.edu/applications/Scanpi/docs/overview.html
+https://irsa.ipac.caltech.edu/IRASdocs/surveys/fsc_format.html
+
+Orbit
+The proposed detections constrain a family of possible orbits. The 500–700 AU assumption is the published candidate search range. The scripts correct viewing geometry using Earth's position. “Inclination” is measured against Earth's orbital plane. A Solar System orbit fitted to both points lies near 116 degrees. Brown and Batygin’s published reference has prograde orbits. Brown noted the candidate’s retrograde motion publicly in 2025.
+https://arxiv.org/abs/2108.09868
+https://data.caltech.edu/records/8fjad-x7y61
+https://bsky.app/profile/plutokiller.com/post/3lnqm2ymbd22r
+
+South Pole Telescope
+Everett et al. released point-source-filtered SPT-SZ maps in three bands. Use their CLEAN maps for the field ra2h30dec-50, the beam/filter kernels and the released point-source catalog to rerun spt_sz_check.py. The coadd search accounts approximately for source motion with four plausible exposure weightings. Sub-season maps would be needed to establish a calibrated upper limit. A greybody or atmospheric spectrum may differ from the simple blackbody tested here.
+https://lambda.gsfc.nasa.gov/product/spt/spt_everett2020_ps_catalog_get.html
+https://lss.fnal.gov/archive/2022/pub/fermilab-pub-22-769-ppd.pdf
+
+Possible stationary counterparts
+Abrahamyan et al.’s combined catalog links F02211−4844 to a faint WISE source 2.4 arcseconds away. A separate, more mid-infrared-bright extended galaxy lies about 33 arcseconds away. An April 2025 discussion already noted the catalog association. The 1983 analysis supports a stationary contribution but does not identify which galaxy produced the far-infrared signal.
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F338%2Fcatalog&IRAS-FSC=F02211-4844&-out.all=1
+
+2016 optical images
+Two 90-second Dark Energy Camera r-band exposures on December 30–31 cover the nominal candidate footprint. The matched difference image did not reveal a source moving along the predicted path. This test only reaches around r=23 for isolated sources. The exposure numbers are 605285 and 605571. Search through the linked Astro Data Archive and place the calibrated images in p9_lit as decam_605285.fits.fz and decam_605571.fits.fz. The match statistics in the code are screening diagnostics, not calibrated exclusion probabilities.
+https://astroarchive.noirlab.edu/
+https://www.legacysurvey.org/dr10/description/
+
+Reproduction
+Keep the folder layout intact after extracting. For example, run the IRAS figure with uv run --python 3.12 --with astropy --with scipy --with matplotlib python work/p9_signal/iras_comparison_plot.py. The same dependencies work for the included orbit, IRAS and SPT scripts. The larger SPT input FITS files can be obtained through the mission archive above.

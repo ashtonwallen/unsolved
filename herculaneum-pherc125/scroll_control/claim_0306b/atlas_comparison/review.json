@@ -1,0 +1,74 @@
+[
+  {
+    "scroll_mesh": "PHerc0358_z11280_w020",
+    "shape_yx": [
+      1180,
+      2500
+    ],
+    "hot_map_IoU": 0.07263882850355696,
+    "faces": {
+      "stored": {
+        "top_crop_y0_y1_x0_x1": [
+          258,
+          1026,
+          552,
+          1320
+        ],
+        "share_hot_in_strokes": 0.5417195335629267,
+        "share_long_horizontal": 1.0,
+        "components": 12,
+        "long_components": 3,
+        "hot_area_fraction": 0.06053548090332284
+      },
+      "reverse": {
+        "top_crop_y0_y1_x0_x1": [
+          177,
+          945,
+          1296,
+          2064
+        ],
+        "share_hot_in_strokes": 0.44074827329292604,
+        "share_long_horizontal": 0.6666666666666666,
+        "components": 19,
+        "long_components": 3,
+        "hot_area_fraction": 0.1013351306114886
+      }
+    }
+  },
+  {
+    "scroll_mesh": "PHerc0813_z12496_w060",
+    "shape_yx": [
+      1640,
+      7920
+    ],
+    "hot_map_IoU": 0.09872789613399294,
+    "faces": {
+      "stored": {
+        "top_crop_y0_y1_x0_x1": [
+          30,
+          798,
+          6430,
+          7198
+        ],
+        "share_hot_in_strokes": 0.6457690065424395,
+        "share_long_horizontal": 0.5,
+        "components": 18,
+        "long_components": 6,
+        "hot_area_fraction": 0.17453144593693867
+      },
+      "reverse": {
+        "top_crop_y0_y1_x0_x1": [
+          293,
+          1061,
+          5082,
+          5850
+        ],
+        "share_hot_in_strokes": 0.8173987528996148,
+        "share_long_horizontal": 0.75,
+        "components": 22,
+        "long_components": 4,
+        "hot_area_fraction": 0.33930491703895094
+      }
+    }
+  }
+]

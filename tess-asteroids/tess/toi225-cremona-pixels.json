@@ -1,0 +1,89 @@
+{
+  "tic": 47525799,
+  "sector": 2,
+  "btjd": 1355.119,
+  "duration_hours": 4.81205,
+  "asteroid_number": 486,
+  "tpf": "tess2018234235059-s0002-0000000047525799-0121-s_tp.fits",
+  "lc": "tess2018234235059-s0002-0000000047525799-0121-s_lc.fits",
+  "original_background_pixels": 30,
+  "retained_background_pixels": 17,
+  "min_distance_to_source_pixel_center_px": 2.5086228260399603,
+  "min_distance_to_background_pixel_center_px": 0.07658094982818732,
+  "fits_sap_reconstruction_max_abs_e_s": 0.0009765625,
+  "dip_in_published_sap_ppm": -4680.974159443473,
+  "dip_after_background_removal_ppm": 80.30984154853121,
+  "original_background_change_e_s": 33.3271484375,
+  "track_image_samples": [
+    {
+      "hour": -3.3085541379765346,
+      "predicted_xy": [
+        -0.594707901118861,
+        0.598807470669263
+      ],
+      "peak_xy_within_1p45px search radius": [
+        0,
+        1
+      ],
+      "offset_px": 0.7173792116056857,
+      "local_peak_above_median_e_per_s": 65.10309600830078,
+      "cadences": 14
+    },
+    {
+      "hour": -1.93354836169583,
+      "predicted_xy": [
+        2.2446455597620942,
+        0.9767362433042317
+      ],
+      "peak_xy_within_1p45px search radius": [
+        2,
+        1
+      ],
+      "offset_px": 0.24574916538395064,
+      "local_peak_above_median_e_per_s": 113.44258117675781,
+      "cadences": 13
+    },
+    {
+      "hour": -0.5585425854151254,
+      "predicted_xy": [
+        5.040992119393156,
+        1.344146634200217
+      ],
+      "peak_xy_within_1p45px search radius": [
+        5,
+        1
+      ],
+      "offset_px": 0.34657936996261157,
+      "local_peak_above_median_e_per_s": 86.30699157714844,
+      "cadences": 13
+    },
+    {
+      "hour": 0.8164631908655795,
+      "predicted_xy": [
+        7.827923585704077,
+        1.706952825086118
+      ],
+      "peak_xy_within_1p45px search radius": [
+        8,
+        2
+      ],
+      "offset_px": 0.33983369327061935,
+      "local_peak_above_median_e_per_s": 98.41055297851562,
+      "cadences": 13
+    },
+    {
+      "hour": 2.191468967146284,
+      "predicted_xy": [
+        10.638626322692613,
+        2.0678946153213142
+      ],
+      "peak_xy_within_1p45px search radius": [
+        10,
+        2
+      ],
+      "offset_px": 0.6422252399474176,
+      "local_peak_above_median_e_per_s": 69.5952377319336,
+      "cadences": 14
+    }
+  ]
+}

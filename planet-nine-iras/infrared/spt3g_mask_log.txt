@@ -1,0 +1,23 @@
+2019/20 predicted coordinate bounds with padding: [ 34.90643399 -49.68843169] [ 35.40169813 -49.30010297]
+Mask: pixel_mask_binary_borders_only {'NSIDE': 8192, 'ORDERING': 'RING', 'COORDSYS': 'C', 'INDXSCHM': 'EXPLICIT'} ['PIXEL', 'MASK']
+Pixels sampled 2582 available 2582 values (array([1], dtype='>i4'), array([2582]))
+Non-unit pixel coordinates (up to 20) <SkyCoord (ICRS): (ra, dec) in deg
+    []>
+Mask: pixel_mask_binary_borders_objects {'NSIDE': 8192, 'ORDERING': 'RING', 'COORDSYS': 'C', 'INDXSCHM': 'EXPLICIT'} ['PIXEL', 'MASK']
+Pixels sampled 2582 available 2582 values (array([0, 1], dtype='>i4'), array([ 129, 2453]))
+Non-unit pixel coordinates (up to 20) <SkyCoord (ICRS): (ra, dec) in deg
+    [(34.90708729, -49.51984875), (34.91211641, -49.52593519),
+     (34.90417867, -49.53202151), (34.91714697, -49.53202151),
+     (34.90920882, -49.53810772), (34.92217899, -49.53810772),
+     (34.90126838, -49.54419381), (34.91424042, -49.54419381),
+     (34.92721245, -49.54419381), (35.29042952, -49.54419381),
+     (35.30340156, -49.54419381), (34.90629955, -49.55027977),
+     (34.91927346, -49.55027977), (34.93224737, -49.55027977),
+     (35.28254289, -49.55027977), (35.29551679, -49.55027977),
+     (35.3084907 , -49.55027977), (35.32146461, -49.55027977),
+     (35.33443852, -49.55027977), (34.91133218, -49.55636562)]>
+Trajectory range nominal masked fractions min/median/max 0.0 0.0 0.1064516129032258
+Trajectory range east 2' masked fractions min/median/max 0.0 0.07419354838709677 0.12903225806451613
+Trajectory range west 2' masked fractions min/median/max 0.0 0.0 0.09032258064516129
+Trajectory range north 2' masked fractions min/median/max 0.0 0.0 0.04838709677419355
+Trajectory range south 2' masked fractions min/median/max 0.0 0.041935483870967745 0.12903225806451613

@@ -1,0 +1,197 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+*******************************************************************************
+ Revised: July 31, 2013             Moon / (Earth)                          301
+ 
+ GEOPHYSICAL DATA (updated 2018-Aug-15):
+  Vol. mean radius, km  = 1737.53+-0.03    Mass, x10^22 kg       =    7.349
+  Radius (gravity), km  = 1738.0           Surface emissivity    =    0.92
+  Radius (IAU), km      = 1737.4           GM, km^3/s^2          = 4902.800066
+  Density, g/cm^3       =    3.3437        GM 1-sigma, km^3/s^2  =  +-0.0001  
+  V(1,0)                =   +0.21          Surface accel., m/s^2 =    1.62
+  Earth/Moon mass ratio = 81.3005690769    Farside crust. thick. = ~80 - 90 km
+  Mean crustal density  = 2.97+-.07 g/cm^3 Nearside crust. thick.= 58+-8 km 
+  Heat flow, Apollo 15  = 3.1+-.6 mW/m^2   Mean angular diameter = 31'05.2"
+  Heat flow, Apollo 17  = 2.2+-.5 mW/m^2   Sid. rot. rate, rad/s = 0.0000026617
+  Geometric Albedo      = 0.12             Mean solar day        = 29.5306 d
+  Obliquity to orbit    = 6.67 deg         Orbit period          = 27.321582 d
+  Semi-major axis, a    = 384400 km        Eccentricity          = 0.05490
+  Mean motion, rad/s    = 2.6616995x10^-6  Inclination           = 5.145 deg
+  Apsidal period        = 3231.50 d        Nodal period          = 6798.38 d
+                                 Perihelion  Aphelion    Mean
+  Solar Constant (W/m^2)         1414+-7     1323+-7     1368+-7
+  Maximum Planetary IR (W/m^2)   1314        1226        1268
+  Minimum Planetary IR (W/m^2)      5.2         5.2         5.2
+********************************************************************************
+
+
+*******************************************************************************
+Ephemeris / API_USER Wed Nov 18 21:15:31 2026 Pasadena, USA      / Horizons    
+*******************************************************************************
+Target body name: Moon (301)                      {source: DE441}
+Center body name: Sun (10)                        {source: DE441}
+Center-site name: BODYCENTRIC
+*******************************************************************************
+Start time      : A.D. 1966-Dec-25 00:00:00.0000 UT      
+Stop  time      : A.D. 1966-Dec-26 00:00:00.0000 UT      
+Step-size       : 30 minutes
+*******************************************************************************
+Target pole/equ : MOON_ME                         {East-longitude positive}
+Target radii    : 1737.4, 1737.4, 1737.4 km       {Equator_a, b, pole_c}       
+Center geodetic : 0.0, 0.0, -695700.0             {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 0.0, 0.0                   {E-lon(deg),Dxy(km),Dz(km)}
+Center pole/equ : IAU_SUN                         {East-longitude positive}
+Center radii    : 695700.0, 695700.0, 695700.0 km {Equator_a, b, pole_c}       
+Target primary  : Earth
+Vis. interferer : None
+Rel. light bend : Sun                             {source: DE441}
+Rel. lght bnd GM: 1.3271E+11 km^3/s^2                                          
+Atmos refraction: NO (AIRLESS)
+RA format       : HMS
+Time format     : CAL 
+Calendar mode   : Mixed Julian/Gregorian
+EOP file        : eop.261118.p270214                                           
+EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-NOV-18. PREDICTS-> 2027-FEB-13
+Units conversion: 1 au= 149597870.700 km, c= 299792.458 km/s, 1 day= 86400.0 s 
+Table cut-offs 1: Elevation (-90.0deg=NO ),Airmass     n.a.    , Daylight (NO )
+Table cut-offs 2: Solar elongation (  0.0,180.0=NO ),Local Hour Angle( 0.0=NO )
+Table cut-offs 3: RA/DEC angular rate (     0.0=NO )                           
+Table format    : Comma Separated Values (spreadsheet)
+*******************************************************************************
+ Date__(UT)__HR:MN, , , ObsSub-LON, ObsSub-LAT,  SunSub-LON, SunSub-LAT,
+************************************************************************
+$$SOE
+ 1966-Dec-25 00:00, , ,  28.320125,  -1.156777,   28.314172,  -1.156653,
+ 1966-Dec-25 00:30, , ,  28.067385,  -1.157156,   28.061431,  -1.157032,
+ 1966-Dec-25 01:00, , ,  27.814646,  -1.157534,   27.808692,  -1.157410,
+ 1966-Dec-25 01:30, , ,  27.561909,  -1.157913,   27.555954,  -1.157789,
+ 1966-Dec-25 02:00, , ,  27.309174,  -1.158291,   27.303219,  -1.158168,
+ 1966-Dec-25 02:30, , ,  27.056440,  -1.158670,   27.050484,  -1.158546,
+ 1966-Dec-25 03:00, , ,  26.803708,  -1.159049,   26.797752,  -1.158925,
+ 1966-Dec-25 03:30, , ,  26.550977,  -1.159428,   26.545021,  -1.159304,
+ 1966-Dec-25 04:00, , ,  26.298249,  -1.159807,   26.292292,  -1.159683,
+ 1966-Dec-25 04:30, , ,  26.045521,  -1.160186,   26.039564,  -1.160062,
+ 1966-Dec-25 05:00, , ,  25.792796,  -1.160565,   25.786838,  -1.160441,
+ 1966-Dec-25 05:30, , ,  25.540072,  -1.160944,   25.534114,  -1.160821,
+ 1966-Dec-25 06:00, , ,  25.287350,  -1.161323,   25.281391,  -1.161200,
+ 1966-Dec-25 06:30, , ,  25.034629,  -1.161703,   25.028670,  -1.161579,
+ 1966-Dec-25 07:00, , ,  24.781910,  -1.162082,   24.775950,  -1.161959,
+ 1966-Dec-25 07:30, , ,  24.529192,  -1.162461,   24.523232,  -1.162338,
+ 1966-Dec-25 08:00, , ,  24.276476,  -1.162841,   24.270516,  -1.162718,
+ 1966-Dec-25 08:30, , ,  24.023762,  -1.163220,   24.017801,  -1.163097,
+ 1966-Dec-25 09:00, , ,  23.771049,  -1.163600,   23.765088,  -1.163477,
+ 1966-Dec-25 09:30, , ,  23.518337,  -1.163980,   23.512376,  -1.163857,
+ 1966-Dec-25 10:00, , ,  23.265627,  -1.164359,   23.259666,  -1.164237,
+ 1966-Dec-25 10:30, , ,  23.012919,  -1.164739,   23.006957,  -1.164616,
+ 1966-Dec-25 11:00, , ,  22.760212,  -1.165119,   22.754249,  -1.164996,
+ 1966-Dec-25 11:30, , ,  22.507507,  -1.165499,   22.501544,  -1.165376,
+ 1966-Dec-25 12:00, , ,  22.254803,  -1.165879,   22.248839,  -1.165756,
+ 1966-Dec-25 12:30, , ,  22.002100,  -1.166259,   21.996137,  -1.166136,
+ 1966-Dec-25 13:00, , ,  21.749399,  -1.166639,   21.743435,  -1.166516,
+ 1966-Dec-25 13:30, , ,  21.496700,  -1.167019,   21.490735,  -1.166896,
+ 1966-Dec-25 14:00, , ,  21.244002,  -1.167399,   21.238037,  -1.167276,
+ 1966-Dec-25 14:30, , ,  20.991305,  -1.167779,   20.985340,  -1.167657,
+ 1966-Dec-25 15:00, , ,  20.738610,  -1.168159,   20.732644,  -1.168037,
+ 1966-Dec-25 15:30, , ,  20.485916,  -1.168539,   20.479950,  -1.168417,
+ 1966-Dec-25 16:00, , ,  20.233224,  -1.168919,   20.227257,  -1.168797,
+ 1966-Dec-25 16:30, , ,  19.980533,  -1.169299,   19.974566,  -1.169178,
+ 1966-Dec-25 17:00, , ,  19.727843,  -1.169680,   19.721876,  -1.169558,
+ 1966-Dec-25 17:30, , ,  19.475155,  -1.170060,   19.469187,  -1.169938,
+ 1966-Dec-25 18:00, , ,  19.222468,  -1.170440,   19.216500,  -1.170319,
+ 1966-Dec-25 18:30, , ,  18.969782,  -1.170821,   18.963814,  -1.170699,
+ 1966-Dec-25 19:00, , ,  18.717098,  -1.171201,   18.711129,  -1.171080,
+ 1966-Dec-25 19:30, , ,  18.464415,  -1.171581,   18.458446,  -1.171460,
+ 1966-Dec-25 20:00, , ,  18.211733,  -1.171962,   18.205764,  -1.171840,
+ 1966-Dec-25 20:30, , ,  17.959053,  -1.172342,   17.953083,  -1.172221,
+ 1966-Dec-25 21:00, , ,  17.706374,  -1.172722,   17.700404,  -1.172601,
+ 1966-Dec-25 21:30, , ,  17.453696,  -1.173103,   17.447725,  -1.172982,
+ 1966-Dec-25 22:00, , ,  17.201020,  -1.173483,   17.195049,  -1.173362,
+ 1966-Dec-25 22:30, , ,  16.948344,  -1.173864,   16.942373,  -1.173743,
+ 1966-Dec-25 23:00, , ,  16.695670,  -1.174244,   16.689699,  -1.174123,
+ 1966-Dec-25 23:30, , ,  16.442998,  -1.174624,   16.437026,  -1.174504,
+ 1966-Dec-26 00:00, , ,  16.190326,  -1.175005,   16.184354,  -1.174884,
+$$EOE
+*******************************************************************************
+Column meaning:
+ 
+TIME
+
+  Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+civil or "wall-clock" time-scale. UTC is kept within 0.9 seconds of UT1
+using integer leap-seconds for 1972 and later years.
+
+  Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+system dynamics to the non-uniform civil UT time-scale requested for output
+has not been determined for UTC times after the next July or January 1st.
+Therefore, the last known leap-second is used as a constant over future
+intervals.
+
+  Time tags refer to the UT time-scale conversion from TDB on Earth
+regardless of observer location within the solar system, although clock
+rates may differ due to the local gravity field and no analog to "UT"
+may be defined for that location.
+
+  Any 'b' symbol in the 1st-column denotes a B.C. date. First-column blank
+(" ") denotes an A.D. date.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+  NOTE: "n.a." in output means quantity "not available" at the print-time.
+ 
+ 'ObsSub-LON, ObsSub-LAT,' =
+   Apparent planetodetic longitude and latitude of the center of the target
+disc seen by the OBSERVER at print-time.  This is NOT exactly the same as the
+"nearest" sub-point for a non-spherical target shape (since the center of the
+disc might not be the point closest to the observer), but is generally very
+close if not a very irregular body shape.  Down-leg light travel-time from
+target to observer is taken into account.  Latitude is the angle between the
+equatorial plane and the line perpendicular to the reference ellipsoid of the
+body, so includes body oblateness. The reference ellipsoid is an oblate
+spheroid with a single flatness coefficient in which the y-axis body radius
+is taken to be the same value as the x-axis radius.  Positive longitude is
+to the EAST for this target. Cartographic system is given in the header.
+   Units: DEGREES DEGREES
+ 
+ 'SunSub-LON, SunSub-LAT,' =
+   Apparent sub-solar longitude and latitude of the Sun on the target. The
+apparent planetodetic longitude and latitude of the center of the target disc
+as seen from the Sun, as seen by the observer at print-time. This is NOT
+exactly the same as the "sub-solar" (nearest) point for a non-spherical target
+shape (since the center of the disc seen from the Sun might not be the closest
+point to the Sun), but is very close if not a highly irregular body shape.
+Light travel-time from Sun to target and from target to observer is taken into
+account.  Latitude is the angle between the equatorial plane and the line
+perpendicular to the reference ellipsoid of the body. The reference ellipsoid
+is an oblate spheroid with a single flatness coefficient in which the y-axis
+body radius is taken to be the same value as the x-axis radius.  Positive
+longitude is to the EAST for this target. Cartographic system is given in the
+header.  Units: DEGREES DEGREES
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+
+*******************************************************************************

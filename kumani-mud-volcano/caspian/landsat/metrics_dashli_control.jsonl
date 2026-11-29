@@ -1,0 +1,5 @@
+{"site": "dashli", "id": "LE07_L2SP_166032_20210608_02_T1", "date": "2021-06-08", "cloud": 33.0, "clear_fraction": 0.645, "land_like_pixels": 21, "largest_pixels": 15, "peak_nir": 0.2048, "peak_swir": 0.3109}
+{"site": "dashli", "id": "LE07_L2SP_166033_20210624_02_T1", "date": "2021-06-24", "cloud": 0.0, "clear_fraction": 0.903, "land_like_pixels": 118, "largest_pixels": 118, "peak_nir": 0.199, "peak_swir": 0.3043}
+{"site": "dashli", "id": "LE07_L2SP_166032_20210710_02_T1", "date": "2021-07-10", "cloud": 20.0, "clear_fraction": 0.0, "land_like_pixels": 0, "largest_pixels": 0, "peak_nir": null, "peak_swir": null}
+{"site": "dashli", "id": "LE07_L2SP_166033_20210726_02_T1", "date": "2021-07-26", "cloud": 8.0, "clear_fraction": 0.908, "land_like_pixels": 316, "largest_pixels": 316, "peak_nir": 0.2168, "peak_swir": 0.2838}
+{"site": "dashli", "id": "LE07_L2SP_166032_20210811_02_T2", "date": "2021-08-11", "cloud": 58.0, "clear_fraction": 0.0, "land_like_pixels": 0, "largest_pixels": 0, "peak_nir": null, "peak_swir": null}

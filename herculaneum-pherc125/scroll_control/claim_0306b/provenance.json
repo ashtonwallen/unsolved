@@ -1,0 +1,44 @@
+{
+  "scroll": "PHerc. 0306B",
+  "volume": "20250521133212",
+  "voxel_um": 8.64,
+  "source": "https://huggingface.co/datasets/Prodigle/pherc0306b-first-letters/resolve/f435998b55269762942a979052044309b29650ac/results/claim_surface_render_41layers.zarr/0",
+  "submission": "https://github.com/SirProdigle/pherc0306b-first-letters/tree/feabff6c54f95bd8e52a90e0a7a76881ee67d4cc/submission",
+  "depth_center": 20,
+  "shape_zyx": [
+    41,
+    1024,
+    1024
+  ],
+  "source_crop_yxyx": [
+    2048,
+    2688,
+    3072,
+    3712
+  ],
+  "axes": "stored ZYX; published reading images flip Y only",
+  "valid_fraction": 1.0,
+  "ct_sha256": "b6f9e2218fe135e3ea670dd8bbc4cdd373344a69af53932bc2689cef53eb23af",
+  "control_note": "The source is independently papyrologist-confirmed text from an awarded First Letters submission. Reader V3 reports no eligible scrolls in training, and the PHerc. 306B winning model A-hn used machine labels elsewhere on this scroll, excluding the claim box.",
+  "expert_trace": {
+    "source": "https://github.com/SirProdigle/pherc0306b-first-letters/tree/feabff6c54f95bd8e52a90e0a7a76881ee67d4cc/submission/supporting/reading/papyrologist_tracing_2026-10-23.png",
+    "author": "Nicola Bodill",
+    "date": "2026-10-23",
+    "trace_to_main_image_offset_xy": [
+      1713,
+      1062
+    ],
+    "ct_pixel_to_main_image_xy": [
+      "x + (-474.44444444444446)",
+      "-y + (4360.740740740741)"
+    ],
+    "registration": "The published transform, rounded to the nearest raster pixel. No fit to new predictions.",
+    "traced_pixels": 146216,
+    "reviewed_pixels": 185651,
+    "core_positive_pixels": 75411,
+    "assumed_background_pixels": 110240,
+    "comparison_core_mean_grey": 83.42593255625837,
+    "comparison_background_mean_grey": 228.66187409288824,
+    "scoring_scope": "Trace agreement near expert-read tau and delta. Positives lie at least 12 pixels inside the human trace; likely background lies at least 35 pixels away. The human traced a published model image and background may contain untraced ink. This is a reading control, rather than an exhaustive pixel-level ink annotation."
+  }
+}

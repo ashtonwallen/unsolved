@@ -1,0 +1,74 @@
+{
+  "pixels": 368928,
+  "tiles": 4,
+  "ct_exact_fraction_range": [
+    0.9999937312834033,
+    0.9999978605659516
+  ],
+  "null_m7_rms": 2.3904863827028247,
+  "null_median_clipped_rms": 1.444212845024605,
+  "cases_improved_out_of_28": {
+    "m7": 2,
+    "m7_relative": 5,
+    "m7_median_clipped": 2,
+    "m7_median_clipped_relative": 4
+  },
+  "cases": [
+    {
+      "injected_case": "wave_1.2",
+      "initial": 0.690869399553673,
+      "m7": 2.391699796920682,
+      "m7_relative": 1.4551141040210576,
+      "m7_median_clipped": 1.49481791199678,
+      "m7_median_clipped_relative": 0.9595092595130501
+    },
+    {
+      "injected_case": "wave_1.8",
+      "initial": 1.0363040628662588,
+      "m7": 2.4335453887128615,
+      "m7_relative": 1.7585985543571296,
+      "m7_median_clipped": 1.6099750892089861,
+      "m7_median_clipped_relative": 1.2465777641719873
+    },
+    {
+      "injected_case": "wave_2.5",
+      "initial": 1.4393111908483378,
+      "m7": 2.6031023427533015,
+      "m7_relative": 2.209034511072554,
+      "m7_median_clipped": 1.81918850163311,
+      "m7_median_clipped_relative": 1.6270329552551999
+    },
+    {
+      "injected_case": "const_-2.5",
+      "initial": 2.5,
+      "m7": 2.795697799131955,
+      "m7_relative": 2.9284339389208762,
+      "m7_median_clipped": 2.7522645603091984,
+      "m7_median_clipped_relative": 2.818730505798514
+    },
+    {
+      "injected_case": "const_-1.2",
+      "initial": 1.2000000476837158,
+      "m7": 2.4156984915796724,
+      "m7_relative": 1.8158997163892119,
+      "m7_median_clipped": 1.749638581300438,
+      "m7_median_clipped_relative": 1.464606585571007
+    },
+    {
+      "injected_case": "const_+1.2",
+      "initial": 1.2000000476837158,
+      "m7": 2.5659742161578283,
+      "m7_relative": 1.5889655466494368,
+      "m7_median_clipped": 1.8832918075361147,
+      "m7_median_clipped_relative": 1.32329087350671
+    },
+    {
+      "injected_case": "const_+2.5",
+      "initial": 2.5,
+      "m7": 2.946366869532968,
+      "m7_relative": 2.650693588259035,
+      "m7_median_clipped": 2.859144351674736,
+      "m7_median_clipped_relative": 2.608729401591897
+    }
+  ]
+}

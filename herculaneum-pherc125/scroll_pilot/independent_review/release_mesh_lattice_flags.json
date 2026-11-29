@@ -1,0 +1,29 @@
+{
+  "window_shape_yx": [
+    224,
+    160
+  ],
+  "stride_yx": [
+    56,
+    40
+  ],
+  "depth_offsets_voxels": [
+    -4,
+    4
+  ],
+  "minimum_minima": 12,
+  "minimum_vertex_lock_fraction": 0.65,
+  "max_vertex_deviation_pixels": 3,
+  "minimum_phase_concentration": 0.7,
+  "checked": [
+    "z11136_w035_r27c154",
+    "z14144_w035_r27c145",
+    "z14144_w045_r27c179",
+    "z15936_w030_r27c129",
+    "z16544_w020_r27c89",
+    "z6944_w030_r27c121",
+    "z7536_w035_r31c141",
+    "z9936_w060_r50c246"
+  ],
+  "flagged": {}
+}

@@ -1,0 +1,71 @@
+{
+  "source_window": "work\\scroll_target\\search_windows\\PHerc0125_v3_s7_r114c114",
+  "source_mesh": "work\\scroll_target\\PHerc0125_v3_s7.tifxyz",
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0",
+  "crop_top_left_yx": [
+    1296,
+    820
+  ],
+  "shape": [
+    36,
+    384,
+    384
+  ],
+  "mesh_center_yx": [
+    143.60000044107437,
+    119.80000008642673
+  ],
+  "mesh_scale": [
+    0.05000000074505806,
+    0.05000000074505806
+  ],
+  "depth_offsets_voxels": [
+    -18.0,
+    -17.0,
+    -16.0,
+    -15.0,
+    -14.0,
+    -13.0,
+    -12.0,
+    -11.0,
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0
+  ],
+  "valid_fraction": 0.9762505425347222,
+  "baseline_reproduction_mae_gray_levels": 0.0011037476360797882,
+  "cubic_position_displacement_voxels_p50_p95_p99": [
+    0.5967493951320648,
+    3.989729952812195,
+    5.780761208534242
+  ],
+  "normal_dot_product_p05_p50": [
+    0.7422147810459137,
+    0.9963362514972687
+  ]
+}

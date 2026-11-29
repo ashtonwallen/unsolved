@@ -1,0 +1,636 @@
+{
+  "source": "https://features-api.quickmap.io/collections/nac.geojson?bbox=296.0,17.0,299.9,20.9&limit=4000",
+  "num_records": 1098,
+  "checks": [
+    {
+      "center_east_lon": 297.95,
+      "center_north_lat": 18.87,
+      "radius_km": 0,
+      "footprints": 26,
+      "sharpest": [
+        {
+          "product": "M114362299LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.504166,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M114362299LC",
+          "incidence_deg": 62.75,
+          "time_utc": "2009-12-02 03:03:51.92+00"
+        },
+        {
+          "product": "M1522172705LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.706594,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1522172705LC",
+          "incidence_deg": 54.29,
+          "time_utc": "2026-01-04 13:30:37.549+00"
+        },
+        {
+          "product": "M1494083888LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.707164,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1494083888LC",
+          "incidence_deg": 58.24,
+          "time_utc": "2025-02-13 11:03:40.757+00"
+        },
+        {
+          "product": "M1535072321LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.768736,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1535072321LC",
+          "incidence_deg": 36.02,
+          "time_utc": "2026-06-02 20:44:14.141+00"
+        },
+        {
+          "product": "M1471857800RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.828316,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1471857800RC",
+          "incidence_deg": 50.5,
+          "time_utc": "2024-06-01 05:08:52.686+00"
+        },
+        {
+          "product": "M1474199931LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.838827,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1474199931LC",
+          "incidence_deg": 25.82,
+          "time_utc": "2024-06-28 07:44:24.499+00"
+        },
+        {
+          "product": "M1252292924RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.903223,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1252292924RC",
+          "incidence_deg": 34.75,
+          "time_utc": "2017-06-16 22:54:16.783+00"
+        },
+        {
+          "product": "M1424973003LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.969552,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1424973003LC",
+          "incidence_deg": 85.38,
+          "time_utc": "2022-12-06 13:35:36.023+00"
+        }
+      ]
+    },
+    {
+      "center_east_lon": 297.95,
+      "center_north_lat": 18.87,
+      "radius_km": 10,
+      "footprints": 195,
+      "sharpest": [
+        {
+          "product": "M158001815RC",
+          "distance_km": 1.2129,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 1.8788,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M132057854RC",
+          "distance_km": 3.8827,
+          "resolution_m_per_px": 0.473367,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854RC",
+          "incidence_deg": 85.5,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M150925253RC",
+          "distance_km": 9.474,
+          "resolution_m_per_px": 0.473496,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M150925253RC",
+          "incidence_deg": 58.24,
+          "time_utc": "2011-01-29 07:26:25.716+00"
+        },
+        {
+          "product": "M132057854LC",
+          "distance_km": 2.1628,
+          "resolution_m_per_px": 0.473968,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854LC",
+          "incidence_deg": 85.44,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M150925253LC",
+          "distance_km": 7.4667,
+          "resolution_m_per_px": 0.474099,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M150925253LC",
+          "incidence_deg": 58.18,
+          "time_utc": "2011-01-29 07:26:25.716+00"
+        },
+        {
+          "product": "M129696681RC",
+          "distance_km": 0.5739,
+          "resolution_m_per_px": 0.477436,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M129696681RC",
+          "incidence_deg": 60.59,
+          "time_utc": "2010-05-28 14:36:53.383+00"
+        },
+        {
+          "product": "M129696681LC",
+          "distance_km": 2.461,
+          "resolution_m_per_px": 0.477713,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M129696681LC",
+          "incidence_deg": 60.53,
+          "time_utc": "2010-05-28 14:36:53.383+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.0,
+        "0.48": 0.5279,
+        "0.5": 0.6739,
+        "0.6": 0.8141,
+        "0.8": 1.0,
+        "1.0": 1.0
+      }
+    },
+    {
+      "center_east_lon": 297.95,
+      "center_north_lat": 18.87,
+      "radius_km": 25,
+      "footprints": 411,
+      "sharpest": [
+        {
+          "product": "M175684564RC",
+          "distance_km": 13.151,
+          "resolution_m_per_px": 0.407559,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564RC",
+          "incidence_deg": 51.22,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M175684564LC",
+          "distance_km": 11.8294,
+          "resolution_m_per_px": 0.407949,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564LC",
+          "incidence_deg": 51.18,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M158001815RC",
+          "distance_km": 1.2129,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 1.8788,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M153286335RC",
+          "distance_km": 12.4458,
+          "resolution_m_per_px": 0.472738,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335RC",
+          "incidence_deg": 33.54,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M153286335LC",
+          "distance_km": 12.6422,
+          "resolution_m_per_px": 0.473334,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335LC",
+          "incidence_deg": 33.48,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M132057854RC",
+          "distance_km": 3.8827,
+          "resolution_m_per_px": 0.473367,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854RC",
+          "incidence_deg": 85.5,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M150925253RC",
+          "distance_km": 9.474,
+          "resolution_m_per_px": 0.473496,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M150925253RC",
+          "incidence_deg": 58.24,
+          "time_utc": "2011-01-29 07:26:25.716+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.0387,
+        "0.48": 0.3088,
+        "0.5": 0.4133,
+        "0.6": 0.4955,
+        "0.8": 0.9561,
+        "1.0": 1.0
+      }
+    },
+    {
+      "center_east_lon": 297.95,
+      "center_north_lat": 18.87,
+      "radius_km": 50,
+      "footprints": 810,
+      "sharpest": [
+        {
+          "product": "M168617979RC",
+          "distance_km": 36.5898,
+          "resolution_m_per_px": 0.406391,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M168617979RC",
+          "incidence_deg": 38.9,
+          "time_utc": "2011-08-22 02:05:11.833+00"
+        },
+        {
+          "product": "M168617979LC",
+          "distance_km": 38.0064,
+          "resolution_m_per_px": 0.406775,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M168617979LC",
+          "incidence_deg": 38.86,
+          "time_utc": "2011-08-22 02:05:11.833+00"
+        },
+        {
+          "product": "M175684564RC",
+          "distance_km": 13.151,
+          "resolution_m_per_px": 0.407559,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564RC",
+          "incidence_deg": 51.22,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M175684564LC",
+          "distance_km": 11.8294,
+          "resolution_m_per_px": 0.407949,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564LC",
+          "incidence_deg": 51.18,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M158001815RC",
+          "distance_km": 1.2129,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158008591RC",
+          "distance_km": 29.8518,
+          "resolution_m_per_px": 0.468481,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158008591RC",
+          "incidence_deg": 30.78,
+          "time_utc": "2011-04-21 07:02:03.843+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 1.8788,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158008591LC",
+          "distance_km": 28.2155,
+          "resolution_m_per_px": 0.469068,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158008591LC",
+          "incidence_deg": 30.73,
+          "time_utc": "2011-04-21 07:02:03.843+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.012,
+        "0.48": 0.145,
+        "0.5": 0.2241,
+        "0.6": 0.2718,
+        "0.8": 0.6325,
+        "1.0": 0.9923
+      }
+    },
+    {
+      "center_east_lon": 297.92,
+      "center_north_lat": 19.0,
+      "radius_km": 0,
+      "footprints": 26,
+      "sharpest": [
+        {
+          "product": "M114362299LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.504166,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M114362299LC",
+          "incidence_deg": 62.75,
+          "time_utc": "2009-12-02 03:03:51.92+00"
+        },
+        {
+          "product": "M1522172705RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.705508,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1522172705RC",
+          "incidence_deg": 54.39,
+          "time_utc": "2026-01-04 13:30:37.549+00"
+        },
+        {
+          "product": "M1494083888LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.707164,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1494083888LC",
+          "incidence_deg": 58.24,
+          "time_utc": "2025-02-13 11:03:40.757+00"
+        },
+        {
+          "product": "M1535072321LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.768736,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1535072321LC",
+          "incidence_deg": 36.02,
+          "time_utc": "2026-06-02 20:44:14.141+00"
+        },
+        {
+          "product": "M1471857800LC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.829574,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1471857800LC",
+          "incidence_deg": 50.38,
+          "time_utc": "2024-06-01 05:08:52.686+00"
+        },
+        {
+          "product": "M1469515644RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.829952,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1469515644RC",
+          "incidence_deg": 77.62,
+          "time_utc": "2024-05-05 02:32:57.219+00"
+        },
+        {
+          "product": "M1252292924RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.903223,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1252292924RC",
+          "incidence_deg": 34.75,
+          "time_utc": "2017-06-16 22:54:16.783+00"
+        },
+        {
+          "product": "M1424973003RC",
+          "distance_km": 0.0,
+          "resolution_m_per_px": 0.968071,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M1424973003RC",
+          "incidence_deg": 85.53,
+          "time_utc": "2022-12-06 13:35:36.023+00"
+        }
+      ]
+    },
+    {
+      "center_east_lon": 297.92,
+      "center_north_lat": 19.0,
+      "radius_km": 10,
+      "footprints": 197,
+      "sharpest": [
+        {
+          "product": "M158001815RC",
+          "distance_km": 5.1629,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 5.6427,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M153286335RC",
+          "distance_km": 8.4906,
+          "resolution_m_per_px": 0.472738,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335RC",
+          "incidence_deg": 33.54,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M153286335LC",
+          "distance_km": 8.6105,
+          "resolution_m_per_px": 0.473334,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335LC",
+          "incidence_deg": 33.48,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M132057854RC",
+          "distance_km": 2.9808,
+          "resolution_m_per_px": 0.473367,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854RC",
+          "incidence_deg": 85.5,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M132057854LC",
+          "distance_km": 1.2618,
+          "resolution_m_per_px": 0.473968,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854LC",
+          "incidence_deg": 85.44,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M150925253LC",
+          "distance_km": 9.3389,
+          "resolution_m_per_px": 0.474099,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M150925253LC",
+          "incidence_deg": 58.18,
+          "time_utc": "2011-01-29 07:26:25.716+00"
+        },
+        {
+          "product": "M129696681RC",
+          "distance_km": 1.4335,
+          "resolution_m_per_px": 0.477436,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M129696681RC",
+          "incidence_deg": 60.59,
+          "time_utc": "2010-05-28 14:36:53.383+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.0,
+        "0.48": 0.4737,
+        "0.5": 0.6144,
+        "0.6": 0.7664,
+        "0.8": 1.0,
+        "1.0": 1.0
+      }
+    },
+    {
+      "center_east_lon": 297.92,
+      "center_north_lat": 19.0,
+      "radius_km": 25,
+      "footprints": 414,
+      "sharpest": [
+        {
+          "product": "M175684564RC",
+          "distance_km": 12.3965,
+          "resolution_m_per_px": 0.407559,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564RC",
+          "incidence_deg": 51.22,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M175684564LC",
+          "distance_km": 11.0372,
+          "resolution_m_per_px": 0.407949,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564LC",
+          "incidence_deg": 51.18,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M158001815RC",
+          "distance_km": 5.1629,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 5.6427,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M153286335RC",
+          "distance_km": 8.4906,
+          "resolution_m_per_px": 0.472738,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335RC",
+          "incidence_deg": 33.54,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M153286335LC",
+          "distance_km": 8.6105,
+          "resolution_m_per_px": 0.473334,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M153286335LC",
+          "incidence_deg": 33.48,
+          "time_utc": "2011-02-25 15:17:48.434+00"
+        },
+        {
+          "product": "M132057854RC",
+          "distance_km": 2.9808,
+          "resolution_m_per_px": 0.473367,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M132057854RC",
+          "incidence_deg": 85.5,
+          "time_utc": "2010-06-24 22:29:46.638+00"
+        },
+        {
+          "product": "M150925253RC",
+          "distance_km": 11.1646,
+          "resolution_m_per_px": 0.473496,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M150925253RC",
+          "incidence_deg": 58.24,
+          "time_utc": "2011-01-29 07:26:25.716+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.0383,
+        "0.48": 0.3034,
+        "0.5": 0.4186,
+        "0.6": 0.5004,
+        "0.8": 0.9545,
+        "1.0": 0.9997
+      }
+    },
+    {
+      "center_east_lon": 297.92,
+      "center_north_lat": 19.0,
+      "radius_km": 50,
+      "footprints": 811,
+      "sharpest": [
+        {
+          "product": "M168617979RC",
+          "distance_km": 35.3062,
+          "resolution_m_per_px": 0.406391,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M168617979RC",
+          "incidence_deg": 38.9,
+          "time_utc": "2011-08-22 02:05:11.833+00"
+        },
+        {
+          "product": "M168617979LC",
+          "distance_km": 36.7376,
+          "resolution_m_per_px": 0.406775,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M168617979LC",
+          "incidence_deg": 38.86,
+          "time_utc": "2011-08-22 02:05:11.833+00"
+        },
+        {
+          "product": "M175684564RC",
+          "distance_km": 12.3965,
+          "resolution_m_per_px": 0.407559,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564RC",
+          "incidence_deg": 51.22,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M175684564LC",
+          "distance_km": 11.0372,
+          "resolution_m_per_px": 0.407949,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M175684564LC",
+          "incidence_deg": 51.18,
+          "time_utc": "2011-11-11 21:01:36.966+00"
+        },
+        {
+          "product": "M158001815RC",
+          "distance_km": 5.1629,
+          "resolution_m_per_px": 0.467964,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815RC",
+          "incidence_deg": 30.84,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158008591RC",
+          "distance_km": 30.4886,
+          "resolution_m_per_px": 0.468481,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158008591RC",
+          "incidence_deg": 30.78,
+          "time_utc": "2011-04-21 07:02:03.843+00"
+        },
+        {
+          "product": "M158001815LC",
+          "distance_km": 5.6427,
+          "resolution_m_per_px": 0.468537,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158001815LC",
+          "incidence_deg": 30.79,
+          "time_utc": "2011-04-21 05:09:07.432+00"
+        },
+        {
+          "product": "M158008591LC",
+          "distance_km": 28.9409,
+          "resolution_m_per_px": 0.469068,
+          "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-3-CDR-V1.0/M158008591LC",
+          "incidence_deg": 30.73,
+          "time_utc": "2011-04-21 07:02:03.843+00"
+        }
+      ],
+      "coverage": {
+        "0.4": 0.0,
+        "0.45": 0.012,
+        "0.48": 0.1468,
+        "0.5": 0.2277,
+        "0.6": 0.2777,
+        "0.8": 0.6232,
+        "1.0": 0.9917
+      }
+    }
+  ]
+}

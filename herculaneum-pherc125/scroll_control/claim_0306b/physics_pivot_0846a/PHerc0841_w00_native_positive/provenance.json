@@ -1,0 +1,22 @@
+{
+  "source": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00",
+  "purpose": "Positive control for the high-resolution inference path",
+  "scroll": "PHerc. 0841",
+  "segment": "w00",
+  "shape_zyx": [
+    65,
+    768,
+    768
+  ],
+  "voxel_um": 2.403,
+  "crop_origin_yx": [
+    12160,
+    10496
+  ],
+  "stored_center_depth": 32,
+  "positive_pixels": 240650,
+  "reviewed_pixels": 589824,
+  "label_rule": "Intersect official v2 supervision, validation, and valid CT. Retain the official v2 labels.",
+  "training_overlap": "Hecate uses the Scroll Prize ink dataset. This is a positive control only. Model-level exclusion of this specific region is unverified.",
+  "ct_sha256": "44538ca9da9b990b48a1b5ce4962374747114cb2f7497a2236cecc26d299d542"
+}

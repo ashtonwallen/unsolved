@@ -1,0 +1,33 @@
+{
+  "sector": 45,
+  "tic": 81720355,
+  "asteroid": "4628 Laplace",
+  "source_pixels": 1,
+  "original_background_pixels": 20,
+  "clean_background_pixels": 10,
+  "original_outside_median": 173.14402770996094,
+  "aperture_minus_SAP_max_absolute": 0.0,
+  "nearest_source_pixel_center_distance_pixels": 1.9150298358415212,
+  "dips": [
+    {
+      "btjd_window": [
+        2540.809,
+        2540.854
+      ],
+      "quality_zero_cadences": 191,
+      "published_delta_electrons_s": -5.918365478515625,
+      "cleaned_delta_electrons_s": 0.7440414428710938,
+      "cleaned_shift_minus_SAP_shift_electrons_s": 6.662406921386719
+    },
+    {
+      "btjd_window": [
+        2540.946,
+        2540.994
+      ],
+      "quality_zero_cadences": 206,
+      "published_delta_electrons_s": -3.3961944580078125,
+      "cleaned_delta_electrons_s": 2.474964141845703,
+      "cleaned_shift_minus_SAP_shift_electrons_s": 5.871158599853516
+    }
+  ]
+}

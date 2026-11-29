@@ -1,0 +1,25 @@
+KUMANI MUD VOLCANO (CASPIAN) - STATUS
+Work: November 18-22, 2026. Status file written: November 28, 2026.
+Status: OPEN. Emergence date supported; 2025 disappearance partly constrained.
+
+SUMMARY
+Compared Landsat scenes with the published March 21, 2001 observation and
+Azerbaijan's May 30 eruption date. March 5 showed open water and April/May
+images showed land, supporting a March emergence. The 2023 exposed footprint
+sits roughly 550 m west of the earlier ones. Later optical and radar scenes
+constrain the disappearance in 2025 but do not resolve whether the last
+radar patch was exposed or submerged.
+
+FILES
+caspian\RESEARCH_STATUS.txt           full write-up
+caspian\kumani-2001-timeline.png
+caspian\landsat\kumani-displacement.png
+
+SOURCES
+https://doi.org/10.37828/em.2025.85.2
+https://eco.gov.az/az/tebii-servetlerimiz/palciq-vulkanlari
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

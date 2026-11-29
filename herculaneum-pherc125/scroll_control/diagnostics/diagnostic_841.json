@@ -1,0 +1,866 @@
+[
+  {
+    "name": "w00",
+    "ink_fraction": 0.3343606737190108,
+    "ct_mean_by_depth": [
+      89.01,
+      88.51,
+      87.99,
+      87.49,
+      87.01,
+      86.58,
+      86.21,
+      85.89,
+      85.6,
+      85.32,
+      85.02,
+      84.69,
+      84.35,
+      84.05,
+      83.85,
+      83.85,
+      84.1
+    ],
+    "raw_ct_pixel_auc_by_depth": [
+      0.487,
+      0.4894,
+      0.4919,
+      0.4943,
+      0.497,
+      0.5002,
+      0.5038,
+      0.5074,
+      0.511,
+      0.5141,
+      0.5168,
+      0.5196,
+      0.5226,
+      0.5244,
+      0.5246,
+      0.5234,
+      0.5202
+    ],
+    "source_pyramid": [
+      {
+        "chunk_yx": [
+          0,
+          0
+        ],
+        "mae_means_grouped_from_first_plane": 37.384797040153956,
+        "mae_axial_means_centered_on_stride_four": 35.630115284639245,
+        "mae_every_fourth_plane": 36.40176930147059,
+        "best_match_original_plane_per_binned_plane": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "chunk_yx": [
+          3,
+          0
+        ],
+        "mae_means_grouped_from_first_plane": 45.31768170525046,
+        "mae_axial_means_centered_on_stride_four": 43.74590615665211,
+        "mae_every_fourth_plane": 44.47242647058823,
+        "best_match_original_plane_per_binned_plane": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "chunk_yx": [
+          0,
+          3
+        ],
+        "mae_means_grouped_from_first_plane": 27.71830929026884,
+        "mae_axial_means_centered_on_stride_four": 27.14094004911535,
+        "mae_every_fourth_plane": 27.7142728917739,
+        "best_match_original_plane_per_binned_plane": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "chunk_yx": [
+          8,
+          8
+        ],
+        "mae_means_grouped_from_first_plane": 35.136322021484375,
+        "mae_axial_means_centered_on_stride_four": 33.98747881721048,
+        "mae_every_fourth_plane": 34.874106014476105,
+        "best_match_original_plane_per_binned_plane": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "chunk_yx": [
+          15,
+          15
+        ],
+        "mae_means_grouped_from_first_plane": 26.768590590533087,
+        "mae_axial_means_centered_on_stride_four": 25.551458022173712,
+        "mae_every_fourth_plane": 26.285084443933822,
+        "best_match_original_plane_per_binned_plane": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "forward": {
+      "ap": 0.4061442209154144,
+      "auc": 0.5942456524895513,
+      "baseline_core": {
+        "ap": 0.4356834205802079,
+        "auc": 0.632708614991982
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.4356834205802079,
+        "auc": 0.632708614991982
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            -64,
+            -45
+          ],
+          "ap": 0.5534709626763444,
+          "auc": 0.7114049287863179
+        },
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            -35,
+            7
+          ],
+          "ap": 0.5224008539770644,
+          "auc": 0.6274084721705725
+        },
+        {
+          "orientation": "flip-rot180",
+          "sample_at_dydx": [
+            -56,
+            -13
+          ],
+          "ap": 0.5023891962559033,
+          "auc": 0.6821389796058945
+        },
+        {
+          "orientation": "rot270",
+          "sample_at_dydx": [
+            -64,
+            37
+          ],
+          "ap": 0.47908661073842546,
+          "auc": 0.6196833280138894
+        }
+      ],
+      "core_ink_fraction": 0.3414363809276199
+    },
+    "reverse": {
+      "ap": 0.5545050696950822,
+      "auc": 0.7101051036750488,
+      "baseline_core": {
+        "ap": 0.5793026100871056,
+        "auc": 0.728785549070797
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.5793026100871056,
+        "auc": 0.728785549070797
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot270",
+          "sample_at_dydx": [
+            -13,
+            64
+          ],
+          "ap": 0.6344848681630724,
+          "auc": 0.7681650480001547
+        },
+        {
+          "orientation": "rot180",
+          "sample_at_dydx": [
+            -64,
+            -43
+          ],
+          "ap": 0.6278086230469457,
+          "auc": 0.757721866553103
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            6,
+            17
+          ],
+          "ap": 0.5958286399960789,
+          "auc": 0.744591297281326
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.5793026100871056,
+          "auc": 0.728785549070797
+        }
+      ],
+      "core_ink_fraction": 0.3414363809276199
+    }
+  },
+  {
+    "name": "tile00",
+    "ink_fraction": 0.31655791447154813,
+    "ct_mean_by_depth": [
+      109.24,
+      109.42,
+      109.33,
+      108.61,
+      107.25,
+      106.08,
+      105.53,
+      104.91,
+      104.45,
+      104.45,
+      103.82,
+      102.42,
+      101.06,
+      100.02,
+      99.56,
+      99.97
+    ],
+    "raw_ct_pixel_auc_by_depth": [
+      0.4985,
+      0.4983,
+      0.507,
+      0.5279,
+      0.5463,
+      0.5491,
+      0.5443,
+      0.5418,
+      0.5381,
+      0.5293,
+      0.5165,
+      0.5118,
+      0.5176,
+      0.513,
+      0.4932,
+      0.481
+    ],
+    "forward": {
+      "ap": 0.8327792906100469,
+      "auc": 0.9147708557189183,
+      "baseline_core": {
+        "ap": 0.7888931283949809,
+        "auc": 0.9191350588251147
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.7888931283949809,
+        "auc": 0.9191350588251147
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            64,
+            -14
+          ],
+          "ap": 0.8436223156796118,
+          "auc": 0.8785428010747283
+        },
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            64,
+            -64
+          ],
+          "ap": 0.7903652770174563,
+          "auc": 0.8394009282766637
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.7888931283949809,
+          "auc": 0.9191350588251147
+        },
+        {
+          "orientation": "rot90",
+          "sample_at_dydx": [
+            9,
+            -20
+          ],
+          "ap": 0.7438026753955349,
+          "auc": 0.8844002243611226
+        }
+      ],
+      "core_ink_fraction": 0.2672435370257804
+    },
+    "reverse": {
+      "ap": 0.4538645686694827,
+      "auc": 0.6530563456079821,
+      "baseline_core": {
+        "ap": 0.3950377208780057,
+        "auc": 0.7039699849016107
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.3950377208780057,
+        "auc": 0.7039699849016107
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "rot90",
+          "sample_at_dydx": [
+            -9,
+            64
+          ],
+          "ap": 0.6496784547449209,
+          "auc": 0.7562110451154791
+        },
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            53,
+            42
+          ],
+          "ap": 0.6195228371029812,
+          "auc": 0.7989451527082463
+        },
+        {
+          "orientation": "flip-rot270",
+          "sample_at_dydx": [
+            -25,
+            54
+          ],
+          "ap": 0.5384386837751158,
+          "auc": 0.7140153710500963
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            -16,
+            11
+          ],
+          "ap": 0.43554425103409644,
+          "auc": 0.7470806961228829
+        }
+      ],
+      "core_ink_fraction": 0.2672435370257804
+    }
+  },
+  {
+    "name": "tile01",
+    "ink_fraction": 0.11782521513910936,
+    "ct_mean_by_depth": [
+      109.32,
+      109.75,
+      111.15,
+      113.24,
+      115.32,
+      117.11,
+      117.88,
+      117.21,
+      115.25,
+      112.58,
+      110.56,
+      109.67,
+      109.88,
+      111.28,
+      112.51,
+      111.52
+    ],
+    "raw_ct_pixel_auc_by_depth": [
+      0.5752,
+      0.5687,
+      0.5686,
+      0.5876,
+      0.6023,
+      0.6028,
+      0.5799,
+      0.5509,
+      0.547,
+      0.5655,
+      0.5638,
+      0.5357,
+      0.5124,
+      0.5106,
+      0.5353,
+      0.5478
+    ],
+    "forward": {
+      "ap": 0.3619145102192448,
+      "auc": 0.8104149391661328,
+      "baseline_core": {
+        "ap": 0.3830088924719638,
+        "auc": 0.9657840634841516
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.3830088924719638,
+        "auc": 0.9657840634841516
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            51,
+            13
+          ],
+          "ap": 0.8409252901066041,
+          "auc": 0.9901896312074903
+        },
+        {
+          "orientation": "rot90",
+          "sample_at_dydx": [
+            50,
+            17
+          ],
+          "ap": 0.8129291251514298,
+          "auc": 0.9878757302592008
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            58,
+            -4
+          ],
+          "ap": 0.7469377699943307,
+          "auc": 0.9883885211933662
+        },
+        {
+          "orientation": "rot180",
+          "sample_at_dydx": [
+            49,
+            -64
+          ],
+          "ap": 0.6946904225595624,
+          "auc": 0.8091159743024277
+        }
+      ],
+      "core_ink_fraction": 0.046493582753124735
+    },
+    "reverse": {
+      "ap": 0.1022187510407529,
+      "auc": 0.45759947575135423,
+      "baseline_core": {
+        "ap": 0.03663104333190492,
+        "auc": 0.411691229530488
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot90",
+        "ap": 0.07714029816276602,
+        "auc": 0.6860991062738391
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "rot270",
+          "sample_at_dydx": [
+            -64,
+            -64
+          ],
+          "ap": 0.7097593212467957,
+          "auc": 0.8807470181226275
+        },
+        {
+          "orientation": "rot180",
+          "sample_at_dydx": [
+            50,
+            -64
+          ],
+          "ap": 0.6771521502263582,
+          "auc": 0.8090020411538497
+        },
+        {
+          "orientation": "rot90",
+          "sample_at_dydx": [
+            -64,
+            -23
+          ],
+          "ap": 0.23739097677504872,
+          "auc": 0.9149962432169996
+        },
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            -64,
+            50
+          ],
+          "ap": 0.1838188802021411,
+          "auc": 0.8564599420642821
+        }
+      ],
+      "core_ink_fraction": 0.046493582753124735
+    }
+  },
+  {
+    "name": "tile03",
+    "ink_fraction": 0.3362500102315607,
+    "ct_mean_by_depth": [
+      99.29,
+      100.04,
+      100.35,
+      99.95,
+      99.13,
+      98.62,
+      99.07,
+      100.24,
+      101.04,
+      101.17,
+      101.2,
+      101.0,
+      99.99,
+      98.59,
+      97.93,
+      98.28
+    ],
+    "raw_ct_pixel_auc_by_depth": [
+      0.5605,
+      0.5605,
+      0.5573,
+      0.5518,
+      0.5443,
+      0.5435,
+      0.5532,
+      0.561,
+      0.5567,
+      0.5451,
+      0.5441,
+      0.556,
+      0.5608,
+      0.5463,
+      0.5262,
+      0.5194
+    ],
+    "forward": {
+      "ap": 0.7027022578856393,
+      "auc": 0.7786220801177881,
+      "baseline_core": {
+        "ap": 0.7747470221892028,
+        "auc": 0.8865300456970414
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.7747470221892028,
+        "auc": 0.8865300456970414
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            14,
+            23
+          ],
+          "ap": 0.803983686527693,
+          "auc": 0.8997933165616432
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.7747470221892028,
+          "auc": 0.8865300456970414
+        },
+        {
+          "orientation": "flip-rot180",
+          "sample_at_dydx": [
+            54,
+            -38
+          ],
+          "ap": 0.6445504620907537,
+          "auc": 0.8539437831970055
+        },
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            -64,
+            -17
+          ],
+          "ap": 0.4637271886845793,
+          "auc": 0.6771895967457142
+        }
+      ],
+      "core_ink_fraction": 0.25489012315865733
+    },
+    "reverse": {
+      "ap": 0.27828598783146064,
+      "auc": 0.4015505588544021,
+      "baseline_core": {
+        "ap": 0.23932486184436247,
+        "auc": 0.4507345288104083
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "flip-rot0",
+        "ap": 0.5862609721639664,
+        "auc": 0.808831604880639
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            20,
+            64
+          ],
+          "ap": 0.7331085598281492,
+          "auc": 0.8425486029999693
+        },
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.5862609721639664,
+          "auc": 0.808831604880639
+        },
+        {
+          "orientation": "rot180",
+          "sample_at_dydx": [
+            56,
+            64
+          ],
+          "ap": 0.5619931453030176,
+          "auc": 0.7480123674057084
+        },
+        {
+          "orientation": "flip-rot180",
+          "sample_at_dydx": [
+            -64,
+            64
+          ],
+          "ap": 0.514267971692244,
+          "auc": 0.6425703189967571
+        }
+      ],
+      "core_ink_fraction": 0.25489012315865733
+    }
+  },
+  {
+    "name": "tile04",
+    "ink_fraction": 0.25126870058666156,
+    "ct_mean_by_depth": [
+      104.35,
+      104.85,
+      104.84,
+      104.26,
+      103.92,
+      104.0,
+      103.93,
+      103.68,
+      103.76,
+      104.49,
+      105.62,
+      106.27,
+      106.12,
+      105.46,
+      104.41,
+      102.76
+    ],
+    "raw_ct_pixel_auc_by_depth": [
+      0.5049,
+      0.5185,
+      0.5273,
+      0.5219,
+      0.506,
+      0.4952,
+      0.4889,
+      0.4878,
+      0.4951,
+      0.5097,
+      0.5247,
+      0.5289,
+      0.5213,
+      0.5096,
+      0.4992,
+      0.4999
+    ],
+    "forward": {
+      "ap": 0.41239088848567496,
+      "auc": 0.663346045363822,
+      "baseline_core": {
+        "ap": 0.4552994365268899,
+        "auc": 0.655067931623645
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "rot0",
+        "ap": 0.4552994365268899,
+        "auc": 0.655067931623645
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot270",
+          "sample_at_dydx": [
+            -46,
+            -17
+          ],
+          "ap": 0.5132291713762878,
+          "auc": 0.806938882993427
+        },
+        {
+          "orientation": "flip-rot0",
+          "sample_at_dydx": [
+            64,
+            -17
+          ],
+          "ap": 0.49540422266201833,
+          "auc": 0.6262395055098864
+        },
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            -7,
+            64
+          ],
+          "ap": 0.4892588137508408,
+          "auc": 0.6572757043271578
+        },
+        {
+          "orientation": "rot0",
+          "sample_at_dydx": [
+            3,
+            -12
+          ],
+          "ap": 0.47706969972869706,
+          "auc": 0.6570308250353355
+        }
+      ],
+      "core_ink_fraction": 0.28540469062792706
+    },
+    "reverse": {
+      "ap": 0.2308692877043656,
+      "auc": 0.44285747456623814,
+      "baseline_core": {
+        "ap": 0.2867366117202169,
+        "auc": 0.49326181713209777
+      },
+      "best_uncorrected_orientation": {
+        "orientation": "flip-rot90",
+        "ap": 0.46499989576384354,
+        "auc": 0.6155426521071359
+      },
+      "best_post_hoc_alignments": [
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            -5,
+            20
+          ],
+          "ap": 0.4821846332109389,
+          "auc": 0.6578563291163525
+        },
+        {
+          "orientation": "rot270",
+          "sample_at_dydx": [
+            26,
+            4
+          ],
+          "ap": 0.47032359439305554,
+          "auc": 0.6902502861344325
+        },
+        {
+          "orientation": "flip-rot90",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.46499989576384354,
+          "auc": 0.6155426521071359
+        },
+        {
+          "orientation": "rot270",
+          "sample_at_dydx": [
+            0,
+            0
+          ],
+          "ap": 0.4429166414641781,
+          "auc": 0.639627239199157
+        }
+      ],
+      "core_ink_fraction": 0.28540469062792706
+    }
+  }
+]

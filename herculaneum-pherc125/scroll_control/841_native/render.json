@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "tiles_done": 6,
+  "total_tiles": 6,
+  "seconds": 256.68326992634684,
+  "recipe": {
+    "kind": "native_low_resolution_mesh_derived_affine",
+    "volume_id": "20250821151531",
+    "source_volume": "20260319124803",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+    "level": 0,
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 9.366,
+    "matrix": [
+      [
+        1.0254361365022744,
+        0.0035657098422584277,
+        0.0004988027718623516,
+        -81.50512802792237
+      ],
+      [
+        -0.0028396559131153793,
+        1.0257641060055425,
+        -0.0006003501869395713,
+        -61.145824039353144
+      ],
+      [
+        -2.9385715359188414e-05,
+        0.0006015680556569281,
+        1.025831056140028,
+        12788.96485394228
+      ]
+    ],
+    "normal_sign": -1,
+    "offsets_um": [
+      -74.928,
+      -65.562,
+      -56.196,
+      -46.83,
+      -37.464,
+      -28.098,
+      -18.732,
+      -9.366,
+      0.0,
+      9.366,
+      18.732,
+      28.098,
+      37.464,
+      46.83,
+      56.196,
+      65.562
+    ],
+    "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+    "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+  },
+  "layout": "NHWD uint8; already in model depth order",
+  "renderer_sha256": null
+}

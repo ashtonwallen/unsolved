@@ -1,0 +1,125 @@
+{
+  "shape": [
+    31,
+    1180,
+    2500
+  ],
+  "native_ct": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/0",
+  "mesh": "work\\scroll_target\\atlas_meshes\\PHerc0358_z11280_w020",
+  "pixel_positions_yx": [
+    [
+      837,
+      1500
+    ],
+    [
+      786,
+      1353
+    ],
+    [
+      693,
+      1067
+    ],
+    [
+      917,
+      1019
+    ],
+    [
+      857,
+      380
+    ],
+    [
+      454,
+      459
+    ],
+    [
+      606,
+      373
+    ],
+    [
+      555,
+      1085
+    ]
+  ],
+  "ranking": [
+    [
+      "sign=-1, offset=0.5",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 1.723388671875,
+        "correlation": 0.9967575318262003
+      }
+    ],
+    [
+      "sign=-1, offset=0",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 5.173055171966553,
+        "correlation": 0.9876158463384277
+      }
+    ],
+    [
+      "sign=-1, offset=1",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 5.258544921875,
+        "correlation": 0.9855248524530852
+      }
+    ],
+    [
+      "sign=-1, offset=-0.5",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 9.448567390441895,
+        "correlation": 0.9612237736146737
+      }
+    ],
+    [
+      "sign=-1, offset=-1",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 13.366374015808105,
+        "correlation": 0.9229012322632116
+      }
+    ],
+    [
+      "sign=1, offset=0.5",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 35.18668746948242,
+        "correlation": 0.345110802536898
+      }
+    ],
+    [
+      "sign=1, offset=0",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 36.60249710083008,
+        "correlation": 0.34523551957907234
+      }
+    ],
+    [
+      "sign=1, offset=1",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 36.947998046875,
+        "correlation": 0.33660254261985845
+      }
+    ],
+    [
+      "sign=1, offset=-0.5",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 38.01041793823242,
+        "correlation": 0.33876674748911395
+      }
+    ],
+    [
+      "sign=1, offset=-1",
+      {
+        "samples": 24576,
+        "mae_gray_levels": 39.26554489135742,
+        "correlation": 0.32717717863063545
+      }
+    ]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "event_btjd": 1355.118626,
+  "aperture_pixels": 13,
+  "clean_background_pixels": 34,
+  "quality_zero_baseline_cadences": 388,
+  "archived_median_bg_difference_electrons_per_second": 41.59393310546875,
+  "central_median_ppm": {
+    "archived_sap": -6596.626745760114,
+    "archived_pdcsap": -6913.019276968413,
+    "clean_fixed_background": 626.3625585383181
+  },
+  "plus_half_hour_median_ppm": {
+    "archived_sap": -7550.525640373396,
+    "archived_pdcsap": -7494.81240225891,
+    "clean_fixed_background": 153.77448122300132
+  },
+  "max_tested_track_separation_pixels": 0.41969297656293175,
+  "clearance_sensitivity_pixels": {
+    "2.0": {
+      "background_pixels": 38,
+      "central_median_ppm": 633.064479758083
+    },
+    "2.5": {
+      "background_pixels": 34,
+      "central_median_ppm": 626.3625585383181
+    },
+    "3.0": {
+      "background_pixels": 33,
+      "central_median_ppm": 692.71074759647
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "complete_neighborhoods": 1925,
+  "sector_score_cutoff": 0.68,
+  "above_cutoff": {
+    "nnw_score": 860,
+    "control_ene": 854,
+    "control_sse": 921,
+    "control_wsw": 906
+  }
+}

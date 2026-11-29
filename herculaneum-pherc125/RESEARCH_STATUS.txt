@@ -1,0 +1,26 @@
+HERCULANEUM SCROLL PHerc. 125 - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: PARKED. Zero new letters verified.
+
+SUMMARY
+Screened 38 PHerc. 125 windows with Vesuvius Challenge CT surfaces and ink
+detectors. Resampled two mesh variants, checked sensitivity with depth shifts,
+and also tested patches of PHerc. 358 and 846A. Detected a mesh-related false
+stroke. Raw CT volumes, renders and model weights were not copied; they can be
+downloaded again from the Vesuvius Challenge data browser.
+
+FILES
+scroll_pilot\RUN_STATE.txt            goal, data, runner and next checks
+scroll_baseline\                      GPU run scripts and logs
+scroll_control\                       known-ink controls and diagnostics
+scroll_target\                        window provenance and scores
+outputs\pherc125-mesh-detector-effect.png and the two artifact images
+outputs\vesuvius-scroll-audit.zip
+
+SOURCES
+https://scrollprize.org/data_browser/PHerc0125
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

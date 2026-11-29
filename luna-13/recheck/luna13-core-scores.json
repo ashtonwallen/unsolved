@@ -1,0 +1,19 @@
+{
+  "site": "luna13-core",
+  "reference": "M114362299LC",
+  "frames": [
+    "M114362299LC",
+    "M1262888907LC",
+    "M1424973003LC",
+    "M1471857800RC",
+    "M1522172705LC"
+  ],
+  "published_pixel": [
+    1383,
+    1462
+  ],
+  "registered_truth_pixel": [
+    1383,
+    1462
+  ]
+}

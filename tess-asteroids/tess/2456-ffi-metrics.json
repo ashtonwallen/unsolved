@@ -1,0 +1,84 @@
+{
+  "asteroid_number": 3321,
+  "sector": 32,
+  "cutout": "2456-ffi.fits",
+  "btjd": 2178.894556,
+  "target_xy": [
+    13.96444678933766,
+    13.546278850596643
+  ],
+  "measurements": [
+    {
+      "hour": -4.0,
+      "predicted_xy": [
+        10.571242928037677,
+        18.123363982093398
+      ],
+      "peak_xy_within_1p45px search radius": [
+        11,
+        18
+      ],
+      "offset_px": 0.44615165452528033,
+      "local_peak_above_median_e_per_s": 19.187393188476562,
+      "cadences": 6,
+      "asteroid_distance_from_target_pixels": 5.697678540011695,
+      "local_ring_median_e_s": 0.13040924072265625,
+      "local_ring_robust_scatter_e_s": 0.6343739032745361,
+      "track_peak_minus_ring_median_e_s": 19.066993713378906
+    },
+    {
+      "hour": -2.0,
+      "predicted_xy": [
+        14.18242062068267,
+        18.377424245204345
+      ],
+      "peak_xy_within_1p45px search radius": [
+        14,
+        18
+      ],
+      "offset_px": 0.4191972611054614,
+      "local_peak_above_median_e_per_s": 15.45159912109375,
+      "cadences": 6,
+      "asteroid_distance_from_target_pixels": 4.836060216228747,
+      "local_ring_median_e_s": 0.11024856567382812,
+      "local_ring_robust_scatter_e_s": 0.6750268340110779,
+      "track_peak_minus_ring_median_e_s": 15.332691192626953
+    },
+    {
+      "hour": 0.0,
+      "predicted_xy": [
+        17.79833882717395,
+        18.630806044470276
+      ],
+      "peak_xy_within_1p45px search radius": [
+        18,
+        19
+      ],
+      "offset_px": 0.4206796945720838,
+      "local_peak_above_median_e_per_s": 17.60279083251953,
+      "cadences": 6,
+      "asteroid_distance_from_target_pixels": 6.367978089081729,
+      "local_ring_median_e_s": 0.24246978759765625,
+      "local_ring_robust_scatter_e_s": 0.5130258202552795,
+      "track_peak_minus_ring_median_e_s": 17.357513427734375
+    },
+    {
+      "hour": 2.0,
+      "predicted_xy": [
+        21.418033477201632,
+        18.88116516592367
+      ],
+      "peak_xy_within_1p45px search radius": [
+        21,
+        19
+      ],
+      "offset_px": 0.43459602604169867,
+      "local_peak_above_median_e_per_s": 19.49341583251953,
+      "cadences": 6,
+      "asteroid_distance_from_target_pixels": 9.166076942234698,
+      "local_ring_median_e_s": 0.32866668701171875,
+      "local_ring_robust_scatter_e_s": 0.43373334407806396,
+      "track_peak_minus_ring_median_e_s": 19.167396545410156
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "name": "PHerc0306B",
+    "voxel_um": 8.64,
+    "valid_ratio": 1.0,
+    "papyrus_texture_energy": 0.2260739803314209,
+    "comparisons": {
+      "texture_energy_local": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 7,
+        "number_long": 0,
+        "ap": 0.4308072889055826,
+        "auc": 0.5286350081909145,
+        "ap_shifted_null_median": 0.434132723148691,
+        "ap_shifted_null_max": 0.5739037177528464
+      },
+      "texture_energy_off_surface": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 9,
+        "number_long": 0,
+        "ap": 0.5763778081211893,
+        "auc": 0.6468242862567413,
+        "ap_shifted_null_median": 0.4489721872627795,
+        "ap_shifted_null_max": 0.6171637790748155
+      },
+      "center_bright_residual": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 69,
+        "number_long": 0,
+        "ap": 0.5206077939435237,
+        "auc": 0.596371955642922,
+        "ap_shifted_null_median": 0.4063429012054214,
+        "ap_shifted_null_max": 0.4538704522706902
+      },
+      "center_dark_residual": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 68,
+        "number_long": 0,
+        "ap": 0.3567118637163179,
+        "auc": 0.403628044357078,
+        "ap_shifted_null_median": 0.40100663116745594,
+        "ap_shifted_null_max": 0.4975882218281046
+      },
+      "normal_curvature_bright": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 101,
+        "number_long": 0,
+        "ap": 0.44700918506733256,
+        "auc": 0.5471030065112559,
+        "ap_shifted_null_median": 0.4167107966806226,
+        "ap_shifted_null_max": 0.4561164550524928
+      },
+      "normal_curvature_dark": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 123,
+        "number_long": 0,
+        "ap": 0.3712771039012127,
+        "auc": 0.45289699348874407,
+        "ap_shifted_null_median": 0.41734785497316895,
+        "ap_shifted_null_max": 0.4759402781675953
+      },
+      "published_detector_reference": {
+        "share_hot_in_strokes": 0.8432403250554071,
+        "share_long_horizontal": 0.75,
+        "number_components": 24,
+        "number_long": 4,
+        "ap": 0.9964169344430084,
+        "auc": 0.9977844052473434,
+        "ap_shifted_null_median": 0.4054954233501779,
+        "ap_shifted_null_max": 0.6167169516383361
+      }
+    },
+    "base_ap": 0.4061976504301081
+  },
+  {
+    "name": "PHerc0125_aligned",
+    "voxel_um": 9.362,
+    "valid_ratio": 0.7380750377073907,
+    "papyrus_texture_energy": 0.18127968907356262,
+    "comparisons": {
+      "texture_energy_local": {
+        "share_hot_in_strokes": 0.42777426221020537,
+        "share_long_horizontal": null,
+        "number_components": 27,
+        "number_long": 2
+      },
+      "texture_energy_off_surface": {
+        "share_hot_in_strokes": 0.749719865535457,
+        "share_long_horizontal": 0.5,
+        "number_components": 19,
+        "number_long": 6
+      },
+      "center_bright_residual": {
+        "share_hot_in_strokes": 0.050656044985941895,
+        "share_long_horizontal": null,
+        "number_components": 159,
+        "number_long": 1
+      },
+      "center_dark_residual": {
+        "share_hot_in_strokes": 0.07562023391091653,
+        "share_long_horizontal": null,
+        "number_components": 233,
+        "number_long": 2
+      },
+      "normal_curvature_bright": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 243,
+        "number_long": 0
+      },
+      "normal_curvature_dark": {
+        "share_hot_in_strokes": 0.0,
+        "share_long_horizontal": null,
+        "number_components": 318,
+        "number_long": 0
+      }
+    }
+  }
+]

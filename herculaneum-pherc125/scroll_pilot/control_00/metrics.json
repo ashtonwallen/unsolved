@@ -1,0 +1,21 @@
+{
+  "no correction": {
+    "mean_abs": 1.0817738771438599,
+    "rms": 1.226618766784668,
+    "within_half_voxel": 0.2078370074920498
+  },
+  "global correction": {
+    "mean_abs": 1.0817738771438599,
+    "rms": 1.226618766784668,
+    "within_half_voxel": 0.2078370074920498
+  },
+  "local correction": {
+    "mean_abs": 1.3981415033340454,
+    "rms": 1.7079297304153442,
+    "within_half_voxel": 0.23321295747318493
+  },
+  "global_offset": 0.0,
+  "evaluated_pixels": 92765,
+  "source": "~\\Documents\\Codex\\2026-11-18\\x20-hi-ashton-x20-here-is-2\\work\\scroll_control\\native_tile_00\\ct.npy",
+  "pattern": "waves"
+}

@@ -1,0 +1,58 @@
+{
+  "epoch_utc_jd": 2459618.6094570933,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459618.60945709&-ra=156.837704&-dec=34.39095&-rd=0.4&-observer=%40tess&-mime=json&-output=basic&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Name": "2016 AW58",
+      "RA (hms)": "10 28 21.5129",
+      "DEC (dms)": "+34 14 57.862",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.9,
+      "Err (arcsec)": 6.532,
+      "d (arcsec)": 905.95,
+      "dRA (arcsec/h)": -24.1179,
+      "dDEC (arcsec/h)": 36.8549,
+      "dg (ua)": 1.83296199575,
+      "dh (ua)": 2.7663243217,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2016 AW58\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2016_AW58"
+      }
+    },
+    {
+      "Name": "2014 QS507",
+      "RA (hms)": "10 26 33.0869",
+      "DEC (dms)": "+34 11 13.357",
+      "Class": "MB>Middle",
+      "VMag (mag)": 22.3,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 944.547,
+      "dRA (arcsec/h)": -33.0851,
+      "dDEC (arcsec/h)": 13.6931,
+      "dg (ua)": 2.01821498931,
+      "dh (ua)": 2.95112625531,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 QS507\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_QS507"
+      }
+    },
+    {
+      "Num": 90201,
+      "Name": "2003 AW64",
+      "RA (hms)": "10 25 56.8243",
+      "DEC (dms)": "+34 09 17.395",
+      "Class": "MB>Middle",
+      "VMag (mag)": 18.5,
+      "Err (arcsec)": 0.179,
+      "d (arcsec)": 1346.304,
+      "dRA (arcsec/h)": -31.2932,
+      "dDEC (arcsec/h)": 15.7202,
+      "dg (ua)": 1.43604185658,
+      "dh (ua)": 2.37586973371,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 AW64\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_AW64"
+      }
+    }
+  ]
+}

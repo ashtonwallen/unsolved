@@ -1,0 +1,27 @@
+MYSTERY COLLIER, STELLWAGEN BANK - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: OPEN. Unidentified. Modoc remains an existing hypothesis, not confirmed.
+
+SUMMARY
+Compared NOAA sonar and survey dimensions with vessel registers, Lloyd's loss
+accounts and contemporary press. Modoc's length fits, but the beam and the
+reported place of abandonment weaken the match. Depth checks against USGS
+10 m bathymetry cannot rule Modoc out. Multnomah, Myra W. Spear and Marcus
+Edwards were checked and fit worse. Next discriminating evidence: a hull
+profile, a diagnostic artifact, or a contemporary report of the final sinking.
+General survey and historical work remains in ShipwreckHunter.
+
+FILES
+collier\README.txt                    full assessment and source links
+collier\casualty-screen.csv           broad casualty-index screen (leads only)
+collier\*.py                          register, Lloyd's, newspaper and depth scripts
+outputs\mystery-collier-evidence.zip
+
+SOURCES
+https://stellwagen.noaa.gov/maritime/mystery-collier.html
+https://repository.library.noaa.gov/view/noaa/64395/noaa_64395_DS1.pdf
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

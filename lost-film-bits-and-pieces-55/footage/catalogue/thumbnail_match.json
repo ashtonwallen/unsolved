@@ -1,0 +1,389 @@
+{
+  "thumbnail_url": "https://i.ytimg.com/vi/--Lk5sw8QJc/maxresdefault.jpg",
+  "reference_url": "https://archive.org/details/white-shadows-in-the-south-seas_1928",
+  "frames_searched": 360,
+  "best_by_geometric_inliers": [
+    {
+      "reference_seconds": 529.0,
+      "reference_still": "alternates/seconds_480_640/00529.jpg",
+      "geometric_inliers": 163,
+      "keypoint_candidates": 289,
+      "subject_detail_correlation": 0.09181,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1085554663679107,
+          -0.03441915174954689,
+          29.24795380750441
+        ],
+        [
+          0.03441915174954689,
+          1.1085554663679107,
+          -48.267273872253014
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 529.25,
+      "reference_still": "chikli/reference-frames/ws_0089.jpg",
+      "geometric_inliers": 160,
+      "keypoint_candidates": 271,
+      "subject_detail_correlation": 0.12057,
+      "thumbnail_to_reference_transform": [
+        [
+          1.106044507332904,
+          -0.03536063423656145,
+          31.90761525674912
+        ],
+        [
+          0.03536063423656145,
+          1.106044507332904,
+          -48.638233819811255
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 528.75,
+      "reference_still": "chikli/reference-frames/ws_0087.jpg",
+      "geometric_inliers": 150,
+      "keypoint_candidates": 248,
+      "subject_detail_correlation": 0.17982,
+      "thumbnail_to_reference_transform": [
+        [
+          1.108139647165568,
+          -0.031029378024039118,
+          26.87027779860205
+        ],
+        [
+          0.031029378024039118,
+          1.108139647165568,
+          -59.68106609997907
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 529.5,
+      "reference_still": "chikli/reference-frames/ws_0090.jpg",
+      "geometric_inliers": 150,
+      "keypoint_candidates": 242,
+      "subject_detail_correlation": 0.14949,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1084599931475736,
+          -0.03384203550111351,
+          29.360100292283892
+        ],
+        [
+          0.03384203550111351,
+          1.1084599931475736,
+          -49.21361105687069
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.5,
+      "reference_still": "chikli/reference-frames/ws_0078.jpg",
+      "geometric_inliers": 148,
+      "keypoint_candidates": 264,
+      "subject_detail_correlation": 0.2093,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1018492445085457,
+          -0.011698352914094996,
+          -27.910911608509117
+        ],
+        [
+          0.011698352914094996,
+          1.1018492445085457,
+          -50.01364682141521
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.0,
+      "reference_still": "chikli/reference-frames/ws_0076.jpg",
+      "geometric_inliers": 142,
+      "keypoint_candidates": 253,
+      "subject_detail_correlation": 0.16201,
+      "thumbnail_to_reference_transform": [
+        [
+          1.101978320810304,
+          -0.019049693918211034,
+          -6.343947758139898
+        ],
+        [
+          0.019049693918211034,
+          1.101978320810304,
+          -42.35526788207666
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.0,
+      "reference_still": "alternates/seconds_480_640/00526.jpg",
+      "geometric_inliers": 141,
+      "keypoint_candidates": 254,
+      "subject_detail_correlation": 0.22324,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1075896751569838,
+          -0.01131143928167069,
+          -25.084237631306387
+        ],
+        [
+          0.01131143928167069,
+          1.1075896751569838,
+          -48.95523026279802
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.25,
+      "reference_still": "chikli/reference-frames/ws_0077.jpg",
+      "geometric_inliers": 140,
+      "keypoint_candidates": 234,
+      "subject_detail_correlation": 0.24204,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1020487500766118,
+          -0.013571518563205633,
+          -17.226902622694997
+        ],
+        [
+          0.013571518563205633,
+          1.1020487500766118,
+          -39.67407606592172
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 530.0,
+      "reference_still": "chikli/reference-frames/ws_0092.jpg",
+      "geometric_inliers": 140,
+      "keypoint_candidates": 255,
+      "subject_detail_correlation": 0.22162,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1097963314243386,
+          -0.014628325031857337,
+          -33.280688182898004
+        ],
+        [
+          0.014628325031857337,
+          1.1097963314243386,
+          -61.44089190869849
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 529.0,
+      "reference_still": "chikli/reference-frames/ws_0088.jpg",
+      "geometric_inliers": 137,
+      "keypoint_candidates": 228,
+      "subject_detail_correlation": 0.14532,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1049116033043889,
+          -0.032969329507876635,
+          31.278547945218776
+        ],
+        [
+          0.032969329507876635,
+          1.1049116033043889,
+          -49.90422575000717
+        ]
+      ]
+    }
+  ],
+  "best_by_subject_detail": [
+    {
+      "reference_seconds": 527.0,
+      "reference_still": "chikli/reference-frames/ws_0080.jpg",
+      "geometric_inliers": 108,
+      "keypoint_candidates": 233,
+      "subject_detail_correlation": 0.33843,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1058033318812788,
+          -0.008180261190978822,
+          -20.121651272708252
+        ],
+        [
+          0.008180261190978822,
+          1.1058033318812788,
+          -22.401733915372528
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 527.25,
+      "reference_still": "chikli/reference-frames/ws_0081.jpg",
+      "geometric_inliers": 57,
+      "keypoint_candidates": 185,
+      "subject_detail_correlation": 0.31068,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1079150630477403,
+          -0.015127806671051765,
+          7.231746109980974
+        ],
+        [
+          0.015127806671051765,
+          1.1079150630477403,
+          -6.909331738793058
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 525.5,
+      "reference_still": "chikli/reference-frames/ws_0074.jpg",
+      "geometric_inliers": 108,
+      "keypoint_candidates": 235,
+      "subject_detail_correlation": 0.26555,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1083648502888297,
+          -0.029177192856712376,
+          23.657910491594627
+        ],
+        [
+          0.029177192856712376,
+          1.1083648502888297,
+          -43.05797165669465
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 527.0,
+      "reference_still": "alternates/seconds_480_640/00527.jpg",
+      "geometric_inliers": 55,
+      "keypoint_candidates": 173,
+      "subject_detail_correlation": 0.26173,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1059684939208314,
+          -0.01772623919526889,
+          36.077428890713946
+        ],
+        [
+          0.01772623919526889,
+          1.1059684939208314,
+          -2.1438859943210953
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 516.5,
+      "reference_still": "chikli/reference-frames/ws_0038.jpg",
+      "geometric_inliers": 24,
+      "keypoint_candidates": 140,
+      "subject_detail_correlation": 0.25296,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1296876809741085,
+          0.039875189155209816,
+          -87.93550170792557
+        ],
+        [
+          -0.039875189155209816,
+          1.1296876809741085,
+          25.302097067049196
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 525.0,
+      "reference_still": "alternates/seconds_480_640/00525.jpg",
+      "geometric_inliers": 129,
+      "keypoint_candidates": 261,
+      "subject_detail_correlation": 0.24645,
+      "thumbnail_to_reference_transform": [
+        [
+          1.102292155308218,
+          -0.02842613297832987,
+          32.75564512085136
+        ],
+        [
+          0.02842613297832987,
+          1.102292155308218,
+          -40.64256104111142
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.25,
+      "reference_still": "chikli/reference-frames/ws_0077.jpg",
+      "geometric_inliers": 140,
+      "keypoint_candidates": 234,
+      "subject_detail_correlation": 0.24204,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1020487500766118,
+          -0.013571518563205633,
+          -17.226902622694997
+        ],
+        [
+          0.013571518563205633,
+          1.1020487500766118,
+          -39.67407606592172
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 528.5,
+      "reference_still": "chikli/reference-frames/ws_0086.jpg",
+      "geometric_inliers": 90,
+      "keypoint_candidates": 190,
+      "subject_detail_correlation": 0.24081,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1111781675045154,
+          -0.030802220897621226,
+          39.896025637010176
+        ],
+        [
+          0.030802220897621226,
+          1.1111781675045154,
+          -66.58296206327849
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.75,
+      "reference_still": "chikli/reference-frames/ws_0079.jpg",
+      "geometric_inliers": 130,
+      "keypoint_candidates": 235,
+      "subject_detail_correlation": 0.22841,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1032235129338928,
+          -0.009776315405687394,
+          -27.596995940156535
+        ],
+        [
+          0.009776315405687394,
+          1.1032235129338928,
+          -32.073884057515784
+        ]
+      ]
+    },
+    {
+      "reference_seconds": 526.0,
+      "reference_still": "alternates/seconds_480_640/00526.jpg",
+      "geometric_inliers": 141,
+      "keypoint_candidates": 254,
+      "subject_detail_correlation": 0.22324,
+      "thumbnail_to_reference_transform": [
+        [
+          1.1075896751569838,
+          -0.01131143928167069,
+          -25.084237631306387
+        ],
+        [
+          0.01131143928167069,
+          1.1075896751569838,
+          -48.95523026279802
+        ]
+      ]
+    }
+  ]
+}

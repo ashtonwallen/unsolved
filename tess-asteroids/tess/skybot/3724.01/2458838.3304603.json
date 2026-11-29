@@ -1,0 +1,342 @@
+{
+  "epoch_utc_jd": 2458838.3304602643,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2458838.33046026&-ra=80.425878&-dec=36.274635&-rd=0.41&-observer=%40-95&-mime=json&-output=all&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Num": 276061,
+      "Name": "2002 CD99",
+      "RA (hms)": "05 22 17.9506",
+      "DEC (dms)": "+36 10 42.372",
+      "Class": "MB>Middle",
+      "VMag (mag)": 19.4,
+      "Err (arcsec)": 0.14,
+      "d (arcsec)": 554.04,
+      "dRA (arcsec/h)": -34.6607,
+      "dDEC (arcsec/h)": -5.097,
+      "dg (ua)": 1.50532107996,
+      "dh (ua)": 2.47190698719,
+      "Phase (deg)": 5.7,
+      "SunElong (deg)": 14.44,
+      "position (au)": {
+        "x": 0.321717058,
+        "y": 2.103275791,
+        "z": 1.281825701
+      },
+      "velocity (au/d)": {
+        "x": -0.011472472,
+        "y": 0.000120063,
+        "z": -0.000172217
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 CD99\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_CD99"
+      }
+    },
+    {
+      "Name": "2018 NJ12",
+      "RA (hms)": "05 22 16.1636",
+      "DEC (dms)": "+36 26 29.778",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.6,
+      "Err (arcsec)": 0.268,
+      "d (arcsec)": 727.693,
+      "dRA (arcsec/h)": -32.5812,
+      "dDEC (arcsec/h)": -2.6748,
+      "dg (ua)": 1.98835151813,
+      "dh (ua)": 2.95226007922,
+      "Phase (deg)": 4.85,
+      "SunElong (deg)": 14.67,
+      "position (au)": {
+        "x": 0.370906522,
+        "y": 2.47320538,
+        "z": 1.562896657
+      },
+      "velocity (au/d)": {
+        "x": -0.009803034,
+        "y": 0.001190565,
+        "z": 0.001172238
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2018 NJ12\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2018_NJ12"
+      }
+    },
+    {
+      "Name": "2016 GT40",
+      "RA (hms)": "05 21 8.1924",
+      "DEC (dms)": "+36 06 21.111",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.5,
+      "Err (arcsec)": 0.084,
+      "d (arcsec)": 733.996,
+      "dRA (arcsec/h)": -32.0385,
+      "dDEC (arcsec/h)": -1.7433,
+      "dg (ua)": 2.09571423512,
+      "dh (ua)": 3.05977732241,
+      "Phase (deg)": 4.62,
+      "SunElong (deg)": 14.49,
+      "position (au)": {
+        "x": 0.393313891,
+        "y": 2.571399059,
+        "z": 1.619729268
+      },
+      "velocity (au/d)": {
+        "x": -0.009661364,
+        "y": 0.000314612,
+        "z": 0.000811001
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2016 GT40\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2016_GT40"
+      }
+    },
+    {
+      "Num": 46493,
+      "Name": "1032 T-3",
+      "RA (hms)": "05 21 0.5724",
+      "DEC (dms)": "+36 27 6.873",
+      "Class": "MB>Outer",
+      "VMag (mag)": 18,
+      "Err (arcsec)": 0.049,
+      "d (arcsec)": 812.559,
+      "dRA (arcsec/h)": -31.7541,
+      "dDEC (arcsec/h)": -8.6011,
+      "dg (ua)": 2.01212250332,
+      "dh (ua)": 2.975549556,
+      "Phase (deg)": 4.85,
+      "SunElong (deg)": 14.8,
+      "position (au)": {
+        "x": 0.383411088,
+        "y": 2.489626416,
+        "z": 1.591005797
+      },
+      "velocity (au/d)": {
+        "x": -0.009879195,
+        "y": 0.001278072,
+        "z": -0.000475209
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"1032 T-3\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/1032_T-3"
+      }
+    },
+    {
+      "Name": "2015 BL77",
+      "RA (hms)": "05 20 28.5518",
+      "DEC (dms)": "+36 20 36.733",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.3,
+      "Err (arcsec)": 228.21,
+      "d (arcsec)": 924.266,
+      "dRA (arcsec/h)": -30.8251,
+      "dDEC (arcsec/h)": -6.813,
+      "dg (ua)": 1.58572857629,
+      "dh (ua)": 2.55104630797,
+      "Phase (deg)": 5.65,
+      "SunElong (deg)": 14.76,
+      "position (au)": {
+        "x": 0.342776649,
+        "y": 2.149687406,
+        "z": 1.326919959
+      },
+      "velocity (au/d)": {
+        "x": -0.011576283,
+        "y": 0.001701858,
+        "z": 0.000550543
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2015 BL77\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2015_BL77"
+      }
+    },
+    {
+      "Num": 323141,
+      "Name": "2003 DC3",
+      "RA (hms)": "05 22 55.5996",
+      "DEC (dms)": "+36 11 22.063",
+      "Class": "MB>Middle",
+      "VMag (mag)": 19.5,
+      "Err (arcsec)": 0.093,
+      "d (arcsec)": 939.42,
+      "dRA (arcsec/h)": -35.8683,
+      "dDEC (arcsec/h)": -5.0859,
+      "dg (ua)": 1.60912645394,
+      "dh (ua)": 2.57535925647,
+      "Phase (deg)": 5.45,
+      "SunElong (deg)": 14.38,
+      "position (au)": {
+        "x": 0.326812635,
+        "y": 2.188418805,
+        "z": 1.344952874
+      },
+      "velocity (au/d)": {
+        "x": -0.010864219,
+        "y": -0.000144551,
+        "z": -0.000372205
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 DC3\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_DC3"
+      }
+    },
+    {
+      "Num": 480184,
+      "Name": "2015 FG332",
+      "RA (hms)": "05 22 1.7175",
+      "DEC (dms)": "+35 57 37.705",
+      "Class": "Hungaria",
+      "VMag (mag)": 20.3,
+      "Err (arcsec)": 0.041,
+      "d (arcsec)": 1155.428,
+      "dRA (arcsec/h)": -47.108,
+      "dDEC (arcsec/h)": -30.539,
+      "dg (ua)": 1.10676117694,
+      "dh (ua)": 2.07606588327,
+      "Phase (deg)": 6.72,
+      "SunElong (deg)": 14.27,
+      "position (au)": {
+        "x": 0.267213889,
+        "y": 1.768045161,
+        "z": 1.059704188
+      },
+      "velocity (au/d)": {
+        "x": -0.011067547,
+        "y": 0.002612621,
+        "z": -0.002119198
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2015 FG332\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2015_FG332"
+      }
+    },
+    {
+      "Num": 63997,
+      "Name": "2001 SX110",
+      "RA (hms)": "05 21 41.6075",
+      "DEC (dms)": "+35 55 24.286",
+      "Class": "MB>Inner",
+      "VMag (mag)": 18.1,
+      "Err (arcsec)": 0.067,
+      "d (arcsec)": 1264.437,
+      "dRA (arcsec/h)": -38.2696,
+      "dDEC (arcsec/h)": -7.1813,
+      "dg (ua)": 1.22315081765,
+      "dh (ua)": 2.19169222884,
+      "Phase (deg)": 6.37,
+      "SunElong (deg)": 14.28,
+      "position (au)": {
+        "x": 0.289775849,
+        "y": 1.863271893,
+        "z": 1.099570659
+      },
+      "velocity (au/d)": {
+        "x": -0.011733646,
+        "y": 0.002338439,
+        "z": 0.001210475
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2001 SX110\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2001_SX110"
+      }
+    },
+    {
+      "Name": "2017 FH150",
+      "RA (hms)": "05 20 5.8638",
+      "DEC (dms)": "+36 06 23.206",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.7,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 1314.174,
+      "dRA (arcsec/h)": -34.3489,
+      "dDEC (arcsec/h)": -5.6401,
+      "dg (ua)": 1.94386641555,
+      "dh (ua)": 2.90813457478,
+      "Phase (deg)": 4.9,
+      "SunElong (deg)": 14.6,
+      "position (au)": {
+        "x": 0.377689658,
+        "y": 2.436432394,
+        "z": 1.529371935
+      },
+      "velocity (au/d)": {
+        "x": -0.00942618,
+        "y": 0.001867462,
+        "z": 0.000925747
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2017 FH150\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2017_FH150"
+      }
+    },
+    {
+      "Num": 113077,
+      "Name": "2002 RR63",
+      "RA (hms)": "05 23 14.0489",
+      "DEC (dms)": "+36 04 44.245",
+      "Class": "MB>Outer",
+      "VMag (mag)": 19.3,
+      "Err (arcsec)": 0.081,
+      "d (arcsec)": 1316.347,
+      "dRA (arcsec/h)": -31.4766,
+      "dDEC (arcsec/h)": -0.7981,
+      "dg (ua)": 2.12310139863,
+      "dh (ua)": 3.0877642466,
+      "Phase (deg)": 4.51,
+      "SunElong (deg)": 14.26,
+      "position (au)": {
+        "x": 0.380602085,
+        "y": 2.587235801,
+        "z": 1.626465192
+      },
+      "velocity (au/d)": {
+        "x": -0.009535715,
+        "y": 0.001410965,
+        "z": 0.001843534
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 RR63\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_RR63"
+      }
+    },
+    {
+      "Name": "2010 FT14",
+      "RA (hms)": "05 23 36.3440",
+      "DEC (dms)": "+36 10 25.229",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21,
+      "Err (arcsec)": 0.106,
+      "d (arcsec)": 1428.134,
+      "dRA (arcsec/h)": -32.535,
+      "dDEC (arcsec/h)": 5.0263,
+      "dg (ua)": 2.20618429834,
+      "dh (ua)": 3.17045834879,
+      "Phase (deg)": 4.4,
+      "SunElong (deg)": 14.3,
+      "position (au)": {
+        "x": 0.386132779,
+        "y": 2.669485225,
+        "z": 1.675525566
+      },
+      "velocity (au/d)": {
+        "x": -0.009296739,
+        "y": -0.000714192,
+        "z": 0.00217796
+      },
+      "ref_epoch": 2458830,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 FT14\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_FT14"
+      }
+    }
+  ]
+}

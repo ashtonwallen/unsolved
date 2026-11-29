@@ -1,0 +1,15 @@
+{
+  "pixels": 185651,
+  "ink_pixels": 75411,
+  "ink_fraction": 0.4061976504301081,
+  "results": {
+    "Studio-forward": {
+      "average_precision": 0.9938794006135778,
+      "roc_auc": 0.9949144211010552
+    },
+    "Studio-reverse": {
+      "average_precision": 0.41593406372062763,
+      "roc_auc": 0.5041548087525354
+    }
+  }
+}

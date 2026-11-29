@@ -1,0 +1,1 @@
+https://nida.esac.esa.int/nida-sl-tap/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+tdt%2Cutc_start%2Cutc_end%2Cra_deg%2Cdec%2Caotname%2Ctarget%2Cwavelengths%2Cs_region_fov+FROM+ida.observations+WHERE+1%3DINTERSECTS%28CIRCLE%28%27ICRS%27%2C35.3%2C-49.25%2C1.5%29%2Cs_region_fov%29

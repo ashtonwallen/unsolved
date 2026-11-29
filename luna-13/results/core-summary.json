@@ -1,0 +1,13 @@
+{
+  "frames": [
+    "M114362299LC",
+    "M1471857800RC",
+    "M1522172705LC",
+    "M1424973003LC",
+    "M1262888907LC"
+  ],
+  "paired_area_km2": 2.2166621479084743,
+  "total_detections": 3332,
+  "saved_detections": 2000,
+  "threshold": 0.59
+}

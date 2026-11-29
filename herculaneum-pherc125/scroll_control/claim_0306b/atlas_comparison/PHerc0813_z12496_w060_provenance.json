@@ -1,0 +1,13 @@
+{
+  "source": "https://huggingface.co/datasets/rodriguescarson/eligible-scroll-atlas-renders/resolve/33b4fc81f13a32332b179bf8c34f42ec3cfe7589/PHerc0813/z12496_w060/surface-volumes.tar",
+  "array": "surface-volumes/9.362um-1.2m-113keV-volume-20250821151723.zarr/0/",
+  "archive_sha256": "21f86fa0b44baf14442726ab4da36e21f826c47e2e4c9cbec3939d2f77632aa4",
+  "shape_zyx": [
+    31,
+    1640,
+    7920
+  ],
+  "center_layer": 15,
+  "voxel_um": 9.362,
+  "valid_fraction": 0.5067057772850456
+}

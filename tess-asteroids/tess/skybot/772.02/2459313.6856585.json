@@ -1,0 +1,129 @@
+{
+  "epoch_utc_jd": 2459313.6856585084,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459313.68565851&-ra=190.191401&-dec=-21.872782&-rd=0.4&-observer=%40tess&-mime=json&-output=basic&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Num": 176204,
+      "Name": "2001 PZ57",
+      "RA (hms)": "12 40 15.0321",
+      "DEC (dms)": "-21 51 14.920",
+      "Class": "MB>Middle",
+      "VMag (mag)": 19.4,
+      "Err (arcsec)": 0.016,
+      "d (arcsec)": 435.421,
+      "dRA (arcsec/h)": -35.4885,
+      "dDEC (arcsec/h)": 6.7865,
+      "dg (ua)": 1.60284131672,
+      "dh (ua)": 2.57980300414,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2001 PZ57\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2001_PZ57"
+      }
+    },
+    {
+      "Num": 528800,
+      "Name": "2009 BG53",
+      "RA (hms)": "12 41 17.1111",
+      "DEC (dms)": "-21 53 10.500",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.9,
+      "Err (arcsec)": 0.042,
+      "d (arcsec)": 436.64,
+      "dRA (arcsec/h)": -28.9804,
+      "dDEC (arcsec/h)": 7.8138,
+      "dg (ua)": 2.22896420858,
+      "dh (ua)": 3.20328856955,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2009 BG53\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2009_BG53"
+      }
+    },
+    {
+      "Num": 502640,
+      "Name": "2015 CH38",
+      "RA (hms)": "12 40 13.2400",
+      "DEC (dms)": "-21 47 43.282",
+      "Class": "MB>Outer",
+      "VMag (mag)": 19.6,
+      "Err (arcsec)": 0.067,
+      "d (arcsec)": 533.813,
+      "dRA (arcsec/h)": -33.5544,
+      "dDEC (arcsec/h)": 0.6958,
+      "dg (ua)": 1.63314963325,
+      "dh (ua)": 2.61008466337,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2015 CH38\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2015_CH38"
+      }
+    },
+    {
+      "Name": "2015 XC412",
+      "RA (hms)": "12 39 59.5592",
+      "DEC (dms)": "-21 46 58.262",
+      "Class": "MB>Middle",
+      "VMag (mag)": 22,
+      "Err (arcsec)": 0.663,
+      "d (arcsec)": 722.395,
+      "dRA (arcsec/h)": -29.9491,
+      "dDEC (arcsec/h)": 18.725,
+      "dg (ua)": 1.77422063677,
+      "dh (ua)": 2.75035958626,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2015 XC412\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2015_XC412"
+      }
+    },
+    {
+      "Name": "2015 BW196",
+      "RA (hms)": "12 41 22.7615",
+      "DEC (dms)": "-21 37 0.070",
+      "Class": "MB>Outer",
+      "VMag (mag)": 22.8,
+      "Err (arcsec)": 4705.6,
+      "d (arcsec)": 1055.104,
+      "dRA (arcsec/h)": -30.7565,
+      "dDEC (arcsec/h)": 8.2321,
+      "dg (ua)": 2.05435593803,
+      "dh (ua)": 3.03017293028,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2015 BW196\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2015_BW196"
+      }
+    },
+    {
+      "Name": "1999 CZ118",
+      "RA (hms)": "12 39 26.9318",
+      "DEC (dms)": "-22 00 43.529",
+      "Class": "KBO>Detached",
+      "VMag (mag)": 23.8,
+      "Err (arcsec)": 0.393,
+      "d (arcsec)": 1208.235,
+      "dRA (arcsec/h)": -3.0452,
+      "dDEC (arcsec/h)": 0.971,
+      "dg (ua)": 37.52338432884,
+      "dh (ua)": 38.48533859275,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"1999 CZ118\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/1999_CZ118"
+      }
+    },
+    {
+      "Num": 143209,
+      "Name": "2002 XR105",
+      "RA (hms)": "12 41 1.7983",
+      "DEC (dms)": "-21 30 54.205",
+      "Class": "MB>Middle",
+      "VMag (mag)": 19.7,
+      "Err (arcsec)": 0.109,
+      "d (arcsec)": 1306.666,
+      "dRA (arcsec/h)": -30.0321,
+      "dDEC (arcsec/h)": 16.268,
+      "dg (ua)": 1.8722238754,
+      "dh (ua)": 2.84898177124,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2002 XR105\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2002_XR105"
+      }
+    }
+  ]
+}

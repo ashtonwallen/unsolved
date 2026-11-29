@@ -1,0 +1,15 @@
+2010 season coordinate midpoint/ends: (array(35.39225083), array(-49.19939402)) (array(35.37133615), array(-49.17511767)) (array(35.40479696), array(-49.2286456))
+Track span median/max arcmin: 3.4634857462373847 3.942421904032031
+Pixels tested with 2-arcmin axis-wise astrometric allowance: 2723 2760 1817 1858
+Blackbody temperature and Jy-scaled mJy predictions: (42.15138376890191, {90: np.float64(3.8289825469394736), 95: np.float64(4.2539040871310485), 150: np.float64(10.270909894833707), 220: np.float64(21.201080730085707), 353: np.float64(50.39587610262824), 545: np.float64(106.6946450259665), 857: np.float64(215.78649773961283)})
+Catalog sources in tested box: 0
+Catalog neighbor: SPT-SJ022112-4934.6 22.99147337081017 arcmin ['8.7798200', '18.624500', '18.3684', '20.4637', '16.2732', '10.622600', '13.087500', '12.7811', '14.0382', '11.5239', '2.4150900', '10.051200', '9.14929', '13.0604', '6.07624']
+Catalog neighbor: SPT-SJ021808-4920.8 34.65133631698808 arcmin ['6.3086500', '13.937100', '12.1775', '14.3726', '9.98245', '3.0130900', '3.8035500', '4.02434', '4.96509', '3.29264', '0.0000000', '-2.5083200', '2.45641', '4.23339', '1.62019']
+Catalog neighbor: SPT-SJ021805-4920.8 35.1301755032476 arcmin ['3.8840900', '8.5838200', '7.82201', '10.0109', '5.50437', '5.1590700', '6.5150600', '5.31124', '6.72757', '3.83053', '0.0000000', '-3.6067400', '2.86485', '4.53869', '1.96355']
+90 GHz: map peak 5.557 mJy, local pixel rms 2.181; uniform-time profile peak fraction 0.502; largest profile amplitude 7.266 mJy, shifted profile RMS 4.156 mJy
+150 GHz: map peak 2.898 mJy, local pixel rms 1.240; uniform-time profile peak fraction 0.442; largest profile amplitude 4.782 mJy, shifted profile RMS 2.245 mJy
+220 GHz: map peak 10.995 mJy, local pixel rms 4.063; uniform-time profile peak fraction 0.406; largest profile amplitude 14.051 mJy, shifted profile RMS 6.852 mJy
+Joint uniform: max 4.277 mJy (at 150 GHz) at (array(35.32543973), array(-49.12311983)), band fits [7.205 4.684 4.634], nominal 0.532, local RMS 1.976, model 10.271 mJy
+Joint early_weight: max 3.760 mJy (at 150 GHz) at (array(35.3370746), array(-49.14834916)), band fits [4.433 4.043 5.126], nominal 0.655, local RMS 1.822, model 10.271 mJy
+Joint late_weight: max 4.384 mJy (at 150 GHz) at (array(35.31944289), array(-49.11466946)), band fits [6.934 4.774 5.314], nominal 0.054, local RMS 1.860, model 10.271 mJy
+Joint endpoints: max 4.419 mJy (at 150 GHz) at (array(35.49509204), array(-49.18039668)), band fits [1.261 5.387 5.013], nominal 0.234, local RMS 1.867, model 10.271 mJy

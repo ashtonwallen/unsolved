@@ -1,0 +1,164 @@
+{
+  "epoch_utc_jd": 2459936.2082726774,
+  "request": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459936.20827268&-ra=80.947217&-dec=35.417549&-rd=0.4&-observer=%40tess&-mime=json&-output=basic&-filter=0&-objFilter=101&-from=research",
+  "objects": [
+    {
+      "Name": "2010 TR59",
+      "RA (hms)": "05 24 12.6337",
+      "DEC (dms)": "+35 24 13.636",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.4,
+      "Err (arcsec)": 134425,
+      "d (arcsec)": 313.262,
+      "dRA (arcsec/h)": -28.0949,
+      "dDEC (arcsec/h)": -7.0646,
+      "dg (ua)": 2.15005512153,
+      "dh (ua)": 3.11239501716,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 TR59\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_TR59"
+      }
+    },
+    {
+      "Num": 86157,
+      "Name": "1999 RW203",
+      "RA (hms)": "05 23 19.1993",
+      "DEC (dms)": "+35 26 54.652",
+      "Class": "MB>Outer",
+      "VMag (mag)": 19.6,
+      "Err (arcsec)": 0.063,
+      "d (arcsec)": 361.456,
+      "dRA (arcsec/h)": -27.8153,
+      "dDEC (arcsec/h)": -6.5125,
+      "dg (ua)": 2.5146693457,
+      "dh (ua)": 3.47552298772,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"1999 RW203\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/1999_RW203"
+      }
+    },
+    {
+      "Name": "2014 OH271",
+      "RA (hms)": "05 24 32.9545",
+      "DEC (dms)": "+35 16 51.702",
+      "Class": "MB>Inner",
+      "VMag (mag)": 22,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 743.712,
+      "dRA (arcsec/h)": -36.2409,
+      "dDEC (arcsec/h)": -2.5843,
+      "dg (ua)": 1.69225386406,
+      "dh (ua)": 2.65666527486,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2014 OH271\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2014_OH271"
+      }
+    },
+    {
+      "Name": "2010 VZ240",
+      "RA (hms)": "05 24 46.9062",
+      "DEC (dms)": "+35 16 29.586",
+      "Class": "MB>Outer",
+      "VMag (mag)": 21.4,
+      "Err (arcsec)": 0,
+      "d (arcsec)": 891.666,
+      "dRA (arcsec/h)": -28.1228,
+      "dDEC (arcsec/h)": -0.5323,
+      "dg (ua)": 2.41182607492,
+      "dh (ua)": 3.37393530084,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2010 VZ240\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2010_VZ240"
+      }
+    },
+    {
+      "Num": 238226,
+      "Name": "2003 UP161",
+      "RA (hms)": "05 25 2.7239",
+      "DEC (dms)": "+35 18 24.015",
+      "Class": "MB>Middle",
+      "VMag (mag)": 18.8,
+      "Err (arcsec)": 0.078,
+      "d (arcsec)": 1004.926,
+      "dRA (arcsec/h)": -30.9454,
+      "dDEC (arcsec/h)": 1.5812,
+      "dg (ua)": 1.46850100104,
+      "dh (ua)": 2.43405406808,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 UP161\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_UP161"
+      }
+    },
+    {
+      "Num": 120169,
+      "Name": "2003 HD53",
+      "RA (hms)": "05 24 2.2238",
+      "DEC (dms)": "+35 08 29.785",
+      "Class": "MB>Outer",
+      "VMag (mag)": 19.3,
+      "Err (arcsec)": 0.037,
+      "d (arcsec)": 1009.997,
+      "dRA (arcsec/h)": -29.0726,
+      "dDEC (arcsec/h)": 0.8779,
+      "dg (ua)": 2.18596704457,
+      "dh (ua)": 3.14874732095,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2003 HD53\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2003_HD53"
+      }
+    },
+    {
+      "Num": 41123,
+      "Name": "1999 VX90",
+      "RA (hms)": "05 22 18.4086",
+      "DEC (dms)": "+35 27 48.142",
+      "Class": "MB>Middle",
+      "VMag (mag)": 19,
+      "Err (arcsec)": 0.056,
+      "d (arcsec)": 1099.173,
+      "dRA (arcsec/h)": -32.0279,
+      "dDEC (arcsec/h)": 0.3438,
+      "dg (ua)": 1.96655633924,
+      "dh (ua)": 2.92867633456,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"1999 VX90\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/1999_VX90"
+      }
+    },
+    {
+      "Num": 398867,
+      "Name": "2013 CV58",
+      "RA (hms)": "05 25 19.2496",
+      "DEC (dms)": "+35 32 45.095",
+      "Class": "MB>Outer",
+      "VMag (mag)": 20.1,
+      "Err (arcsec)": 0.046,
+      "d (arcsec)": 1214.05,
+      "dRA (arcsec/h)": -28.8863,
+      "dDEC (arcsec/h)": -8.2495,
+      "dg (ua)": 2.05533920143,
+      "dh (ua)": 3.01804941153,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2013 CV58\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2013_CV58"
+      }
+    },
+    {
+      "Name": "2005 YZ19",
+      "RA (hms)": "05 21 57.8472",
+      "DEC (dms)": "+35 18 22.620",
+      "Class": "MB>Middle",
+      "VMag (mag)": 21.4,
+      "Err (arcsec)": 713995,
+      "d (arcsec)": 1397.93,
+      "dRA (arcsec/h)": -33.1816,
+      "dDEC (arcsec/h)": -28.2337,
+      "dg (ua)": 1.47274444007,
+      "dh (ua)": 2.43726659648,
+      "ssodnet": {
+        "quaero": "https://api.ssodnet.imcce.fr/quaero/1/sso/search?q=\"2005 YZ19\" AND type:(Asteroid OR Dwarf Planet)",
+        "ssocard": "https://ssp.imcce.fr/webservices/ssodnet/api/ssocard/2005_YZ19"
+      }
+    }
+  ]
+}

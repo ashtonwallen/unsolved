@@ -1,0 +1,21 @@
+{
+  "no correction": {
+    "mean_abs": NaN,
+    "rms": NaN,
+    "within_half_voxel": NaN
+  },
+  "global correction": {
+    "mean_abs": NaN,
+    "rms": NaN,
+    "within_half_voxel": NaN
+  },
+  "local correction": {
+    "mean_abs": NaN,
+    "rms": NaN,
+    "within_half_voxel": NaN
+  },
+  "global_offset": 0.0,
+  "evaluated_pixels": 0,
+  "source": "~\\Documents\\Codex\\2026-11-18\\x20-hi-ashton-x20-here-is-2\\work\\scroll_control\\native_tile_02\\ct.npy",
+  "pattern": "waves"
+}

@@ -1,0 +1,158 @@
+Kumani Bank and neighboring Caspian mud-volcano sites
+Ashton Allen · November 22, 2026
+
+The 2001 island was already present before the May 30 eruption
+
+Azerbaijan’s ecology ministry gives May 30, 2001 for the documented
+eruption of Kumani Bank, also called Çigil dəniz. Mityagina, Kostianoy
+and Kravchishina (2025) reported a round island on a March 21 Landsat 5
+scene. The intervening Landsat record makes the relationship clearer.
+The March 5 view shows water at the site, and two overlapping Landsat 5
+products of the March 21 acquisition show the island. It remains visible
+at the same location on April 14, 22 and 30, on May 24 six days before
+the documented eruption, and on June 1 two days afterward. The May 24
+and June 1 views have a smaller core than the March image. The June 1
+view also has a pronounced nearby plume.
+
+This brackets the observed emergence between March 5 and March 21,
+70 to 86 days before the date in the government account. The March 21
+observation is in the published study. The contribution here is the
+earlier water-only comparison, the intervening images that place the
+existing island directly before and after the May event, and the
+comparison with the documented date. The March observations establish
+when exposed land first appeared in the usable images. They give no
+direct observation of what triggered that emergence or the precise
+timing of any earlier eruption. The overlapping March products are two
+views of the same satellite pass.
+
+The six-panel Landsat comparison is in kumani-2001-timeline.png.
+Exact scene IDs and short-wave infrared measurements are in
+kumani-2001-core.csv.
+
+Daily Terra MODIS imagery has a possible disturbance on March 20.
+Nearby cloud and the 250 m pixel size prevent using that scene to
+identify a patch of exposed land or narrow the Landsat bracket.
+
+Ministry history:
+https://eco.gov.az/az/tebii-servetlerimiz/palciq-vulkanlari
+Mityagina, Kostianoy and Kravchishina, 2025 (especially Figures 5–8):
+https://doi.org/10.37828/em.2025.85.2
+Accessible copy:
+https://www.researchgate.net/publication/392162900_Transformation_of_an_Underwater_Bank_into_the_Kumani_Island_in_the_Southwestern_Part_of_the_Caspian_Sea
+
+The same authors have a related Cosmic Research article published
+in March 2026. The public abstract and March 17, 2025 acceptance date
+were reviewed. The subscription body was unavailable for comparison.
+https://doi.org/10.1134/S0010952525602087
+
+The 2023 island occupied a different part of the bank
+
+Comparison of calibrated satellite images puts the main exposed
+patches in May and August 1993 and March 2001 near 39.562–39.563 N,
+49.594 E. The 2023 patch is about 550 m away, mostly to the west.
+The old and new land outlines do not overlap at these dates. Landsat
+alignment against neighboring islands places the possible ground
+registration shift well below the offset. This establishes two
+locations where land emerged on the same shallow bank. Locating
+distinct subsurface vents would require other evidence.
+
+Footprint plot: landsat/kumani-displacement.png
+Centroids and sensitivity to optical thresholds: landsat/displacement.json
+
+The late stages of the 2023 island
+
+Sentinel-2 and independent Sentinel-1 orbits recover the known island
+birth between January 30 and February 4, 2023. At 10 m optical spacing,
+the largest central spectral component on February 4 is 963 pixels
+(0.0963 km² in this mask, within the published size range). The
+component is a threshold estimate and varies with shoreline mixing.
+
+The May 2025 paper reports that the island remained visible while the
+authors were preparing the paper. The new Sentinel-2 series shows a
+narrow exposed-looking ridge on June 13 and 25. June 25 yields 12
+connected 10 m pixels in the fixed window. July 15 yields four,
+July 28 none, August 12 and 24 none, and all 42 usable 2026 dates
+through November 20 yield zero. Turbid water and a shallow bank can
+remain visible with no distinct patch of exposed land.
+
+Study coauthor Andrey Kostianoy also said the island was still present
+in an interview published June 26, 2025. That is consistent with the
+June 25 image. The dated optical and radar sequence extends beyond it.
+https://www.zakon.kz/nauka/6482219-novyy-ostrov-v-kaspiyskom-more-nazvana-prichina-ego-poyavleniya.html
+
+Independent 10 m Sentinel-1 views in opposite orbit directions show
+the same southwest remnant through early August. The strong return
+was still present on August 16 and substantially weaker in two
+August 22 views. Radar can detect rough water, breakers or shallow
+material and does not alone demonstrate that the remnant was dry.
+A weak later return near the same location does not give a unique
+date of submergence. Together the two sensors show the transition
+from an exposed-looking ridge in late June to a small radar remnant
+in mid-August.
+
+NASA's published 2023 control:
+https://science.nasa.gov/earth/earth-observatory/satellites-spot-a-ghost-island-153799/
+Optical figure: kumani-after-study.png
+Optical series: kumani-time-series.json
+Radar figure: radar/kumani-radar-remnant-late-2025.png
+Radar series: radar/southwest-lobe-vv.csv
+
+Search for an additional island
+
+Six nearby target windows were screened across 1,104 usable
+site-date combinations. Sentinel-2 data are sampled at 10–30 m, and
+most target series skip some catalogued passes.
+
+  Aran Deniz     165    20 m   2019–2026
+  Balygly        352    10 m   2018–2026
+  Dashli         148    10 m   2019–2026
+  Mugan Deniz    103    30 m   2021–2026
+  Sabail         107    30 m   2021–2026
+  Yanan-Tava     229    10 m   2018–2026
+
+For the optical screen a candidate is a component of at least 20
+pixels away from land that was bright on over half the usable local
+passes. To prioritize review, the repeat test requires comparable
+area and a centroid within 100 m in two different passes up to 55
+days apart. The area cutoff depends on the sampled pixel size. This
+test recovered the documented July 2021 expansion of Dashli (a
+known eruption on an existing island). The only other repeated
+optical signal was in the Sabail search area on September 16 and
+October 1, 2024. The unmasked color imagery shows cloud edges, and
+nearby radar passes show no corresponding fixed return.
+
+A separate 40 m radar screen passed on the February 2023 Kumani
+control and produced no qualifying repeat cluster in 292 Sentinel-1
+scenes at each of Sabail, Balygly and Yanan-Tava. The radar criteria
+require detections on three passes within 60 days. Short-lived,
+small, or persistently obscured events can escape either scan.
+
+A June 21, 1988 optical anomaly near the older Kumani position looked
+plausible in the unmasked infrared bands. True color shows an irregular
+white feature beside clouds and a dark offset patch consistent with
+shadow. The dark patch is roughly 280 m away on a bearing near 290°,
+where the sun's azimuth predicts a shadow bearing of 294.7°. The
+candidate lacks the warm thermal excess seen in the 1993 and 2001
+controls. Clear views before and afterward do not repeat the feature.
+It remains excluded as evidence of land emergence. The full check
+is in landsat/kumani-1988-audit.png and landsat/kumani-1988-thermal.json.
+
+The search did not substantiate an additional island. The repeat
+controls, candidate measurements and rejections are retained for
+future sampling of other banks.
+
+Reproduction
+
+  screen.py — search and cache Sentinel-2 spectral windows; computes
+    connected bright components after dynamically measuring local water.
+  verify_series.py — reproduce the comparisons from downloaded windows.
+  review.py — show true color next to the same-pass spectral detections.
+  offshore-repeats.json — counts and repeated optical candidates.
+  radar/ — Sentinel-1 RTC acquisition and screening scripts, metrics,
+    and selected comparisons independent of the optical screen.
+  landsat/ — Landsat C2 acquisition, archival windows and checks.
+
+Data:
+https://github.com/Element84/earth-search/blob/main/docs/collections/sentinel-2-l2a.md
+https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2
+https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc

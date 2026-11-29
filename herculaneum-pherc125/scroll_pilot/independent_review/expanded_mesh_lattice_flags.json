@@ -1,0 +1,39 @@
+{
+  "window_shape_yx": [
+    224,
+    160
+  ],
+  "stride_yx": [
+    56,
+    40
+  ],
+  "depth_offsets_voxels": [
+    -4,
+    4
+  ],
+  "minimum_minima": 12,
+  "minimum_vertex_lock_fraction": 0.65,
+  "max_vertex_deviation_pixels": 3,
+  "minimum_phase_concentration": 0.7,
+  "checked": [
+    "z10544_w050_r45c211",
+    "z11136_w025_r27c117",
+    "z11744_w045_r29c187",
+    "z12944_w030_r27c121",
+    "z14144_w050_r27c200",
+    "z14736_w025_r27c103",
+    "z14736_w050_r27c198",
+    "z15344_w035_r27c147",
+    "z15344_w050_r27c208",
+    "z15936_w040_r27c170",
+    "z15936_w045_r28c191",
+    "z15936_w050_r29c215",
+    "z6336_w025_r27c102",
+    "z7536_w025_r27c103",
+    "z8144_w050_r30c199",
+    "z8736_w030_r31c126",
+    "z9344_w015_r27c66",
+    "z9936_w025_r27c111"
+  ],
+  "flagged": {}
+}

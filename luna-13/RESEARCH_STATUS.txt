@@ -1,0 +1,27 @@
+LUNA 13 LANDING-SITE SEARCH - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: OPEN. No lander identified. Waiting on better archival terrain plates or imagery.
+
+SUMMARY
+Compared the lander's reconstructed panorama terrain against about 45 square
+km of LRO imagery, then tested shadows under opposite illumination. A
+recurring bright spot could be natural terrain, and synthetic recovery was
+12/300 at the search cutoff. Ashton reported sending an archive inquiry.
+The downloaded LRO frames and tiles were not copied; they can be fetched
+again from LROC QuickMap with the scripts here.
+
+FILES
+SEARCH-README.md                      search design, audit files, reproduction
+recheck\README.md                     follow-up: coverage, the bright spot, OHRC
+results\                              ranked flags, context, shadow scores, montages
+archives\                             IKI reconstruction assets, 1967 NORAD record
+outputs\luna13-search.zip, outputs\luna13-follow-up.zip
+
+SOURCES
+https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html
+https://publish.uwo.ca/~pjstooke/moon-chronicle.htm
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

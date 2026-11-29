@@ -1,0 +1,93 @@
+Kumani Bank and Dashli Landsat checks
+November 22, 2026
+
+Main result
+-----------
+The exposed Kumani Bank island in 2023 occupied a different surface
+footprint from the exposed land in 1993 and 2001. The center of the
+February 14, 2023 footprint lies 553 m west-northwest of the May 18, 1993
+center, 541 m from the August 6, 1993 center, and 570 m from the March 21,
+2001 center. Each center is the mean of the pixel centers in the largest
+connected component of land-like reflectance. The older footprints lie
+about 524–546 m east and 103–165 m south of the 2023 footprint center in
+UTM zone 39N. The shapes do not overlap in the mapped comparison.
+
+The same imagery and measurement procedure place the Sangi-Mugan control
+within 49 m across all four dates. Dashli, whose surface changed in 2021,
+lies within 85 m. When the common NIR/SWIR threshold is stepped across
+0.045/0.065/0.085/0.105 separately for historical and 2023 masks, the
+cross-episode distance remains 538–600 m. The outline chart and measured
+centers are kumani-displacement.png and displacement.json.
+
+The observations describe exposed land. Bathymetry and measurements
+of the active vents would be needed to explain how the different
+surface footprints formed. The 2025 English-language paper documents
+the three episodes and their areas. It does not appear to report the
+measured interepisode footprint offset. The 2026 paper by the same
+authors at Springer has a paywalled full text.
+
+Controls and historical screening
+--------------------------------
+Three exact dates used by NASA's published Kumani group give 0, 88,
+and 10 contiguous land-like pixels within 480 m of the reference
+point, using the fixed screening criteria in screen.py. All three
+scenes have at least 99.7% locally clear pixels. Each 30 m Landsat
+pixel represents approximately 900 square meters. The counts are
+classifier outputs, not field surveys of exposed land.
+
+Dashli shows 118 land-like pixels on June 24, 2021 and 316 on July 26
+after its documented July 4 eruption. Landsat 7 scan-line gaps and
+threshold differences limit area estimates. A separate published
+Sentinel-based analysis also shows expansion.
+
+The screening sample examined 78 Landsat dates spanning March 1986–
+November 1992, of which 62 met both the 80% locally clear criterion
+and a minimum of 100 clean pixels in a surrounding ring. No candidate
+passed the automated screening. A detected land oval in the canonical
+May 1993 scene was flagged as cloud by the quality assessment product,
+so we also checked bright features without filtering out cloud. The
+search is not an exhaustive exclusion of earlier islands because it has
+temporal gaps, and the screening window was centered near the 2023
+reference point.
+
+The June 21, 1988 bright feature near the old island footprint behaved
+like a cloud. Nearby clear frames on June 13, July 31 and August 8 show
+no feature. Its blue-white fragmented visible appearance and shadow
+to the west-northwest, compatible with the 114.7° solar azimuth, differ
+from the warm, compact exposed areas in the confirmed 1993 and 2001
+scenes. The June 21 brightness had slightly lower thermal radiance
+than the surrounding reference ring (-0.111 W m⁻² sr⁻¹ μm⁻¹). The
+old confirmed footprints were +0.554 to +1.108 in the same comparison.
+The high-resolution contact sheet is kumani-1988-audit.png.
+
+Data and commands
+-----------------
+USGS Landsat Collection 2 Level 2, via the public Microsoft Planetary
+Computer STAC API and unsigned collection metadata. The scripts
+request a short-lived public URL token and read remote COG windows.
+Tokens are held in memory.
+
+    python screen.py kumani control
+    python screen.py kumani extension
+    python screen.py dashli control
+    python screen.py dashli archive
+    python check_1993.py
+    python centroids.py
+    python compare_positions.py
+    python audit_1988.py
+
+Sources
+-------
+NASA Earth Observatory, known Kumani dates and image.
+https://science.nasa.gov/earth/earth-observatory/satellites-spot-a-ghost-island-153799/
+
+Mityagina et al., episodes and areas in 1993–1995, 2001–2002, and 2023–2025.
+https://doi.org/10.37828/em.2025.85.2
+March 2026 Cosmic Research paper.
+https://link.springer.com/article/10.1134/S0010952525602087
+
+Ghaderi and Rahbani, Dashli 2021.
+https://doi.org/10.1016/j.oceano.2022.03.006
+
+Microsoft Planetary Computer and USGS Landsat public metadata.
+https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2

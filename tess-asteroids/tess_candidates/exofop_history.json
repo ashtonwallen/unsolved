@@ -1,0 +1,282 @@
+{
+  "5523.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=443616612",
+    "detection_pipeline": "spoc-s01-s46-b02",
+    "sectors_in_vetting_record": "36,45,46",
+    "vetting_notes": "single transit; exterior to K2-43 b and c",
+    "event_parameter_records": [
+      {
+        "epoch": 2459533.35413,
+        "epoch_e": 0.035387743,
+        "per": null,
+        "dep_p": 28182.0217131579,
+        "dur": 13.5723660929053,
+        "pdate": "2022-04-21 12:03:43"
+      },
+      {
+        "epoch": 2459533.349,
+        "epoch_e": 0.021,
+        "per": null,
+        "dep_p": 28310,
+        "dur": 11.201,
+        "pdate": "2022-01-21 09:29:08"
+      }
+    ]
+  },
+  "5563.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=239198720",
+    "detection_pipeline": "spoc-s42-s46-b02",
+    "sectors_in_vetting_record": "45,46,48,72",
+    "vetting_notes": "potential single transit at ~2534 TBJD",
+    "event_parameter_records": [
+      {
+        "epoch": 2459534.266195,
+        "epoch_e": 0.002684655,
+        "per": null,
+        "dep_p": 3186.78472523496,
+        "dur": 6.11211773761672,
+        "pdate": "2024-11-13 10:08:02"
+      }
+    ]
+  },
+  "5564.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=127505658",
+    "detection_pipeline": "qlp-s45-reprocessed",
+    "sectors_in_vetting_record": "19,43,44,45,59",
+    "vetting_notes": "potential multi; single transit at ~1840 TBJD; additional transit at ~2600 TBJD; actual period likely shorter than max period of ~760 days",
+    "event_parameter_records": [
+      {
+        "epoch": 2459936.322499,
+        "epoch_e": 0.0032365,
+        "per": 1095.78669554,
+        "dep_p": 10404.839017060896,
+        "dur": 6.888856344459711,
+        "pdate": "2026-10-27 16:00:02"
+      },
+      {
+        "epoch": 2458840.5352,
+        "epoch_e": 0.0046,
+        "per": null,
+        "dep_p": 11549,
+        "dur": null,
+        "pdate": "2022-04-28 22:03:58"
+      }
+    ]
+  },
+  "3724.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=143642240",
+    "detection_pipeline": "qlp-s19-faintsearch",
+    "sectors_in_vetting_record": 19,
+    "vetting_notes": "single transit; found in faint-star QLP search",
+    "event_parameter_records": [
+      {
+        "epoch": 2458838.121011,
+        "epoch_e": 0.0018673,
+        "per": null,
+        "dep_p": 8780,
+        "dur": 6.092,
+        "pdate": "2025-08-27 12:03:56"
+      }
+    ]
+  },
+  "5719.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=4843495",
+    "detection_pipeline": "spoc-s14-s50-b02",
+    "sectors_in_vetting_record": "21,48",
+    "vetting_notes": "possible single transit at ~2633 TBJD; v-shaped; low SNR",
+    "event_parameter_records": [
+      {
+        "epoch": 2459633.025142,
+        "epoch_e": 0.0065985266,
+        "per": null,
+        "dep_p": 511.737322892104,
+        "dur": 7.62305838186289,
+        "pdate": "2024-02-16 12:02:59"
+      },
+      {
+        "epoch": 2458875.55,
+        "epoch_e": 0.01,
+        "per": null,
+        "dep_p": 433,
+        "dur": 8,
+        "pdate": "2022-03-31 12:53:39"
+      }
+    ]
+  },
+  "772.02": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=286864983",
+    "detection_pipeline": "spoc-s01-s65-b0A-PC",
+    "sectors_in_vetting_record": "10,37,64",
+    "vetting_notes": "alerted as single but now have two events; actual period likely shorter than max period of ~744 days; potential multi",
+    "event_parameter_records": [
+      {
+        "epoch": 2459313.643175,
+        "epoch_e": 0.0016565331,
+        "per": 744.20076033013,
+        "dep_p": 4290.77801255633,
+        "dur": 4.31057963053945,
+        "pdate": "2024-02-19 12:02:55"
+      },
+      {
+        "epoch": 2459313.639518,
+        "epoch_e": 0.001694,
+        "per": 32.356914,
+        "dep_p": null,
+        "dur": 4.567201,
+        "pdate": "2026-05-25 11:28:38"
+      }
+    ]
+  },
+  "4326.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=303586471",
+    "detection_pipeline": "spoc-s01-s69-b0A-PC",
+    "sectors_in_vetting_record": "2,29,69",
+    "vetting_notes": "alerted as a single transit at ~1363 TBJD(which matches epoch of Planet Hunters CTOI) but now have a second transit; maximum period is ~ 1826.08 days; actual period likely shorter; L1 candidate",
+    "event_parameter_records": [
+      {
+        "epoch": 2458363.771288,
+        "epoch_e": 0.0034188677,
+        "per": 1826.07903242,
+        "dep_p": 587.160828805883,
+        "dur": 4.14742261747721,
+        "pdate": "2025-07-22 12:04:25"
+      },
+      {
+        "epoch": 2458363.77,
+        "epoch_e": 0.02,
+        "per": 17.58,
+        "dep_p": 500,
+        "dur": 4.21,
+        "pdate": "2020-01-24 09:50:57"
+      }
+    ]
+  },
+  "1772.02": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=85293053",
+    "detection_pipeline": "spoc-s48-b02",
+    "sectors_in_vetting_record": 48,
+    "vetting_notes": "single transit; exterior to .01",
+    "event_parameter_records": [
+      {
+        "epoch": 2459618.707643,
+        "epoch_e": 0.004261573,
+        "per": null,
+        "dep_p": 2162.84493126748,
+        "dur": 5.34897486317528,
+        "pdate": "2022-03-25 12:02:08"
+      },
+      {
+        "epoch": 2459618.70764,
+        "epoch_e": 0.001,
+        "per": null,
+        "dep_p": 3040,
+        "dur": 5.4,
+        "pdate": "2022-03-24 10:49:58"
+      }
+    ]
+  },
+  "5870.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=305375697",
+    "detection_pipeline": "qlp-s55-faintsearch",
+    "sectors_in_vetting_record": 55,
+    "vetting_notes": "single transit; found in faint-star QLP search",
+    "event_parameter_records": [
+      {
+        "epoch": 2459817.799423,
+        "epoch_e": 0.001966,
+        "per": null,
+        "dep_p": 3736,
+        "dur": 3.516,
+        "pdate": "2024-08-22 10:08:01"
+      }
+    ]
+  },
+  "5893.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=321790238",
+    "detection_pipeline": "qlp-s55-faintsearch",
+    "sectors_in_vetting_record": 55,
+    "vetting_notes": "single transit; found in faint-star QLP search",
+    "event_parameter_records": [
+      {
+        "epoch": 2459817.171119,
+        "epoch_e": 0.0021939,
+        "per": null,
+        "dep_p": 7997,
+        "dur": 5.718,
+        "pdate": "2024-08-22 10:08:01"
+      },
+      {
+        "epoch": 2459802.484424739,
+        "epoch_e": 0.0056628116840329,
+        "per": 7.343882550276667,
+        "dep_p": 3543.264724840703,
+        "dur": 5.738536805581637,
+        "pdate": "2026-08-27 06:21:06"
+      }
+    ]
+  },
+  "2472.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=248650906",
+    "detection_pipeline": "qlp",
+    "sectors_in_vetting_record": "5,32",
+    "vetting_notes": "single transit at about 2199 days",
+    "event_parameter_records": [
+      {
+        "epoch": 2459198.852539,
+        "epoch_e": 0.0101992,
+        "per": null,
+        "dep_p": 390,
+        "dur": 6.71,
+        "pdate": "2021-10-29 12:59:15"
+      }
+    ]
+  },
+  "2456.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=311271011",
+    "detection_pipeline": "spoc",
+    "sectors_in_vetting_record": 32,
+    "vetting_notes": "potential single with transit at about 2179 days",
+    "event_parameter_records": [
+      {
+        "epoch": 2459178.894556,
+        "epoch_e": 0.0025033178,
+        "per": null,
+        "dep_p": 1219.81070944545,
+        "dur": 1.85223071369561,
+        "pdate": "2021-10-29 12:59:15"
+      }
+    ]
+  },
+  "225.01": {
+    "source_url": "https://exofop.ipac.caltech.edu/tess/target.php?id=47525799",
+    "detection_pipeline": "spoc-s01s36-review-singles",
+    "sectors_in_vetting_record": "2,29",
+    "vetting_notes": "single transit (no period); centroid information is hard to interpret; still single as of spoc-s01-s36",
+    "event_parameter_records": [
+      {
+        "epoch": 2458355.118626,
+        "epoch_e": 0.0034238277,
+        "per": null,
+        "dep_p": 4104.58734736124,
+        "dur": 4.81205289402037,
+        "pdate": "2022-10-03 16:02:02"
+      },
+      {
+        "epoch": 2458355.119,
+        "epoch_e": 0.00225,
+        "per": 160,
+        "dep_p": 8580,
+        "dur": 4.9536,
+        "pdate": "2019-05-10 11:01:36"
+      },
+      {
+        "epoch": 2458355.1192,
+        "epoch_e": 0.00235,
+        "per": 170,
+        "dep_p": 8580,
+        "dur": 4.9632,
+        "pdate": "2019-05-31 19:52:21"
+      }
+    ]
+  }
+}

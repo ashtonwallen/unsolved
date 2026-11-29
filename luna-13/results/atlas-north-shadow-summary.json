@@ -1,0 +1,73 @@
+{
+  "paired_shadow_measurements": 1925,
+  "maximum_weaker_shadow_z": 0.9020331485722618,
+  "over_2_z": 0,
+  "over_2_z_and_nnw_over_point68": 0,
+  "alignments": [
+    {
+      "reference": "M1494083888LC",
+      "grazing": "M1424973003LC",
+      "registered": true
+    },
+    {
+      "reference": "M1494083888LC",
+      "grazing": "M1424973003RC",
+      "registered": true
+    },
+    {
+      "reference": "M1494083888LC",
+      "grazing": "M1262888907LC",
+      "registered": true
+    },
+    {
+      "reference": "M1494083888LC",
+      "grazing": "M1352206777RC",
+      "registered": true
+    },
+    {
+      "reference": "M129696681RC",
+      "grazing": "M1424973003LC",
+      "registered": true
+    },
+    {
+      "reference": "M129696681RC",
+      "grazing": "M1424973003RC",
+      "registered": false
+    },
+    {
+      "reference": "M129696681RC",
+      "grazing": "M1262888907LC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299LC",
+      "grazing": "M1424973003LC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299LC",
+      "grazing": "M1424973003RC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299LC",
+      "grazing": "M1262888907LC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299LC",
+      "grazing": "M1352206777RC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299RC",
+      "grazing": "M1424973003RC",
+      "registered": true
+    },
+    {
+      "reference": "M114362299RC",
+      "grazing": "M1352206777RC",
+      "registered": true
+    }
+  ]
+}

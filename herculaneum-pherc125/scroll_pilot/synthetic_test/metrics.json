@@ -1,0 +1,21 @@
+{
+  "no correction": {
+    "mean_abs": 0.9827684760093689,
+    "rms": 1.1390411853790283,
+    "within_half_voxel": 0.2566413139329806
+  },
+  "global correction": {
+    "mean_abs": 0.9827684760093689,
+    "rms": 1.1390411853790283,
+    "within_half_voxel": 0.2566413139329806
+  },
+  "local correction": {
+    "mean_abs": 0.15925899147987366,
+    "rms": 0.20907847583293915,
+    "within_half_voxel": 0.9811301256613757
+  },
+  "global_offset": 0.0,
+  "evaluated_pixels": 145152,
+  "source": "work\\scroll_pilot\\synthetic_profiles.npy",
+  "pattern": "waves"
+}

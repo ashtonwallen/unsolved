@@ -1,0 +1,1 @@
+https://archives.esac.esa.int/hsa/whsa-tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+observation_id%2Cstart_time%2Cend_time%2Cra%2Cdec%2Cinstrument_oid%2Cobserving_mode_oid%2Ctarget_name%2Cpolygon_fov+FROM+hsa.v_active_observation+WHERE+1%3DINTERSECTS%28CIRCLE%28%27ICRS%27%2C35.3%2C-49.25%2C1.5%29%2Cpolygon_fov%29

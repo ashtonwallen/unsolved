@@ -1,0 +1,5434 @@
+{
+  "success": true,
+  "rows": [
+    {
+      "id": "176962",
+      "snippet": "No snippet yet",
+      "item": {
+        "_id": 176962,
+        "_authorityHeading": "Bits & Pieces. Nrs. 51 t/m 59 (NL/FR/US/NL/US, Peter Delpeut, 1990)",
+        "_itemtype": {
+          "_id": 533
+        },
+        "_values": [
+          {
+            "_id": 2379211,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 535
+            },
+            "_value": "Bits & Pieces. Nrs. 51 t/m 59 (NL/FR/US/NL/US, Peter Delpeut, 1990)",
+            "discr": "ca_data_calculatedvalue"
+          },
+          {
+            "_id": 2484483,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 537
+            },
+            "_value": "1",
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 2584731,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 539
+            },
+            "_value": "Nr. 51 Frühstuck des Kätzchen. Frankrijk, Pathé Frères, 1906. [Zeer waarschijnlijk is deze film: Le Déjeuner de Minet (1905, Pathé)].\nNr. 52 Kippendressuur. [circa] 1920. [U.S. variety act Kurtis' Educated Roosters.  \nThe act was filmed for the Universal/L-Ko split-reel release EDUCATED ROOSTERS in 1915/zie Curator's Comment]\nNr. 53 Mickey Mouse vermaakt in saloon groot gezelschap met muziek en dans. The Barnyard Concert [?]. Verenigde Staten, Walt Disney.  \nNr. 54 Vakantiefilmpje Frankrijk, Bretagne, waarschijnlijk noord Bretagne. Onder andere blote mannen die zich wassen in beekje. [circa] 1920.\nNr. 55 Sponsduiken.\nNr. 56 Drie mannen vechten om een vrouw, een vierde gaat er mee heen. Verenigde Staten, [circa] 1920. Komedie met Billy Dooley in zijn 'sailor' personage.\nNr. 57 Reclame: 'Batavier' kinderwagens en fietsen. Reclamefilm DE IDEALE WAGEN VOOR UW BABY van S.P. van Vriesland [FLM39596]\nNr. 58 Dansende meisjes (vrije dans), buiten op een schoolplein; uit RITMISCHE DANSEN van A.M. van der Wel [FLM57323]\nNr. 59 Drie impressies in kindertehuis. Bloot jongetje in bad. Nederland, 1930 [?].",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 65634048,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 551
+            },
+            "_value": "compilatie: 1990\noriginele films: 1906 - 1930",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 2702043,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 555
+            },
+            "_value": "Filmkopie.\nFondation Jérôme Seydoux-Pathé (Online filmografie voor B&P51).\nInformant: Robert Kiss (identificatie B&P52)",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 2912330,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 581
+            },
+            "_value": "FLM7669",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 3222777,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 591
+            },
+            "_value": "Compilatie van (fragmenten van) zwijgende films uit o.a. Duitsland landen uit de periode 1910-1925.\nNr. 51 Frühstuck des Kätzchen. Frankrijk, Pathé Cinéma, 1906.\n\nNr. 52 Kippendressuur. Nederland [?], [circa] 1920.\n\nNr. 53 Mickey Mouse vermaakt in saloon groot gezelschap met muziek en dans. The Barnyard Concert [?]. Verenigde Staten, Walt Disney.  \n\nNr. 54 Vakantiefilmpje Frankrijk. Onder andere blote mannen die zich wassen in beekje. [circa] 1920.\n\nNr. 55 Sponsduiken.\n\nNr. 56 Drie mannen vechten om een vrouw, een vierde gaat er mee heen. Verenigde Staten, [circa] 1920. Komedie met Billy Dooley in zijn 'sailor' personage.\n\nNr. 57 Reclame: 'Batavier' kinderwagens en fietsen.\n\nNr. 58 Dansende meisjes (vrije dans), buiten op een\nschoolplein. Nederland [?], [circa] 1920.\n\nNr. 59 Drie impressies in kindertehuis. Bloot jongetje in bad. Nederland, 1930 [?].",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 65634047,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 607
+            },
+            "_value": "compilatie: Nederland (Filmmuseum)",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 3458306,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 611
+            },
+            "_value": "Compilatie van (fragmenten van) films uit Frankrijk, Nederland en Verenigde Staten uit de periode 1920-1930.",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 3674976,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 635
+            },
+            "_value": "1990",
+            "discr": "ca_data_calculatedvalue"
+          },
+          {
+            "_id": 3778985,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 637
+            },
+            "_value": "5",
+            "discr": "ca_data_calculatedvalue"
+          },
+          {
+            "_id": 22894700,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 22894327,
+              "discr": "ca_data_stringvalue",
+              "_sortorder": 0,
+              "_value": "fictie/non-fictie",
+              "_item": {
+                "_id": 1569821
+              }
+            },
+            "_link": {
+              "_id": 1935
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 23010306,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 22502792,
+              "discr": "ca_data_stringvalue",
+              "_sortorder": 0,
+              "_value": "stil",
+              "_item": {
+                "_id": 1569605
+              }
+            },
+            "_link": {
+              "_id": 1954
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 23116440,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 22455102,
+              "discr": "ca_data_stringvalue",
+              "_sortorder": 0,
+              "_value": "35mm",
+              "_item": {
+                "_id": 1569262
+              }
+            },
+            "_link": {
+              "_id": 1955
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 19302828,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 6173621,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "FOT356502 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+              "_item": {
+                "_id": 899132
+              }
+            },
+            "_reverseValue": {
+              "_id": 19195988
+            },
+            "_link": {
+              "_id": 2878
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 19527487,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": null,
+            "_to": {
+              "_id": 6250095,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "FOT99805 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+              "_item": {
+                "_id": 646659
+              }
+            },
+            "_reverseValue": {
+              "_id": 18974113
+            },
+            "_link": {
+              "_id": 2878
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 19655058,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 2,
+            "_remark": null,
+            "_to": {
+              "_id": 6173620,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "FOT356500 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+              "_item": {
+                "_id": 899130
+              }
+            },
+            "_reverseValue": {
+              "_id": 19195986
+            },
+            "_link": {
+              "_id": 2878
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 52329559,
+            "_isPreferred": false,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 5,
+            "_remark": null,
+            "_to": {
+              "_id": 51896630,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "KOP1193139: Bits & pieces 51 t/m 59  [beschikbaar, beperkt bruikbaar (zie restrictie), playable rendition, .mxf, 4:2:2@main&nbsp;IMX 50, 25]",
+              "_item": {
+                "_id": 1881003
+              }
+            },
+            "_reverseValue": {
+              "_id": 52178432
+            },
+            "_link": {
+              "_id": 2879
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 52347108,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 52329559
+            },
+            "_reverseValue": {
+              "_id": 52227036
+            },
+            "_link": {
+              "_id": 2881
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 30373129,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 793546,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "filmhistorische reflectie, Verwijzing B&P Nr. 52",
+              "_item": {
+                "_id": 57173
+              }
+            },
+            "_reverseValue": {
+              "_id": 30368505
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 69923681,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_to": {
+              "_id": 69923673,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "filmhistorische reflectie, Identificatie B&P52",
+              "_item": {
+                "_id": 2606604
+              }
+            },
+            "_reverseValue": {
+              "_id": 69923682
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 66072103,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 2,
+            "_remark": "",
+            "_to": {
+              "_id": 66072092,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "filmhistorische reflectie, Verwijzing B&P Nr. 57",
+              "_item": {
+                "_id": 2332074
+              }
+            },
+            "_reverseValue": {
+              "_id": 66072107
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 66063384,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 3,
+            "_remark": "",
+            "_to": {
+              "_id": 66063373,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "filmhistorische reflectie, Verwijzing B&P Nr. 58",
+              "_item": {
+                "_id": 2331732
+              }
+            },
+            "_reverseValue": {
+              "_id": 66063388
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 54499477,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 4,
+            "_remark": "",
+            "_to": {
+              "_id": 54340466,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "deelcollectie, Bits & Pieces",
+              "_item": {
+                "_id": 1975755
+              }
+            },
+            "_reverseValue": {
+              "_id": 54499478
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 30376664,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 5,
+            "_remark": null,
+            "_to": {
+              "_id": 791635,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "filmhistorische reflectie, Verwijzing B&P Nr. 51",
+              "_item": {
+                "_id": 55262
+              }
+            },
+            "_reverseValue": {
+              "_id": 30373719
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 49550623,
+            "_isPreferred": false,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 6,
+            "_remark": "",
+            "_to": {
+              "_id": 49550599,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "programmeringsreflectie, Gebruikte collectie items",
+              "_item": {
+                "_id": 1749191
+              }
+            },
+            "_reverseValue": {
+              "_id": 49550613
+            },
+            "_link": {
+              "_id": 2990
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 54499476,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 54499477
+            },
+            "_reverseValue": {
+              "_id": 54499479
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 30384153,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 30373129
+            },
+            "_reverseValue": {
+              "_id": 30379529
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 66072102,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 66072103
+            },
+            "_reverseValue": {
+              "_id": 66072108
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 69923680,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 69923681
+            },
+            "_reverseValue": {
+              "_id": 69923683
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 66063383,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 66063384
+            },
+            "_reverseValue": {
+              "_id": 66063389
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 49550628,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 49550623
+            },
+            "_reverseValue": {
+              "_id": 49550612
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 30387688,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 30376664
+            },
+            "_reverseValue": {
+              "_id": 30384743
+            },
+            "_link": {
+              "_id": 2992
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 69923679,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 69923681
+            },
+            "_reverseValue": {
+              "_id": 69923684
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 30395177,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 30373129
+            },
+            "_reverseValue": {
+              "_id": 30390553
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 66072101,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 66072103
+            },
+            "_reverseValue": {
+              "_id": 66072109
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 66063382,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 66063384
+            },
+            "_reverseValue": {
+              "_id": 66063390
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 54499475,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 54499477
+            },
+            "_reverseValue": {
+              "_id": 54499480
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 30398712,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 30376664
+            },
+            "_reverseValue": {
+              "_id": 30395767
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 49550627,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 49550623
+            },
+            "_reverseValue": {
+              "_id": 49550611
+            },
+            "_link": {
+              "_id": 2994
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 31272233,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 3968418,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Pathé Frères (Frankrijk)",
+              "_item": {
+                "_id": 296585
+              }
+            },
+            "_reverseValue": {
+              "_id": 62860688
+            },
+            "_link": {
+              "_id": 2998
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 31294763,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_to": {
+              "_id": 3971100,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Walt Disney (Verenigde Staten)",
+              "_item": {
+                "_id": 299267
+              }
+            },
+            "_reverseValue": {
+              "_id": 31328617
+            },
+            "_link": {
+              "_id": 2998
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 31298433,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 2,
+            "_remark": "",
+            "_to": {
+              "_id": 3971456,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Filmmuseum (Amsterdam)",
+              "_item": {
+                "_id": 299623
+              }
+            },
+            "_reverseValue": {
+              "_id": 31328618
+            },
+            "_link": {
+              "_id": 2998
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 32035733,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31294763
+            },
+            "_reverseValue": {
+              "_id": 32069587
+            },
+            "_link": {
+              "_id": 3000
+            },
+            "_value": "2828923",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 32039403,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31298433
+            },
+            "_reverseValue": {
+              "_id": 32069588
+            },
+            "_link": {
+              "_id": 3000
+            },
+            "_value": "2417243",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 32013203,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31272233
+            },
+            "_reverseValue": {
+              "_id": 62860689
+            },
+            "_link": {
+              "_id": 3000
+            },
+            "_value": "30680",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 31766213,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31272233
+            },
+            "_reverseValue": {
+              "_id": 62860691
+            },
+            "_link": {
+              "_id": 3006
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 31792413,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31298433
+            },
+            "_reverseValue": {
+              "_id": 31822598
+            },
+            "_link": {
+              "_id": 3006
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 31788743,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31294763
+            },
+            "_reverseValue": {
+              "_id": 31822597
+            },
+            "_link": {
+              "_id": 3006
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 32286393,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31298433
+            },
+            "_reverseValue": {
+              "_id": 32316578
+            },
+            "_link": {
+              "_id": 3008
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 32282723,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31294763
+            },
+            "_reverseValue": {
+              "_id": 32316577
+            },
+            "_link": {
+              "_id": 3008
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 32260193,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31272233
+            },
+            "_reverseValue": {
+              "_id": 62860692
+            },
+            "_link": {
+              "_id": 3008
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 34760064,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 10661577,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "compilatie",
+              "_item": {
+                "_id": 974802
+              }
+            },
+            "_link": {
+              "_id": 3262
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 34973235,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34760064
+            },
+            "_link": {
+              "_id": 3264
+            },
+            "_value": "481726",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 34830665,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34760064
+            },
+            "_link": {
+              "_id": 3266
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 34901950,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34760064
+            },
+            "_link": {
+              "_id": 3268
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35044520,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34760064
+            },
+            "_link": {
+              "_id": 3270
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35202753,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 10664935,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Nederland",
+              "_item": {
+                "_id": 977468
+              }
+            },
+            "_link": {
+              "_id": 3271
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 35202754,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_to": {
+              "_id": 10663571,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Frankrijk",
+              "_item": {
+                "_id": 976104
+              }
+            },
+            "_link": {
+              "_id": 3271
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 35202755,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 2,
+            "_remark": "",
+            "_to": {
+              "_id": 10666364,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Verenigde Staten",
+              "_item": {
+                "_id": 978897
+              }
+            },
+            "_link": {
+              "_id": 3271
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 35202756,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 3,
+            "_remark": "",
+            "_to": {
+              "_id": 10664935,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Nederland",
+              "_item": {
+                "_id": 977468
+              }
+            },
+            "_link": {
+              "_id": 3271
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 35202757,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 4,
+            "_remark": "",
+            "_to": {
+              "_id": 10666364,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Verenigde Staten",
+              "_item": {
+                "_id": 978897
+              }
+            },
+            "_link": {
+              "_id": 3271
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 35464792,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202754
+            },
+            "_link": {
+              "_id": 3273
+            },
+            "_value": "481717",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 35464791,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202753
+            },
+            "_link": {
+              "_id": 3273
+            },
+            "_value": "2417278",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 35464793,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202755
+            },
+            "_link": {
+              "_id": 3273
+            },
+            "_value": "481718",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 35464794,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202756
+            },
+            "_link": {
+              "_id": 3273
+            },
+            "_value": "481719",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 35464795,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202757
+            },
+            "_link": {
+              "_id": 3273
+            },
+            "_value": "2828922",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 35349443,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202756
+            },
+            "_link": {
+              "_id": 3279
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35349440,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202753
+            },
+            "_link": {
+              "_id": 3279
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35349444,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202757
+            },
+            "_link": {
+              "_id": 3279
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35349442,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202755
+            },
+            "_link": {
+              "_id": 3279
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35349441,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202754
+            },
+            "_link": {
+              "_id": 3279
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35580142,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202753
+            },
+            "_link": {
+              "_id": 3281
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35580143,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202754
+            },
+            "_link": {
+              "_id": 3281
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35580144,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202755
+            },
+            "_link": {
+              "_id": 3281
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35580145,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202756
+            },
+            "_link": {
+              "_id": 3281
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 35580146,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 35202757
+            },
+            "_link": {
+              "_id": 3281
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 36764407,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 10663571,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Frankrijk",
+              "_item": {
+                "_id": 976104
+              }
+            },
+            "_link": {
+              "_id": 3492
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 82025700,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_to": {
+              "_id": 10662925,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Bretagne [regio] (Frankrijk)",
+              "_item": {
+                "_id": 975458
+              }
+            },
+            "_link": {
+              "_id": 3492
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 82025699,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 82025700
+            },
+            "_link": {
+              "_id": 3494
+            },
+            "_value": "3542603",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 36886469,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36764407
+            },
+            "_link": {
+              "_id": 3494
+            },
+            "_value": "2828928",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 36833420,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36764407
+            },
+            "_link": {
+              "_id": 3498
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 82025697,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 82025700
+            },
+            "_link": {
+              "_id": 3498
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 36939518,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36764407
+            },
+            "_link": {
+              "_id": 3500
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 82025698,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 82025700
+            },
+            "_link": {
+              "_id": 3500
+            },
+            "_value": "",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37067357,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 14895609,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "kippen",
+              "_item": {
+                "_id": 1154868
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067358,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_to": {
+              "_id": 14895577,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "katten",
+              "_item": {
+                "_id": 1154836
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067359,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 2,
+            "_remark": "",
+            "_to": {
+              "_id": 14894526,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "vakantie",
+              "_item": {
+                "_id": 1153785
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067360,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 3,
+            "_remark": "",
+            "_to": {
+              "_id": 14894579,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "visserij",
+              "_item": {
+                "_id": 1153838
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067361,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 4,
+            "_remark": "",
+            "_to": {
+              "_id": 14894917,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "kinderwagens",
+              "_item": {
+                "_id": 1154176
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067362,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 5,
+            "_remark": "",
+            "_to": {
+              "_id": 14893645,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "fietsen",
+              "_item": {
+                "_id": 1152904
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067363,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 6,
+            "_remark": "",
+            "_to": {
+              "_id": 14893549,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "dans",
+              "_item": {
+                "_id": 1152808
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067364,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 7,
+            "_remark": "",
+            "_to": {
+              "_id": 14895414,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "meisjes",
+              "_item": {
+                "_id": 1154673
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067365,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 8,
+            "_remark": "",
+            "_to": {
+              "_id": 14893896,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "kindertehuizen",
+              "_item": {
+                "_id": 1153155
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37067366,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 9,
+            "_remark": "",
+            "_to": {
+              "_id": 14893589,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "dressuur",
+              "_item": {
+                "_id": 1152848
+              }
+            },
+            "_link": {
+              "_id": 3501
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 37375718,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067366
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828938",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375709,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067357
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828929",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375710,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067358
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828930",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375711,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067359
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828931",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375712,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067360
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828932",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375713,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067361
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828933",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375714,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067362
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828934",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375715,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067363
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828935",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375716,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067364
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828936",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37375717,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067365
+            },
+            "_link": {
+              "_id": 3503
+            },
+            "_value": "2828937",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 37272926,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067358
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272934,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067366
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272925,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067357
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272933,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067365
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272932,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067364
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272931,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067363
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272930,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067362
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272929,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067361
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272928,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067360
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37272927,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067359
+            },
+            "_link": {
+              "_id": 3507
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478497,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067361
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478493,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067357
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478498,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067362
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478499,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067363
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478500,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067364
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478501,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067365
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478502,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067366
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478496,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067360
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478495,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067359
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 37478494,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 37067358
+            },
+            "_link": {
+              "_id": 3509
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 39719808,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 14967391,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Peter Delpeut",
+              "_item": {
+                "_id": 1178595
+              }
+            },
+            "_reverseValue": {
+              "_id": 39720271
+            },
+            "_link": {
+              "_id": 4860
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 39722514,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39719808
+            },
+            "_reverseValue": {
+              "_id": 39722977
+            },
+            "_link": {
+              "_id": 4862
+            },
+            "_value": "30679",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 39720710,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39719808
+            },
+            "_reverseValue": {
+              "_id": 39721173
+            },
+            "_link": {
+              "_id": 4864
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 39721612,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39719808
+            },
+            "_reverseValue": {
+              "_id": 39722075
+            },
+            "_link": {
+              "_id": 4868
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 39856460,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 15001924,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Mickey Mouse [fictief]",
+              "_item": {
+                "_id": 1213727
+              }
+            },
+            "_reverseValue": {
+              "_id": 39855886
+            },
+            "_link": {
+              "_id": 4963
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 39858972,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39856460
+            },
+            "_reverseValue": {
+              "_id": 39858398
+            },
+            "_link": {
+              "_id": 4965
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 39861484,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39856460
+            },
+            "_reverseValue": {
+              "_id": 39860910
+            },
+            "_link": {
+              "_id": 4967
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 39945802,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_to": {
+              "_id": 14967255,
+              "discr": "ca_data_calculatedvalue",
+              "_sortorder": 0,
+              "_value": "Billy Dooley",
+              "_item": {
+                "_id": 1179994
+              }
+            },
+            "_reverseValue": {
+              "_id": 40139179
+            },
+            "_link": {
+              "_id": 5035
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 41241490,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 41434867
+            },
+            "_link": {
+              "_id": 5037
+            },
+            "_value": "2856103",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 40377698,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 40571075
+            },
+            "_link": {
+              "_id": 5039
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 40809594,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 41002971
+            },
+            "_link": {
+              "_id": 5041
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 42105282,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 42298659
+            },
+            "_link": {
+              "_id": 5043
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 42537178,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 42730555
+            },
+            "_link": {
+              "_id": 5045
+            },
+            "_value": null,
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 41673386,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 41866763
+            },
+            "_link": {
+              "_id": 5047
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 42969074,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 43162451
+            },
+            "_link": {
+              "_id": 5049
+            },
+            "_value": null,
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 43400970,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39945802
+            },
+            "_reverseValue": {
+              "_id": 43594347
+            },
+            "_link": {
+              "_id": 5051
+            },
+            "_value": null,
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 45929108,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 39856460
+            },
+            "_reverseValue": {
+              "_id": 45929567
+            },
+            "_link": {
+              "_id": 31201
+            },
+            "_value": null,
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 47016733,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 33760
+            },
+            "_value": "Digitale versie aanwezig, te bekijken in de EYE Study",
+            "discr": "ca_data_calculatedvalue"
+          },
+          {
+            "_id": 33991874,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 52294
+            },
+            "_value": "Bits & Pieces. Nrs. 51 t/m 59",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 34076044,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 33991874
+            },
+            "_link": {
+              "_id": 52296
+            },
+            "_value": "1",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 5388144,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 33991874
+            },
+            "_link": {
+              "_id": 52298
+            },
+            "_value": "Bits & Pieces. Nrs. 51 t/m 59",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 64077200,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 33991874
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_link": {
+              "_id": 52299
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 34092050,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 52339
+            },
+            "_value": "Bits & Pieces (serietitel)",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 34149060,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34092050
+            },
+            "_link": {
+              "_id": 52341
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 64014076,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34092050
+            },
+            "_link": {
+              "_id": 52343
+            },
+            "_value": "Bits & Pieces (serietitel)",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 64025819,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 34092050
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_link": {
+              "_id": 52344
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 36047043,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": "",
+            "_link": {
+              "_id": 52442
+            },
+            "_value": "1990",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 36047048,
+            "_isPreferred": false,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 1,
+            "_remark": "",
+            "_link": {
+              "_id": 52442
+            },
+            "_value": "1906 - 1930",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 36544358,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047048
+            },
+            "_link": {
+              "_id": 52444
+            },
+            "_value": "0",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 36544353,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047043
+            },
+            "_link": {
+              "_id": 52444
+            },
+            "_value": "1",
+            "discr": "ca_data_booleanvalue"
+          },
+          {
+            "_id": 36146505,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047043
+            },
+            "_link": {
+              "_id": 52446
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 36146510,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047048
+            },
+            "_link": {
+              "_id": 52446
+            },
+            "_value": null,
+            "discr": "ca_data_integervalue"
+          },
+          {
+            "_id": 64267854,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047043
+            },
+            "_link": {
+              "_id": 52448
+            },
+            "_value": "1990",
+            "discr": "ca_data_datetimevalue"
+          },
+          {
+            "_id": 64386790,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047048
+            },
+            "_link": {
+              "_id": 52448
+            },
+            "_value": "1906 - 1930",
+            "discr": "ca_data_datetimevalue"
+          },
+          {
+            "_id": 32700129,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_link": {
+              "_id": 52630
+            },
+            "_value": "1906 - 1930",
+            "discr": "ca_data_stringvalue"
+          },
+          {
+            "_id": 64385041,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 32700129
+            },
+            "_link": {
+              "_id": 52634
+            },
+            "_value": "1906 - 1930",
+            "discr": "ca_data_datetimevalue"
+          },
+          {
+            "_id": 70962530,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047043
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_link": {
+              "_id": 54740
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 70962387,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 36047048
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_link": {
+              "_id": 54740
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 75547245,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31298433
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_reverseValue": {
+              "_id": 75547246
+            },
+            "_link": {
+              "_id": 54976
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 75608417,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31294763
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_reverseValue": {
+              "_id": 75608418
+            },
+            "_link": {
+              "_id": 54976
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 75608419,
+            "_isPreferred": true,
+            "_isSelectableForLink": false,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_from": {
+              "_id": 31272233
+            },
+            "_to": {
+              "_id": null,
+              "discr": null,
+              "_sortorder": null,
+              "_value": null,
+              "_item": {
+                "_id": null
+              }
+            },
+            "_reverseValue": {
+              "_id": 75608420
+            },
+            "_link": {
+              "_id": 54976
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          },
+          {
+            "_id": 79309377,
+            "_isPreferred": true,
+            "_isSelectableForLink": true,
+            "_language": null,
+            "_sortorder": 0,
+            "_remark": null,
+            "_to": {
+              "_id": 27193333,
+              "discr": "ca_data_stringvalue",
+              "_sortorder": 0,
+              "_value": "zwart-wit",
+              "_item": {
+                "_id": 1570066
+              }
+            },
+            "_link": {
+              "_id": 55661
+            },
+            "_value": null,
+            "discr": "ca_data_itemlinkvalue"
+          }
+        ]
+      },
+      "document": {
+        "itemId": 176962,
+        "itemtypeId": 533,
+        "fields": {
+          "50198v52329559p50200v51896630p": {
+            "valueId": 51896630,
+            "value": "KOP1193139: Bits & pieces 51 t/m 59  [beschikbaar, beperkt bruikbaar (zie restrictie), playable rendition, .mxf, 4:2:2@main&nbsp;IMX 50, 25]",
+            "pathId": "2879.43777",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50200,
+            "key": "50198v52329559p50200v51896630p",
+            "isLeaf": true
+          },
+          "50198v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v19853420p",
+            "isLeaf": false
+          },
+          "50198v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v19905216p",
+            "isLeaf": false
+          },
+          "50198v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v19880752p",
+            "isLeaf": false
+          },
+          "50198v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v19821524p",
+            "isLeaf": false
+          },
+          "50198v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v52329559p",
+            "isLeaf": false
+          },
+          "33761v47016733p": {
+            "valueId": 47016733,
+            "value": "<a target=\"_blank\" href=\"https://eye-d.ka.filmmuseum.nl/Home/Select/kopieId/KOP1193139\">https://eye-d.ka.filmmuseum.nl/Home/Select/kopieId/KOP1193139</a>&nbsp;&nbsp;&nbsp;<a href=\"\" onclick=\"var centerPanel = Ext.getCmp('centerPanel');openAction('viewItem', { action: 'view' ,renderTo: centerPanel,itemid:1881003});return false;\">Open kopie-item</a>",
+            "pathId": "33760",
+            "fieldType": "text",
+            "originValueId": 47016733,
+            "boost": "150",
+            "startPathId": 33761,
+            "databasePathId": 33761,
+            "key": "33761v47016733p",
+            "isLeaf": true
+          },
+          "33601v19979002p33604v14428360p": {
+            "valueId": 14428360,
+            "value": 0,
+            "pathId": "2879.964",
+            "fieldType": "duration",
+            "originValueId": 19979002,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33604,
+            "key": "33601v19979002p33604v14428360p",
+            "isLeaf": true
+          },
+          "33601v19853420p33604v14409321p": {
+            "valueId": 14409321,
+            "value": 492000,
+            "pathId": "2879.964",
+            "fieldType": "duration",
+            "originValueId": 19853420,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33604,
+            "key": "33601v19853420p33604v14409321p",
+            "isLeaf": true
+          },
+          "33601v19905216p33604v14509727p": {
+            "valueId": 14509727,
+            "value": 0,
+            "pathId": "2879.964",
+            "fieldType": "duration",
+            "originValueId": 19905216,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33604,
+            "key": "33601v19905216p33604v14509727p",
+            "isLeaf": true
+          },
+          "33601v19880752p33604v14501725p": {
+            "valueId": 14501725,
+            "value": 0,
+            "pathId": "2879.964",
+            "fieldType": "duration",
+            "originValueId": 19880752,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33604,
+            "key": "33601v19880752p33604v14501725p",
+            "isLeaf": true
+          },
+          "33601v19821524p33604v14416305p": {
+            "valueId": 14416305,
+            "value": 726000,
+            "pathId": "2879.964",
+            "fieldType": "duration",
+            "originValueId": 19821524,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33604,
+            "key": "33601v19821524p33604v14416305p",
+            "isLeaf": true
+          },
+          "33601v19979002p33603v53692993p": {
+            "valueId": 53692993,
+            "value": 0,
+            "pathId": "2879.910",
+            "fieldType": "duration",
+            "originValueId": 19979002,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33603,
+            "key": "33601v19979002p33603v53692993p",
+            "isLeaf": true
+          },
+          "33601v19853420p33603v50902263p": {
+            "valueId": 50902263,
+            "value": 0,
+            "pathId": "2879.910",
+            "fieldType": "duration",
+            "originValueId": 19853420,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33603,
+            "key": "33601v19853420p33603v50902263p",
+            "isLeaf": true
+          },
+          "33601v19905216p33603v12162048p": {
+            "valueId": 12162048,
+            "value": 1020000,
+            "pathId": "2879.910",
+            "fieldType": "duration",
+            "originValueId": 19905216,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33603,
+            "key": "33601v19905216p33603v12162048p",
+            "isLeaf": true
+          },
+          "33601v19880752p33603v12154530p": {
+            "valueId": 12154530,
+            "value": 1020000,
+            "pathId": "2879.910",
+            "fieldType": "duration",
+            "originValueId": 19880752,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33603,
+            "key": "33601v19880752p33603v12154530p",
+            "isLeaf": true
+          },
+          "33601v19821524p33603v50911359p": {
+            "valueId": 50911359,
+            "value": 0,
+            "pathId": "2879.910",
+            "fieldType": "duration",
+            "originValueId": 19821524,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33603,
+            "key": "33601v19821524p33603v50911359p",
+            "isLeaf": true
+          },
+          "33601v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v19979002p",
+            "isLeaf": false
+          },
+          "33601v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v19853420p",
+            "isLeaf": false
+          },
+          "33601v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v19905216p",
+            "isLeaf": false
+          },
+          "33601v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v19880752p",
+            "isLeaf": false
+          },
+          "33601v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v19821524p",
+            "isLeaf": false
+          },
+          "33601v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "200",
+            "startPathId": 33601,
+            "databasePathId": 33601,
+            "key": "33601v52329559p",
+            "isLeaf": false
+          },
+          "33352v35202754p33551v45934541p": {
+            "valueId": 45934541,
+            "value": "Frankrijk ; Europa ; ",
+            "pathId": "3271.33486",
+            "fieldType": "text",
+            "originValueId": 35202754,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33551,
+            "key": "33352v35202754p33551v45934541p",
+            "isLeaf": true
+          },
+          "33352v35202755p33551v45931659p": {
+            "valueId": 45931659,
+            "value": "Verenigde Staten ; Noord en Midden Amerika ; ",
+            "pathId": "3271.33486",
+            "fieldType": "text",
+            "originValueId": 35202755,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33551,
+            "key": "33352v35202755p33551v45931659p",
+            "isLeaf": true
+          },
+          "33352v35202756p33551v45933254p": {
+            "valueId": 45933254,
+            "value": "Nederland ; Europa ; ",
+            "pathId": "3271.33486",
+            "fieldType": "text",
+            "originValueId": 35202756,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33551,
+            "key": "33352v35202756p33551v45933254p",
+            "isLeaf": true
+          },
+          "33352v35202757p33551v45931659p": {
+            "valueId": 45931659,
+            "value": "Verenigde Staten ; Noord en Midden Amerika ; ",
+            "pathId": "3271.33486",
+            "fieldType": "text",
+            "originValueId": 35202757,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33551,
+            "key": "33352v35202757p33551v45931659p",
+            "isLeaf": true
+          },
+          "33352v35202753p33551v45933254p": {
+            "valueId": 45933254,
+            "value": "Nederland ; Europa ; ",
+            "pathId": "3271.33486",
+            "fieldType": "text",
+            "originValueId": 35202753,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33551,
+            "key": "33352v35202753p33551v45933254p",
+            "isLeaf": true
+          },
+          "33352v35202754p33354v10663571p": {
+            "valueId": 10663571,
+            "value": "Frankrijk",
+            "pathId": "3271.855",
+            "fieldType": "text",
+            "originValueId": 35202754,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33354,
+            "key": "33352v35202754p33354v10663571p",
+            "isLeaf": true
+          },
+          "33352v35202755p33354v10666364p": {
+            "valueId": 10666364,
+            "value": "Verenigde Staten",
+            "pathId": "3271.855",
+            "fieldType": "text",
+            "originValueId": 35202755,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33354,
+            "key": "33352v35202755p33354v10666364p",
+            "isLeaf": true
+          },
+          "33352v35202756p33354v10664935p": {
+            "valueId": 10664935,
+            "value": "Nederland",
+            "pathId": "3271.855",
+            "fieldType": "text",
+            "originValueId": 35202756,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33354,
+            "key": "33352v35202756p33354v10664935p",
+            "isLeaf": true
+          },
+          "33352v35202757p33354v10666364p": {
+            "valueId": 10666364,
+            "value": "Verenigde Staten",
+            "pathId": "3271.855",
+            "fieldType": "text",
+            "originValueId": 35202757,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33354,
+            "key": "33352v35202757p33354v10666364p",
+            "isLeaf": true
+          },
+          "33352v35202753p33354v10664935p": {
+            "valueId": 10664935,
+            "value": "Nederland",
+            "pathId": "3271.855",
+            "fieldType": "text",
+            "originValueId": 35202753,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33354,
+            "key": "33352v35202753p33354v10664935p",
+            "isLeaf": true
+          },
+          "33352v35202754p": {
+            "valueId": 35202754,
+            "value": null,
+            "pathId": "3271",
+            "fieldType": "text",
+            "originValueId": 35202754,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33352,
+            "key": "33352v35202754p",
+            "isLeaf": false
+          },
+          "33352v35202755p": {
+            "valueId": 35202755,
+            "value": null,
+            "pathId": "3271",
+            "fieldType": "text",
+            "originValueId": 35202755,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33352,
+            "key": "33352v35202755p",
+            "isLeaf": false
+          },
+          "33352v35202756p": {
+            "valueId": 35202756,
+            "value": null,
+            "pathId": "3271",
+            "fieldType": "text",
+            "originValueId": 35202756,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33352,
+            "key": "33352v35202756p",
+            "isLeaf": false
+          },
+          "33352v35202757p": {
+            "valueId": 35202757,
+            "value": null,
+            "pathId": "3271",
+            "fieldType": "text",
+            "originValueId": 35202757,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33352,
+            "key": "33352v35202757p",
+            "isLeaf": false
+          },
+          "33352v35202753p": {
+            "valueId": 35202753,
+            "value": null,
+            "pathId": "3271",
+            "fieldType": "text",
+            "originValueId": 35202753,
+            "boost": "200",
+            "startPathId": 33352,
+            "databasePathId": 33352,
+            "key": "33352v35202753p",
+            "isLeaf": false
+          },
+          "33349v31294763p55002v75608417p": {
+            "valueId": 75608417,
+            "value": null,
+            "pathId": "2998.54976",
+            "fieldType": "text",
+            "originValueId": 31294763,
+            "boost": "100",
+            "startPathId": 33349,
+            "databasePathId": 55002,
+            "key": "33349v31294763p55002v75608417p",
+            "isLeaf": false
+          },
+          "33349v31298433p55002v75547245p": {
+            "valueId": 75547245,
+            "value": null,
+            "pathId": "2998.54976",
+            "fieldType": "text",
+            "originValueId": 31298433,
+            "boost": "100",
+            "startPathId": 33349,
+            "databasePathId": 55002,
+            "key": "33349v31298433p55002v75547245p",
+            "isLeaf": false
+          },
+          "32819v19853420p38249v51001681p32821v13115234p": {
+            "valueId": 13115234,
+            "value": "Bits & pieces 51 t/m 59",
+            "pathId": "2879.38244.936",
+            "fieldType": "text",
+            "originValueId": 51001681,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32821,
+            "key": "32819v19853420p38249v51001681p32821v13115234p",
+            "isLeaf": true
+          },
+          "33349v31272233p55002v75608419p": {
+            "valueId": 75608419,
+            "value": null,
+            "pathId": "2998.54976",
+            "fieldType": "text",
+            "originValueId": 31272233,
+            "boost": "100",
+            "startPathId": 33349,
+            "databasePathId": 55002,
+            "key": "33349v31272233p55002v75608419p",
+            "isLeaf": false
+          },
+          "33349v31272233p33351v3968418p": {
+            "valueId": 3968418,
+            "value": "Pathé Frères (Frankrijk)",
+            "pathId": "2998.689",
+            "fieldType": "text",
+            "originValueId": 31272233,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33351,
+            "key": "33349v31272233p33351v3968418p",
+            "isLeaf": true
+          },
+          "33349v31298433p33351v3971456p": {
+            "valueId": 3971456,
+            "value": "Filmmuseum (Amsterdam)",
+            "pathId": "2998.689",
+            "fieldType": "text",
+            "originValueId": 31298433,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33351,
+            "key": "33349v31298433p33351v3971456p",
+            "isLeaf": true
+          },
+          "33349v31294763p33351v3971100p": {
+            "valueId": 3971100,
+            "value": "Walt Disney (Verenigde Staten)",
+            "pathId": "2998.689",
+            "fieldType": "text",
+            "originValueId": 31294763,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33351,
+            "key": "33349v31294763p33351v3971100p",
+            "isLeaf": true
+          },
+          "33349v31272233p": {
+            "valueId": 31272233,
+            "value": null,
+            "pathId": "2998",
+            "fieldType": "text",
+            "originValueId": 31272233,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33349,
+            "key": "33349v31272233p",
+            "isLeaf": false
+          },
+          "33349v31298433p": {
+            "valueId": 31298433,
+            "value": null,
+            "pathId": "2998",
+            "fieldType": "text",
+            "originValueId": 31298433,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33349,
+            "key": "33349v31298433p",
+            "isLeaf": false
+          },
+          "33349v31294763p": {
+            "valueId": 31294763,
+            "value": null,
+            "pathId": "2998",
+            "fieldType": "text",
+            "originValueId": 31294763,
+            "boost": "200",
+            "startPathId": 33349,
+            "databasePathId": 33349,
+            "key": "33349v31294763p",
+            "isLeaf": false
+          },
+          "25953v37067357p25954v14895609p": {
+            "valueId": 14895609,
+            "value": "kippen",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067357,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067357p25954v14895609p",
+            "isLeaf": true
+          },
+          "25956v32700129p25957v64385041p": {
+            "valueId": 64385041,
+            "value": {
+              "value": "1906 - 1930",
+              "startdate": "1906-01-01T00:00:00Z",
+              "enddate": "1930-12-31T23:59:59Z"
+            },
+            "pathId": "52630.52634",
+            "fieldType": "date",
+            "originValueId": 32700129,
+            "boost": "700",
+            "startPathId": 25956,
+            "databasePathId": 25957,
+            "key": "25956v32700129p25957v64385041p",
+            "isLeaf": true
+          },
+          "25956v32700129p": {
+            "valueId": 32700129,
+            "value": "1906 - 1930",
+            "pathId": "52630",
+            "fieldType": "text",
+            "originValueId": 32700129,
+            "boost": "700",
+            "startPathId": 25956,
+            "databasePathId": 25956,
+            "key": "25956v32700129p",
+            "isLeaf": true
+          },
+          "26097v2702043p": {
+            "valueId": 2702043,
+            "value": "Filmkopie.\nFondation Jérôme Seydoux-Pathé (Online filmografie voor B&P51).\nInformant: Robert Kiss (identificatie B&P52)",
+            "pathId": "555",
+            "fieldType": "text",
+            "originValueId": 2702043,
+            "boost": "150",
+            "startPathId": 26097,
+            "databasePathId": 26097,
+            "key": "26097v2702043p",
+            "isLeaf": true
+          },
+          "26103v3236388p": {
+            "valueId": 3236388,
+            "value": "Geautoriseerd Suzan Crommelin (A) 20-06-2011\nGewijzigd Elif Rongen-Kaynakci 18-05-2011\nGeautoriseerd Mustafa Özen (A) 03-05-2011\nGewijzigd Ingressus 22-04-2011\nGewijzigd Ingressus 06-04-2011\nGewijzigd Mustafa Özen (A) 10-06-2008\nGewijzigd Henk van der Lingen 13-04-2005\nGewijzigd Rommy Albers 28-08-2001\nGeautoriseerd Rommy Albers 18-06-2001\nGewijzigd Henk van der Lingen 15-06-2001\nImport 26-10-1999",
+            "pathId": "593",
+            "fieldType": "text",
+            "originValueId": 3236388,
+            "boost": "150",
+            "startPathId": 26103,
+            "databasePathId": 26103,
+            "key": "26103v3236388p",
+            "isLeaf": true
+          },
+          "26107v2625730p": {
+            "valueId": 2625730,
+            "value": "flm13237-kop03354,fot16615-",
+            "pathId": "553",
+            "fieldType": "text",
+            "originValueId": 2625730,
+            "boost": "150",
+            "startPathId": 26107,
+            "databasePathId": 26107,
+            "key": "26107v2625730p",
+            "isLeaf": true
+          },
+          "26109v18855877p": {
+            "valueId": 18855877,
+            "value": null,
+            "pathId": "2875",
+            "fieldType": "text",
+            "originValueId": 18855877,
+            "boost": "200",
+            "startPathId": 26109,
+            "databasePathId": 26109,
+            "key": "26109v18855877p",
+            "isLeaf": false
+          },
+          "26109v18855877p26110v899148p": {
+            "valueId": 899148,
+            "value": "FRE13237",
+            "pathId": "2875.386",
+            "fieldType": "text",
+            "originValueId": 18855877,
+            "boost": "200",
+            "startPathId": 26109,
+            "databasePathId": 26110,
+            "key": "26109v18855877p26110v899148p",
+            "isLeaf": true
+          },
+          "26112v2802443p": {
+            "valueId": 2802443,
+            "value": "1",
+            "pathId": "557",
+            "fieldType": "boolean",
+            "originValueId": 2802443,
+            "boost": "150",
+            "startPathId": 26112,
+            "databasePathId": 26112,
+            "key": "26112v2802443p",
+            "isLeaf": true
+          },
+          "26116v2834414p": {
+            "valueId": 2834414,
+            "value": "Geëncodeerd",
+            "pathId": "573",
+            "fieldType": "text",
+            "originValueId": 2834414,
+            "boost": "150",
+            "startPathId": 26116,
+            "databasePathId": 26116,
+            "key": "26116v2834414p",
+            "isLeaf": true
+          },
+          "26118v23000302p": {
+            "valueId": 23000302,
+            "value": null,
+            "pathId": "1953",
+            "fieldType": "text",
+            "originValueId": 23000302,
+            "boost": "200",
+            "startPathId": 26118,
+            "databasePathId": 26118,
+            "key": "26118v23000302p",
+            "isLeaf": false
+          },
+          "26118v23000302p26119v23000127p": {
+            "valueId": 23000127,
+            "value": "gemetadateerd",
+            "pathId": "1953.1942",
+            "fieldType": "text",
+            "originValueId": 23000302,
+            "boost": "200",
+            "startPathId": 26118,
+            "databasePathId": 26119,
+            "key": "26118v23000302p26119v23000127p",
+            "isLeaf": true
+          },
+          "26123v2852997p": {
+            "valueId": 2852997,
+            "value": "Geautoriseerd Mustafa Özen (A) 03-05-2011\nGewijzigd Ingressus 22-04-2011\nGewijzigd Ingressus 06-04-2011\nGewijzigd Mustafa Özen (A) 10-06-2008\nGewijzigd Piet van Wijk (S) 26-07-2007\nGewijzigd Henk van der Lingen 13-04-2005",
+            "pathId": "577",
+            "fieldType": "text",
+            "originValueId": 2852997,
+            "boost": "150",
+            "startPathId": 26123,
+            "databasePathId": 26123,
+            "key": "26123v2852997p",
+            "isLeaf": true
+          },
+          "26192v23010306p": {
+            "valueId": 23010306,
+            "value": null,
+            "pathId": "1954",
+            "fieldType": "text",
+            "originValueId": 23010306,
+            "boost": "200",
+            "startPathId": 26192,
+            "databasePathId": 26192,
+            "key": "26192v23010306p",
+            "isLeaf": false
+          },
+          "26192v23010306p26193v22502792p": {
+            "valueId": 22502792,
+            "value": "stil",
+            "pathId": "1954.1749",
+            "fieldType": "text",
+            "originValueId": 23010306,
+            "boost": "200",
+            "startPathId": 26192,
+            "databasePathId": 26193,
+            "key": "26192v23010306p26193v22502792p",
+            "isLeaf": true
+          },
+          "26198v23116440p": {
+            "valueId": 23116440,
+            "value": null,
+            "pathId": "1955",
+            "fieldType": "text",
+            "originValueId": 23116440,
+            "boost": "200",
+            "startPathId": 26198,
+            "databasePathId": 26198,
+            "key": "26198v23116440p",
+            "isLeaf": false
+          },
+          "26198v23116440p26199v22455102p": {
+            "valueId": 22455102,
+            "value": "35mm",
+            "pathId": "1955.1338",
+            "fieldType": "text",
+            "originValueId": 23116440,
+            "boost": "200",
+            "startPathId": 26198,
+            "databasePathId": 26199,
+            "key": "26198v23116440p26199v22455102p",
+            "isLeaf": true
+          },
+          "26205v2484483p": {
+            "valueId": 2484483,
+            "value": 1,
+            "pathId": "537",
+            "fieldType": "int",
+            "originValueId": 2484483,
+            "boost": "150",
+            "startPathId": 26205,
+            "databasePathId": 26205,
+            "key": "26205v2484483p",
+            "isLeaf": true
+          },
+          "26210v66072103p": {
+            "valueId": 66072103,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 66072103,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v66072103p",
+            "isLeaf": false
+          },
+          "26210v30373129p": {
+            "valueId": 30373129,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 30373129,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v30373129p",
+            "isLeaf": false
+          },
+          "26210v69923681p": {
+            "valueId": 69923681,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 69923681,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v69923681p",
+            "isLeaf": false
+          },
+          "26210v66063384p": {
+            "valueId": 66063384,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 66063384,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v66063384p",
+            "isLeaf": false
+          },
+          "26210v54499477p": {
+            "valueId": 54499477,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 54499477,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v54499477p",
+            "isLeaf": false
+          },
+          "26210v30376664p": {
+            "valueId": 30376664,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 30376664,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v30376664p",
+            "isLeaf": false
+          },
+          "26210v49550623p": {
+            "valueId": 49550623,
+            "value": null,
+            "pathId": "2990",
+            "fieldType": "text",
+            "originValueId": 49550623,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26210,
+            "key": "26210v49550623p",
+            "isLeaf": false
+          },
+          "26210v66072103p26211v66072092p": {
+            "valueId": 66072092,
+            "value": "filmhistorische reflectie, Verwijzing B&P Nr. 57",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 66072103,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v66072103p26211v66072092p",
+            "isLeaf": true
+          },
+          "26210v30373129p26211v793546p": {
+            "valueId": 793546,
+            "value": "filmhistorische reflectie, Verwijzing B&P Nr. 52",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 30373129,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v30373129p26211v793546p",
+            "isLeaf": true
+          },
+          "26210v69923681p26211v69923673p": {
+            "valueId": 69923673,
+            "value": "filmhistorische reflectie, Identificatie B&P52",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 69923681,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v69923681p26211v69923673p",
+            "isLeaf": true
+          },
+          "26210v66063384p26211v66063373p": {
+            "valueId": 66063373,
+            "value": "filmhistorische reflectie, Verwijzing B&P Nr. 58",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 66063384,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v66063384p26211v66063373p",
+            "isLeaf": true
+          },
+          "26210v54499477p26211v54340466p": {
+            "valueId": 54340466,
+            "value": "deelcollectie, Bits & Pieces",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 54499477,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v54499477p26211v54340466p",
+            "isLeaf": true
+          },
+          "26210v30376664p26211v791635p": {
+            "valueId": 791635,
+            "value": "filmhistorische reflectie, Verwijzing B&P Nr. 51",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 30376664,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v30376664p26211v791635p",
+            "isLeaf": true
+          },
+          "26210v49550623p26211v49550599p": {
+            "valueId": 49550599,
+            "value": "programmeringsreflectie, Gebruikte collectie items",
+            "pathId": "2990.281",
+            "fieldType": "text",
+            "originValueId": 49550623,
+            "boost": "200",
+            "startPathId": 26210,
+            "databasePathId": 26211,
+            "key": "26210v49550623p26211v49550599p",
+            "isLeaf": true
+          },
+          "26259v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v52329559p",
+            "isLeaf": false
+          },
+          "26259v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v19821524p",
+            "isLeaf": false
+          },
+          "26259v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v19880752p",
+            "isLeaf": false
+          },
+          "26259v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v19905216p",
+            "isLeaf": false
+          },
+          "26259v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v19853420p",
+            "isLeaf": false
+          },
+          "26259v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26259,
+            "key": "26259v19979002p",
+            "isLeaf": false
+          },
+          "26259v19821524p26260v10736877p": {
+            "valueId": 10736877,
+            "value": "KOP40778 C 1493-0: Bits & pieces 51 t/m 59 [niet beschikbaar, intern uitgeboekt, niet bruikbaar (conserveringselement), 35mm, negatief, 334,50mtr., B]",
+            "pathId": "2879.874",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26260,
+            "key": "26259v19821524p26260v10736877p",
+            "isLeaf": true
+          },
+          "26259v19853420p26260v10729893p": {
+            "valueId": 10729893,
+            "value": "KOP33755 B 7751-0: Bits & pieces 51 t/m 59 [beschikbaar, niet bruikbaar (nitraat), 35mm, positief, 227,10mtr., B]",
+            "pathId": "2879.874",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26260,
+            "key": "26259v19853420p26260v10729893p",
+            "isLeaf": true
+          },
+          "26259v19880752p26260v10822297p": {
+            "valueId": 10822297,
+            "value": "KOP1107027 DIGI 161-1: Bits & pieces 51 t/m 59 [beschikbaar, niet bruikbaar (tape), digibeta, positief, 0,00mtr., B]",
+            "pathId": "2879.874",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26260,
+            "key": "26259v19880752p26260v10822297p",
+            "isLeaf": true
+          },
+          "26259v19905216p26260v10830299p": {
+            "valueId": 10830299,
+            "value": "KOP1116637 FILE 609-0: Bits & pieces 51 t/m 59 [niet beschikbaar, afgestoten (vanwege vernietigd), niet bruikbaar (afgestoten vanwege vernietigd), mpeg1 (.mpg), niet van toepassing, 0,00mtr., B]",
+            "pathId": "2879.874",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26260,
+            "key": "26259v19905216p26260v10830299p",
+            "isLeaf": true
+          },
+          "26259v19979002p26260v10748932p": {
+            "valueId": 10748932,
+            "value": "KOP53033 D 3683-0: Bits & pieces 51 t/m 59 [niet beschikbaar, intern uitgeboekt, beperkt bruikbaar (zie restrictie), 35mm, positief, 334,50mtr., B]",
+            "pathId": "2879.874",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "100",
+            "startPathId": 26259,
+            "databasePathId": 26260,
+            "key": "26259v19979002p26260v10748932p",
+            "isLeaf": true
+          },
+          "26463v19302828p": {
+            "valueId": 19302828,
+            "value": null,
+            "pathId": "2878",
+            "fieldType": "text",
+            "originValueId": 19302828,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26463,
+            "key": "26463v19302828p",
+            "isLeaf": false
+          },
+          "26463v19527487p": {
+            "valueId": 19527487,
+            "value": null,
+            "pathId": "2878",
+            "fieldType": "text",
+            "originValueId": 19527487,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26463,
+            "key": "26463v19527487p",
+            "isLeaf": false
+          },
+          "26463v19655058p": {
+            "valueId": 19655058,
+            "value": null,
+            "pathId": "2878",
+            "fieldType": "text",
+            "originValueId": 19655058,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26463,
+            "key": "26463v19655058p",
+            "isLeaf": false
+          },
+          "26463v19527487p26464v6250095p": {
+            "valueId": 6250095,
+            "value": "FOT99805 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+            "pathId": "2878.789",
+            "fieldType": "text",
+            "originValueId": 19527487,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26464,
+            "key": "26463v19527487p26464v6250095p",
+            "isLeaf": true
+          },
+          "26463v19302828p26464v6173621p": {
+            "valueId": 6173621,
+            "value": "FOT356502 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+            "pathId": "2878.789",
+            "fieldType": "text",
+            "originValueId": 19302828,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26464,
+            "key": "26463v19302828p26464v6173621p",
+            "isLeaf": true
+          },
+          "26463v19655058p26464v6173620p": {
+            "valueId": 6173620,
+            "value": "FOT356500 - framestill : Bits & Pieces. Nrs. 51 t/m 59 ()",
+            "pathId": "2878.789",
+            "fieldType": "text",
+            "originValueId": 19655058,
+            "boost": "1",
+            "startPathId": 26463,
+            "databasePathId": 26464,
+            "key": "26463v19655058p26464v6173620p",
+            "isLeaf": true
+          },
+          "26488v3674976p": {
+            "valueId": 3674976,
+            "value": "1990",
+            "pathId": "635",
+            "fieldType": "text",
+            "originValueId": 3674976,
+            "boost": "150",
+            "startPathId": 26488,
+            "databasePathId": 26488,
+            "key": "26488v3674976p",
+            "isLeaf": true
+          },
+          "26572v3222777p": {
+            "valueId": 3222777,
+            "value": "Compilatie van (fragmenten van) zwijgende films uit o.a. Duitsland landen uit de periode 1910-1925.\nNr. 51 Frühstuck des Kätzchen. Frankrijk, Pathé Cinéma, 1906.\n\nNr. 52 Kippendressuur. Nederland [?], [circa] 1920.\n\nNr. 53 Mickey Mouse vermaakt in saloon groot gezelschap met muziek en dans. The Barnyard Concert [?]. Verenigde Staten, Walt Disney.  \n\nNr. 54 Vakantiefilmpje Frankrijk. Onder andere blote mannen die zich wassen in beekje. [circa] 1920.\n\nNr. 55 Sponsduiken.\n\nNr. 56 Drie mannen vechten om een vrouw, een vierde gaat er mee heen. Verenigde Staten, [circa] 1920. Komedie met Billy Dooley in zijn 'sailor' personage.\n\nNr. 57 Reclame: 'Batavier' kinderwagens en fietsen.\n\nNr. 58 Dansende meisjes (vrije dans), buiten op een\nschoolplein. Nederland [?], [circa] 1920.\n\nNr. 59 Drie impressies in kindertehuis. Bloot jongetje in bad. Nederland, 1930 [?].",
+            "pathId": "591",
+            "fieldType": "text",
+            "originValueId": 3222777,
+            "boost": "600",
+            "startPathId": 26572,
+            "databasePathId": 26572,
+            "key": "26572v3222777p",
+            "isLeaf": true
+          },
+          "32819v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v52329559p",
+            "isLeaf": false
+          },
+          "32819v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v19821524p",
+            "isLeaf": false
+          },
+          "32819v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v19880752p",
+            "isLeaf": false
+          },
+          "32819v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v19905216p",
+            "isLeaf": false
+          },
+          "32819v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v19853420p",
+            "isLeaf": false
+          },
+          "32819v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32819,
+            "key": "32819v19979002p",
+            "isLeaf": false
+          },
+          "32819v19821524p38249v51008664p": {
+            "valueId": 51008664,
+            "value": "Bits & pieces 51 t/m 59 (Bliktitel)",
+            "pathId": "2879.38244",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 38249,
+            "key": "32819v19821524p38249v51008664p",
+            "isLeaf": true
+          },
+          "32819v19880752p38249v51094054p": {
+            "valueId": 51094054,
+            "value": "Bits & pieces 51 t/m 59 (Bliktitel)",
+            "pathId": "2879.38244",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 38249,
+            "key": "32819v19880752p38249v51094054p",
+            "isLeaf": true
+          },
+          "32819v19905216p38249v51102053p": {
+            "valueId": 51102053,
+            "value": "Bits & pieces 51 t/m 59 (Bliktitel)",
+            "pathId": "2879.38244",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 38249,
+            "key": "32819v19905216p38249v51102053p",
+            "isLeaf": true
+          },
+          "32819v19853420p38249v51001681p": {
+            "valueId": 51001681,
+            "value": "Bits & pieces 51 t/m 59 (Bliktitel)",
+            "pathId": "2879.38244",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 38249,
+            "key": "32819v19853420p38249v51001681p",
+            "isLeaf": true
+          },
+          "32819v19979002p38249v51020716p": {
+            "valueId": 51020716,
+            "value": "Bits & pieces 51 t/m 59 (Bliktitel)",
+            "pathId": "2879.38244",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 38249,
+            "key": "32819v19979002p38249v51020716p",
+            "isLeaf": true
+          },
+          "32819v19905216p38249v51102053p32821v13215640p": {
+            "valueId": 13215640,
+            "value": "Bits & pieces 51 t/m 59",
+            "pathId": "2879.38244.936",
+            "fieldType": "text",
+            "originValueId": 51102053,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32821,
+            "key": "32819v19905216p38249v51102053p32821v13215640p",
+            "isLeaf": true
+          },
+          "32819v19880752p38249v51094054p32821v13207638p": {
+            "valueId": 13207638,
+            "value": "Bits & pieces 51 t/m 59",
+            "pathId": "2879.38244.936",
+            "fieldType": "text",
+            "originValueId": 51094054,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32821,
+            "key": "32819v19880752p38249v51094054p32821v13207638p",
+            "isLeaf": true
+          },
+          "32819v19979002p38249v51020716p32821v13134273p": {
+            "valueId": 13134273,
+            "value": "Bits & pieces 51 t/m 59",
+            "pathId": "2879.38244.936",
+            "fieldType": "text",
+            "originValueId": 51020716,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32821,
+            "key": "32819v19979002p38249v51020716p32821v13134273p",
+            "isLeaf": true
+          },
+          "32819v19821524p38249v51008664p32821v13122218p": {
+            "valueId": 13122218,
+            "value": "Bits & pieces 51 t/m 59",
+            "pathId": "2879.38244.936",
+            "fieldType": "text",
+            "originValueId": 51008664,
+            "boost": "900",
+            "startPathId": 32819,
+            "databasePathId": 32821,
+            "key": "32819v19821524p38249v51008664p32821v13122218p",
+            "isLeaf": true
+          },
+          "25953v37067358p25954v14895577p": {
+            "valueId": 14895577,
+            "value": "katten",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067358,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067358p25954v14895577p",
+            "isLeaf": true
+          },
+          "25953v37067359p25954v14894526p": {
+            "valueId": 14894526,
+            "value": "vakantie",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067359,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067359p25954v14894526p",
+            "isLeaf": true
+          },
+          "25953v37067360p25954v14894579p": {
+            "valueId": 14894579,
+            "value": "visserij",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067360,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067360p25954v14894579p",
+            "isLeaf": true
+          },
+          "25953v37067361p25954v14894917p": {
+            "valueId": 14894917,
+            "value": "kinderwagens",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067361,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067361p25954v14894917p",
+            "isLeaf": true
+          },
+          "25953v37067362p25954v14893645p": {
+            "valueId": 14893645,
+            "value": "fietsen",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067362,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067362p25954v14893645p",
+            "isLeaf": true
+          },
+          "25953v37067363p25954v14893549p": {
+            "valueId": 14893549,
+            "value": "dans",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067363,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067363p25954v14893549p",
+            "isLeaf": true
+          },
+          "25953v37067364p25954v14895414p": {
+            "valueId": 14895414,
+            "value": "meisjes",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067364,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067364p25954v14895414p",
+            "isLeaf": true
+          },
+          "25953v37067365p25954v14893896p": {
+            "valueId": 14893896,
+            "value": "kindertehuizen",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067365,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067365p25954v14893896p",
+            "isLeaf": true
+          },
+          "25953v37067366p25954v14893589p": {
+            "valueId": 14893589,
+            "value": "dressuur",
+            "pathId": "3501.971",
+            "fieldType": "text",
+            "originValueId": 37067366,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25954,
+            "key": "25953v37067366p25954v14893589p",
+            "isLeaf": true
+          },
+          "25953v37067357p": {
+            "valueId": 37067357,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067357,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067357p",
+            "isLeaf": false
+          },
+          "25953v37067358p": {
+            "valueId": 37067358,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067358,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067358p",
+            "isLeaf": false
+          },
+          "25953v37067359p": {
+            "valueId": 37067359,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067359,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067359p",
+            "isLeaf": false
+          },
+          "25953v37067360p": {
+            "valueId": 37067360,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067360,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067360p",
+            "isLeaf": false
+          },
+          "25953v37067361p": {
+            "valueId": 37067361,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067361,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067361p",
+            "isLeaf": false
+          },
+          "25953v37067362p": {
+            "valueId": 37067362,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067362,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067362p",
+            "isLeaf": false
+          },
+          "25953v37067363p": {
+            "valueId": 37067363,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067363,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067363p",
+            "isLeaf": false
+          },
+          "25953v37067364p": {
+            "valueId": 37067364,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067364,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067364p",
+            "isLeaf": false
+          },
+          "25953v37067365p": {
+            "valueId": 37067365,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067365,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067365p",
+            "isLeaf": false
+          },
+          "25953v37067366p": {
+            "valueId": 37067366,
+            "value": null,
+            "pathId": "3501",
+            "fieldType": "text",
+            "originValueId": 37067366,
+            "boost": "700",
+            "startPathId": 25953,
+            "databasePathId": 25953,
+            "key": "25953v37067366p",
+            "isLeaf": false
+          },
+          "25950v36764407p33566v45934541p": {
+            "valueId": 45934541,
+            "value": "Frankrijk ; Europa ; ",
+            "pathId": "3492.33486",
+            "fieldType": "text",
+            "originValueId": 36764407,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 33566,
+            "key": "25950v36764407p33566v45934541p",
+            "isLeaf": true
+          },
+          "25950v36764407p25951v10663571p": {
+            "valueId": 10663571,
+            "value": "Frankrijk",
+            "pathId": "3492.855",
+            "fieldType": "text",
+            "originValueId": 36764407,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 25951,
+            "key": "25950v36764407p25951v10663571p",
+            "isLeaf": true
+          },
+          "25950v36764407p": {
+            "valueId": 36764407,
+            "value": null,
+            "pathId": "3492",
+            "fieldType": "text",
+            "originValueId": 36764407,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 25950,
+            "key": "25950v36764407p",
+            "isLeaf": false
+          },
+          "25935v39856460p25936v15001924p": {
+            "valueId": 15001924,
+            "value": "Mickey Mouse [fictief]",
+            "pathId": "4963.1011",
+            "fieldType": "text",
+            "originValueId": 39856460,
+            "boost": "700",
+            "startPathId": 25935,
+            "databasePathId": 25936,
+            "key": "25935v39856460p25936v15001924p",
+            "isLeaf": true
+          },
+          "25935v39856460p": {
+            "valueId": 39856460,
+            "value": null,
+            "pathId": "4963",
+            "fieldType": "text",
+            "originValueId": 39856460,
+            "boost": "700",
+            "startPathId": 25935,
+            "databasePathId": 25935,
+            "key": "25935v39856460p",
+            "isLeaf": false
+          },
+          "25925v2584731p": {
+            "valueId": 2584731,
+            "value": "Nr. 51 Frühstuck des Kätzchen. Frankrijk, Pathé Frères, 1906. [Zeer waarschijnlijk is deze film: Le Déjeuner de Minet (1905, Pathé)].\nNr. 52 Kippendressuur. [circa] 1920. [U.S. variety act Kurtis' Educated Roosters.  \nThe act was filmed for the Universal/L-Ko split-reel release EDUCATED ROOSTERS in 1915/zie Curator's Comment]\nNr. 53 Mickey Mouse vermaakt in saloon groot gezelschap met muziek en dans. The Barnyard Concert [?]. Verenigde Staten, Walt Disney.  \nNr. 54 Vakantiefilmpje Frankrijk, Bretagne, waarschijnlijk noord Bretagne. Onder andere blote mannen die zich wassen in beekje. [circa] 1920.\nNr. 55 Sponsduiken.\nNr. 56 Drie mannen vechten om een vrouw, een vierde gaat er mee heen. Verenigde Staten, [circa] 1920. Komedie met Billy Dooley in zijn 'sailor' personage.\nNr. 57 Reclame: 'Batavier' kinderwagens en fietsen. Reclamefilm DE IDEALE WAGEN VOOR UW BABY van S.P. van Vriesland [FLM39596]\nNr. 58 Dansende meisjes (vrije dans), buiten op een schoolplein; uit RITMISCHE DANSEN van A.M. van der Wel [FLM57323]\nNr. 59 Drie impressies in kindertehuis. Bloot jongetje in bad. Nederland, 1930 [?].",
+            "pathId": "539",
+            "fieldType": "text",
+            "originValueId": 2584731,
+            "boost": "700",
+            "startPathId": 25925,
+            "databasePathId": 25925,
+            "key": "25925v2584731p",
+            "isLeaf": true
+          },
+          "25889v39945802p33695v42537178p": {
+            "valueId": 42537178,
+            "value": null,
+            "pathId": "5035.5045",
+            "fieldType": "text",
+            "originValueId": 39945802,
+            "boost": "100",
+            "startPathId": 25889,
+            "databasePathId": 33695,
+            "key": "25889v39945802p33695v42537178p",
+            "isLeaf": true
+          },
+          "25889v39945802p25890v14967255p": {
+            "valueId": 14967255,
+            "value": "Billy Dooley",
+            "pathId": "5035.1011",
+            "fieldType": "text",
+            "originValueId": 39945802,
+            "boost": "200",
+            "startPathId": 25889,
+            "databasePathId": 25890,
+            "key": "25889v39945802p25890v14967255p",
+            "isLeaf": true
+          },
+          "25889v39945802p": {
+            "valueId": 39945802,
+            "value": null,
+            "pathId": "5035",
+            "fieldType": "text",
+            "originValueId": 39945802,
+            "boost": "200",
+            "startPathId": 25889,
+            "databasePathId": 25889,
+            "key": "25889v39945802p",
+            "isLeaf": false
+          },
+          "25877v65634048p": {
+            "valueId": 65634048,
+            "value": "compilatie: 1990\noriginele films: 1906 - 1930",
+            "pathId": "551",
+            "fieldType": "text",
+            "originValueId": 65634048,
+            "boost": "150",
+            "startPathId": 25877,
+            "databasePathId": 25877,
+            "key": "25877v65634048p",
+            "isLeaf": true
+          },
+          "25868v36047043p": {
+            "valueId": 36047043,
+            "value": "1990",
+            "pathId": "52442",
+            "fieldType": "text",
+            "originValueId": 36047043,
+            "boost": "200",
+            "startPathId": 25868,
+            "databasePathId": 25868,
+            "key": "25868v36047043p",
+            "isLeaf": true
+          },
+          "25868v36047048p": {
+            "valueId": 36047048,
+            "value": "1906 - 1930",
+            "pathId": "52442",
+            "fieldType": "text",
+            "originValueId": 36047048,
+            "boost": "200",
+            "startPathId": 25868,
+            "databasePathId": 25868,
+            "key": "25868v36047048p",
+            "isLeaf": true
+          },
+          "25868v36047048p25869v64386790p": {
+            "valueId": 64386790,
+            "value": {
+              "value": "1906 - 1930",
+              "startdate": "1906-01-01T00:00:00Z",
+              "enddate": "1930-12-31T23:59:59Z"
+            },
+            "pathId": "52442.52448",
+            "fieldType": "date",
+            "originValueId": 36047048,
+            "boost": "200",
+            "startPathId": 25868,
+            "databasePathId": 25869,
+            "key": "25868v36047048p25869v64386790p",
+            "isLeaf": true
+          },
+          "25868v36047043p25869v64267854p": {
+            "valueId": 64267854,
+            "value": {
+              "value": "1990",
+              "startdate": "1990-01-01T00:00:00Z",
+              "enddate": "1990-12-31T23:59:59Z"
+            },
+            "pathId": "52442.52448",
+            "fieldType": "date",
+            "originValueId": 36047043,
+            "boost": "200",
+            "startPathId": 25868,
+            "databasePathId": 25869,
+            "key": "25868v36047043p25869v64267854p",
+            "isLeaf": true
+          },
+          "25859v39719808p25860v14967391p": {
+            "valueId": 14967391,
+            "value": "Peter Delpeut",
+            "pathId": "4860.1011",
+            "fieldType": "text",
+            "originValueId": 39719808,
+            "boost": "200",
+            "startPathId": 25859,
+            "databasePathId": 25860,
+            "key": "25859v39719808p25860v14967391p",
+            "isLeaf": true
+          },
+          "25859v39719808p": {
+            "valueId": 39719808,
+            "value": null,
+            "pathId": "4860",
+            "fieldType": "text",
+            "originValueId": 39719808,
+            "boost": "200",
+            "startPathId": 25859,
+            "databasePathId": 25859,
+            "key": "25859v39719808p",
+            "isLeaf": false
+          },
+          "25725v65634047p": {
+            "valueId": 65634047,
+            "value": "compilatie: Nederland (Filmmuseum)",
+            "pathId": "607",
+            "fieldType": "text",
+            "originValueId": 65634047,
+            "boost": "150",
+            "startPathId": 25725,
+            "databasePathId": 25725,
+            "key": "25725v65634047p",
+            "isLeaf": true
+          },
+          "25660v34092050p": {
+            "valueId": 34092050,
+            "value": "Bits & Pieces (serietitel)",
+            "pathId": "52339",
+            "fieldType": "text",
+            "originValueId": 34092050,
+            "boost": "900",
+            "startPathId": 25660,
+            "databasePathId": 25660,
+            "key": "25660v34092050p",
+            "isLeaf": true
+          },
+          "25657v33991874p": {
+            "valueId": 33991874,
+            "value": "Bits & Pieces. Nrs. 51 t/m 59",
+            "pathId": "52294",
+            "fieldType": "text",
+            "originValueId": 33991874,
+            "boost": "900",
+            "startPathId": 25657,
+            "databasePathId": 25657,
+            "key": "25657v33991874p",
+            "isLeaf": true
+          },
+          "25647v22894700p25648v22894327p": {
+            "valueId": 22894327,
+            "value": "fictie/non-fictie",
+            "pathId": "1935.1924",
+            "fieldType": "text",
+            "originValueId": 22894700,
+            "boost": "200",
+            "startPathId": 25647,
+            "databasePathId": 25648,
+            "key": "25647v22894700p25648v22894327p",
+            "isLeaf": true
+          },
+          "25647v22894700p": {
+            "valueId": 22894700,
+            "value": null,
+            "pathId": "1935",
+            "fieldType": "text",
+            "originValueId": 22894700,
+            "boost": "200",
+            "startPathId": 25647,
+            "databasePathId": 25647,
+            "key": "25647v22894700p",
+            "isLeaf": false
+          },
+          "25645v3458306p": {
+            "valueId": 3458306,
+            "value": "Compilatie van (fragmenten van) films uit Frankrijk, Nederland en Verenigde Staten uit de periode 1920-1930.",
+            "pathId": "611",
+            "fieldType": "text",
+            "originValueId": 3458306,
+            "boost": "600",
+            "startPathId": 25645,
+            "databasePathId": 25645,
+            "key": "25645v3458306p",
+            "isLeaf": true
+          },
+          "25642v34760064p33590v45936005p": {
+            "valueId": 45936005,
+            "value": "compilatie ;  ; ",
+            "pathId": "3262.33499",
+            "fieldType": "text",
+            "originValueId": 34760064,
+            "boost": "200",
+            "startPathId": 25642,
+            "databasePathId": 33590,
+            "key": "25642v34760064p33590v45936005p",
+            "isLeaf": true
+          },
+          "25642v34760064p25643v10661577p": {
+            "valueId": 10661577,
+            "value": "compilatie",
+            "pathId": "3262.834",
+            "fieldType": "text",
+            "originValueId": 34760064,
+            "boost": "200",
+            "startPathId": 25642,
+            "databasePathId": 25643,
+            "key": "25642v34760064p25643v10661577p",
+            "isLeaf": true
+          },
+          "25642v34760064p": {
+            "valueId": 34760064,
+            "value": null,
+            "pathId": "3262",
+            "fieldType": "text",
+            "originValueId": 34760064,
+            "boost": "200",
+            "startPathId": 25642,
+            "databasePathId": 25642,
+            "key": "25642v34760064p",
+            "isLeaf": false
+          },
+          "25639v2379211p": {
+            "valueId": 2379211,
+            "value": "Bits & Pieces. Nrs. 51 t/m 59 (NL/FR/US/NL/US, Peter Delpeut, 1990)",
+            "pathId": "535",
+            "fieldType": "text",
+            "originValueId": 2379211,
+            "boost": "1000",
+            "startPathId": 25639,
+            "databasePathId": 25639,
+            "key": "25639v2379211p",
+            "isLeaf": true
+          },
+          "25637v3778985p": {
+            "valueId": 3778985,
+            "value": "5",
+            "pathId": "637",
+            "fieldType": "text",
+            "originValueId": 3778985,
+            "boost": "150",
+            "startPathId": 25637,
+            "databasePathId": 25637,
+            "key": "25637v3778985p",
+            "isLeaf": true
+          },
+          "25635v2912330p": {
+            "valueId": 2912330,
+            "value": "FLM7669",
+            "pathId": "581",
+            "fieldType": "text",
+            "originValueId": 2912330,
+            "boost": "950",
+            "startPathId": 25635,
+            "databasePathId": 25635,
+            "key": "25635v2912330p",
+            "isLeaf": true
+          },
+          "55663v79309377p55665v27193333p": {
+            "valueId": 27193333,
+            "value": "zwart-wit",
+            "pathId": "55661.2496",
+            "fieldType": "text",
+            "originValueId": 79309377,
+            "boost": "200",
+            "startPathId": 55663,
+            "databasePathId": 55665,
+            "key": "55663v79309377p55665v27193333p",
+            "isLeaf": true
+          },
+          "55663v79309377p": {
+            "valueId": 79309377,
+            "value": null,
+            "pathId": "55661",
+            "fieldType": "text",
+            "originValueId": 79309377,
+            "boost": "200",
+            "startPathId": 55663,
+            "databasePathId": 55663,
+            "key": "55663v79309377p",
+            "isLeaf": false
+          },
+          "53814v66430049p": {
+            "valueId": 66430049,
+            "value": null,
+            "pathId": "53813",
+            "fieldType": "text",
+            "originValueId": 66430049,
+            "boost": "150",
+            "startPathId": 53814,
+            "databasePathId": 53814,
+            "key": "53814v66430049p",
+            "isLeaf": true
+          },
+          "53757v66186039p": {
+            "valueId": 66186039,
+            "value": null,
+            "pathId": "53756",
+            "fieldType": "text",
+            "originValueId": 66186039,
+            "boost": "150",
+            "startPathId": 53757,
+            "databasePathId": 53757,
+            "key": "53757v66186039p",
+            "isLeaf": true
+          },
+          "53751v66308044p": {
+            "valueId": 66308044,
+            "value": null,
+            "pathId": "53750",
+            "fieldType": "text",
+            "originValueId": 66308044,
+            "boost": "150",
+            "startPathId": 53751,
+            "databasePathId": 53751,
+            "key": "53751v66308044p",
+            "isLeaf": true
+          },
+          "52048v2838549p": {
+            "valueId": 2838549,
+            "value": "In onderzoek",
+            "pathId": "575",
+            "fieldType": "text",
+            "originValueId": 2838549,
+            "boost": "200",
+            "startPathId": 52048,
+            "databasePathId": 52048,
+            "key": "52048v2838549p",
+            "isLeaf": true
+          },
+          "50235v52329559p50237v54379924p": {
+            "valueId": 54379924,
+            "value": "Afspeelbare digitale kopieën ; Renditie",
+            "pathId": "2879.50202",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50237,
+            "key": "50235v52329559p50237v54379924p",
+            "isLeaf": true
+          },
+          "50235v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v19979002p",
+            "isLeaf": false
+          },
+          "50235v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v19853420p",
+            "isLeaf": false
+          },
+          "50235v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v19905216p",
+            "isLeaf": false
+          },
+          "50235v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v19880752p",
+            "isLeaf": false
+          },
+          "50235v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v19821524p",
+            "isLeaf": false
+          },
+          "50235v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "150",
+            "startPathId": 50235,
+            "databasePathId": 50235,
+            "key": "50235v52329559p",
+            "isLeaf": false
+          },
+          "50198v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "150",
+            "startPathId": 50198,
+            "databasePathId": 50198,
+            "key": "50198v19979002p",
+            "isLeaf": false
+          },
+          "55913v81249102p": {
+            "valueId": 81249102,
+            "value": "Freebase ID: FRE13237\nDiva ID: 7669\nOriginele titel: Bits & Pieces nrs. 51 t/m 59 (g)\nKluisnummers: B7751 // C1493 90-1402 // D3683 90-1401\nInvoer filmcatalogus: 960117 ave xyz // 961002 ria g // 981110 bgl c",
+            "pathId": "55912",
+            "fieldType": "text",
+            "originValueId": 81249102,
+            "boost": "150",
+            "startPathId": 55913,
+            "databasePathId": 55913,
+            "key": "55913v81249102p",
+            "isLeaf": true
+          },
+          "25950v82025700p25951v10662925p": {
+            "valueId": 10662925,
+            "value": "Bretagne [regio] (Frankrijk)",
+            "pathId": "3492.855",
+            "fieldType": "text",
+            "originValueId": 82025700,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 25951,
+            "key": "25950v82025700p25951v10662925p",
+            "isLeaf": true
+          },
+          "25950v82025700p33566v45935662p": {
+            "valueId": 45935662,
+            "value": "Bretagne ; Frankrijk ; Europa",
+            "pathId": "3492.33486",
+            "fieldType": "text",
+            "originValueId": 82025700,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 33566,
+            "key": "25950v82025700p33566v45935662p",
+            "isLeaf": true
+          },
+          "25950v82025700p": {
+            "valueId": 82025700,
+            "value": "",
+            "pathId": "3492",
+            "fieldType": "text",
+            "originValueId": 82025700,
+            "boost": "700",
+            "startPathId": 25950,
+            "databasePathId": 25950,
+            "key": "25950v82025700p",
+            "isLeaf": false
+          },
+          "32813v19880752p38418v51221133p": {
+            "valueId": 51221133,
+            "value": "• Geluid: Stil",
+            "pathId": "2879.38369",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "150",
+            "startPathId": 32813,
+            "databasePathId": 38418,
+            "key": "32813v19880752p38418v51221133p",
+            "isLeaf": false
+          },
+          "32813v19905216p38418v51300681p": {
+            "valueId": 51300681,
+            "value": "• Geluid: Digitaal",
+            "pathId": "2879.38369",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "150",
+            "startPathId": 32813,
+            "databasePathId": 38418,
+            "key": "32813v19905216p38418v51300681p",
+            "isLeaf": false
+          },
+          "32813v19979002p38418v51272925p": {
+            "valueId": 51272925,
+            "value": "• Geluid: Stil",
+            "pathId": "2879.38369",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "150",
+            "startPathId": 32813,
+            "databasePathId": 38418,
+            "key": "32813v19979002p38418v51272925p",
+            "isLeaf": false
+          },
+          "32813v19905216p": {
+            "valueId": 19905216,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19905216,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v19905216p",
+            "isLeaf": false
+          },
+          "32813v19853420p": {
+            "valueId": 19853420,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v19853420p",
+            "isLeaf": false
+          },
+          "32813v52329559p": {
+            "valueId": 52329559,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 52329559,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v52329559p",
+            "isLeaf": false
+          },
+          "32813v19821524p": {
+            "valueId": 19821524,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v19821524p",
+            "isLeaf": false
+          },
+          "32813v19979002p": {
+            "valueId": 19979002,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19979002,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v19979002p",
+            "isLeaf": false
+          },
+          "32813v19880752p": {
+            "valueId": 19880752,
+            "value": null,
+            "pathId": "2879",
+            "fieldType": "text",
+            "originValueId": 19880752,
+            "boost": "1",
+            "startPathId": 32813,
+            "databasePathId": 32813,
+            "key": "32813v19880752p",
+            "isLeaf": false
+          },
+          "32813v19853420p38418v51326408p": {
+            "valueId": 51326408,
+            "value": "• Geluid: Stil",
+            "pathId": "2879.38369",
+            "fieldType": "text",
+            "originValueId": 19853420,
+            "boost": "150",
+            "startPathId": 32813,
+            "databasePathId": 38418,
+            "key": "32813v19853420p38418v51326408p",
+            "isLeaf": false
+          },
+          "32813v19821524p38418v51329094p": {
+            "valueId": 51329094,
+            "value": "• Geluid: Stil",
+            "pathId": "2879.38369",
+            "fieldType": "text",
+            "originValueId": 19821524,
+            "boost": "150",
+            "startPathId": 32813,
+            "databasePathId": 38418,
+            "key": "32813v19821524p38418v51329094p",
+            "isLeaf": false
+          }
+        },
+        "linkedItems": [],
+        "selections": {
+          "5": {
+            "selectionId": 5
+          },
+          "330": {
+            "selectionId": 330
+          },
+          "1063": {
+            "selectionId": 1063
+          },
+          "1250": {
+            "selectionId": 1250
+          },
+          "5431": {
+            "selectionId": 5431
+          },
+          "8922": {
+            "selectionId": 8922
+          },
+          "15356": {
+            "selectionId": 15356
+          }
+        },
+        "authorityHeading": "Bits & Pieces. Nrs. 51 t/m 59 (NL/FR/US/NL/US, Peter Delpeut, 1990)"
+      }
+    }
+  ],
+  "totalCount": 1
+}

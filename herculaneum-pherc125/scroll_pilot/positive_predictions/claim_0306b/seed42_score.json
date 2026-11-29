@@ -1,0 +1,15 @@
+{
+  "pixels": 185651,
+  "ink_pixels": 75411,
+  "ink_fraction": 0.4061976504301081,
+  "results": {
+    "Seed42-forward": {
+      "average_precision": 0.8924188338727315,
+      "roc_auc": 0.9034305212563357
+    },
+    "Seed42-reverse": {
+      "average_precision": 0.35558731971171476,
+      "roc_auc": 0.4402414886764027
+    }
+  }
+}

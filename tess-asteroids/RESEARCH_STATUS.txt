@@ -1,0 +1,27 @@
+ASTEROIDS IN TWO TESS TRANSIT CANDIDATES - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: DONE for the two events. Candidate screen found no new false positive.
+
+SUMMARY
+TOI 225.01: matched asteroid (486) Cremona's ephemeris to the moving spot in
+six TESS image stacks within 0.42 pixels. Recomputing the background without
+the contaminated pixels removed the 0.66% dip. Christian Magliano confirmed
+that their paper had left the object unnamed. TOI 2456.01: (3321) Dasha
+explains only about half of the dip (989 to 428 ppm). A screen of 11 further
+candidates near the ecliptic found no new asteroid false positive. Publication
+priority for naming these asteroids is unverified.
+
+FILES
+tess\README.md                        findings, candidate screen, reproduction
+tess_ephem_alt\README-cremona.md
+tess_candidates\, tess_control\       screen outputs and controls
+outputs\cremona-tess.png, outputs\tess-asteroid-audit.zip
+
+SOURCES
+https://arxiv.org/html/2401.10072v1#S3.SS4
+https://exofop.ipac.caltech.edu/tess/target.php?id=47525799
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

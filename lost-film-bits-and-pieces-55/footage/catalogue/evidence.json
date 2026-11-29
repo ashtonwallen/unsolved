@@ -1,0 +1,28 @@
+{
+  "catalogue": "Collection Eye",
+  "public_access_page": "https://www.eyefilm.nl/en/collection/eye-catalogue",
+  "catalogue_url": "https://catalogus.eyefilm.nl/",
+  "consulted_on_eastern_date": "2026-11-20",
+  "fragment": {
+    "compilation_work_id": "FLM7669",
+    "catalogue_item_id": 176962,
+    "segment_number": 55,
+    "catalogue_segment_description": "Nr. 55 Sponsduiken.",
+    "description_in_both_synopsis_fields": true,
+    "catalogue_title": "Bits & Pieces. Nrs. 51 t/m 59 (NL/FR/US/NL/US, Peter Delpeut, 1990)",
+    "public_video": "https://www.youtube.com/watch?v=--Lk5sw8QJc",
+    "snapshot": "sponsduiken.json"
+  },
+  "candidate_film": {
+    "work_id": "FLM75247",
+    "catalogue_item_id": 242367,
+    "catalogue_title": "White Shadows in the South Seas (US, W.S. Van Dyke, 1928)",
+    "dutch_title": "Witte schaduwen van de Zuidzee",
+    "photo_bulk_id": "FOT511342",
+    "poster_id": "A04035",
+    "snapshot": "witte-schaduwen.json",
+    "afi_catalogue": "https://catalog.afi.com/Film/13277-WHITE-SHADOWS-IN-THE-SOUTH-SEAS?cxt=filmography",
+    "public_reference": "https://commons.wikimedia.org/wiki/File:White_Shadows_in_the_South_Seas_(1928).webm",
+    "period_description_of_pearl_diving": "https://paperspast.natlib.govt.nz/newspapers/TS19290504.2.192"
+  }
+}

@@ -1,0 +1,881 @@
+{
+  "m7_source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "results": [
+    {
+      "tile": 0,
+      "verified_pixels": 74388,
+      "ct_agreement": {
+        "mean_absolute_gray_difference": 5.881324796064291e-06,
+        "exact_fraction": 0.9999941186750552
+      },
+      "null_displacement": {
+        "rms_voxels": 2.431563377380371,
+        "median_signed_voxels": 0.3972439169883728,
+        "fraction_within_voxel": 0.40899069742431576
+      },
+      "null_m7_support": {
+        "mean_recto_support_before": 0.210078164935112,
+        "mean_recto_support_after": 0.4657506048679352,
+        "fraction_moved_half_voxel": 0.7977840389887298,
+        "offset_quantiles_voxels": [
+          -4.875010848045349,
+          0.3178168386220932,
+          4.317057132720947
+        ]
+      },
+      "null_median_clipped": {
+        "rms_voxels": 1.4286502599716187,
+        "median_signed_voxels": 0.07942706346511841,
+        "fraction_within_voxel": 0.4276630639350433
+      },
+      "cases": {
+        "wave_1.2": {
+          "initial": {
+            "rms_voxels": 0.7837618589401245,
+            "median_signed_voxels": -0.7462590932846069,
+            "fraction_within_voxel": 0.7708501371188902
+          },
+          "corrected": {
+            "rms_voxels": 2.767825126647949,
+            "median_signed_voxels": 0.13993582129478455,
+            "fraction_within_voxel": 0.3835833736624187
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.2455241680145264,
+            "median_signed_voxels": -0.03715240955352783,
+            "fraction_within_voxel": 0.875463784481368
+          },
+          "median_clipped": {
+            "rms_voxels": 1.7238355875015259,
+            "median_signed_voxels": -0.44795480370521545,
+            "fraction_within_voxel": 0.4418320159165457
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.2993425130844116,
+            "median_signed_voxels": -0.4021158814430237,
+            "fraction_within_voxel": 0.7824783567242029
+          }
+        },
+        "wave_1.8": {
+          "initial": {
+            "rms_voxels": 1.175642728805542,
+            "median_signed_voxels": -1.1193885803222656,
+            "fraction_within_voxel": 0.40865462171317957
+          },
+          "corrected": {
+            "rms_voxels": 2.78466796875,
+            "median_signed_voxels": 0.24120956659317017,
+            "fraction_within_voxel": 0.3830187664677098
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.087618827819824,
+            "median_signed_voxels": -0.016004152595996857,
+            "fraction_within_voxel": 0.9013416142388557
+          },
+          "median_clipped": {
+            "rms_voxels": 1.9264646768569946,
+            "median_signed_voxels": -0.6546237468719482,
+            "fraction_within_voxel": 0.46573372049255257
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.4485894441604614,
+            "median_signed_voxels": -0.716887891292572,
+            "fraction_within_voxel": 0.6920739904285638
+          }
+        },
+        "wave_2.5": {
+          "initial": {
+            "rms_voxels": 1.6328370571136475,
+            "median_signed_voxels": -1.554706335067749,
+            "fraction_within_voxel": 0.22724095284185622
+          },
+          "corrected": {
+            "rms_voxels": 3.160374164581299,
+            "median_signed_voxels": -0.006437063217163086,
+            "fraction_within_voxel": 0.37713072000860354
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.944575548171997,
+            "median_signed_voxels": -0.10474800318479538,
+            "fraction_within_voxel": 0.8383744690003764
+          },
+          "median_clipped": {
+            "rms_voxels": 2.28794527053833,
+            "median_signed_voxels": -0.8859944343566895,
+            "fraction_within_voxel": 0.44339140721621767
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.034149169921875,
+            "median_signed_voxels": -0.8229537606239319,
+            "fraction_within_voxel": 0.5895305694466849
+          }
+        },
+        "const_-2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": -2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 3.1768438816070557,
+            "median_signed_voxels": -0.326171875,
+            "fraction_within_voxel": 0.3808275528311018
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 3.182274580001831,
+            "median_signed_voxels": -0.060546875,
+            "fraction_within_voxel": 0.7695192773027908
+          },
+          "median_clipped": {
+            "rms_voxels": 2.898411750793457,
+            "median_signed_voxels": -2.0201821327209473,
+            "fraction_within_voxel": 0.27534010861966984
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.8427650928497314,
+            "median_signed_voxels": -1.9530165195465088,
+            "fraction_within_voxel": 0.0
+          }
+        },
+        "const_-1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": -1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.7612757682800293,
+            "median_signed_voxels": -0.03658854961395264,
+            "fraction_within_voxel": 0.39111146959186965
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.363879680633545,
+            "median_signed_voxels": -0.1928386688232422,
+            "fraction_within_voxel": 0.8537129644566328
+          },
+          "median_clipped": {
+            "rms_voxels": 1.875905990600586,
+            "median_signed_voxels": -0.8282552361488342,
+            "fraction_within_voxel": 0.5281765876216594
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.5976297855377197,
+            "median_signed_voxels": -0.788433313369751,
+            "fraction_within_voxel": 0.556057428617519
+          }
+        },
+        "const_+1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": 1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.4024863243103027,
+            "median_signed_voxels": 1.0797743797302246,
+            "fraction_within_voxel": 0.28672635371296445
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.688086986541748,
+            "median_signed_voxels": 0.20000004768371582,
+            "fraction_within_voxel": 0.8693875356240254
+          },
+          "median_clipped": {
+            "rms_voxels": 1.8403266668319702,
+            "median_signed_voxels": 1.2653212547302246,
+            "fraction_within_voxel": 0.42756896273592515
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.4535034894943237,
+            "median_signed_voxels": 1.016514778137207,
+            "fraction_within_voxel": 0.49342635909017585
+          }
+        },
+        "const_+2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": 2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.955636978149414,
+            "median_signed_voxels": 1.6323784589767456,
+            "fraction_within_voxel": 0.28893101037801794
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 3.330878973007202,
+            "median_signed_voxels": 0.4270833730697632,
+            "fraction_within_voxel": 0.7515325052427811
+          },
+          "median_clipped": {
+            "rms_voxels": 2.9729201793670654,
+            "median_signed_voxels": 2.582465171813965,
+            "fraction_within_voxel": 0.2107194708824004
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.9812281131744385,
+            "median_signed_voxels": 2.0699870586395264,
+            "fraction_within_voxel": 0.0
+          }
+        }
+      }
+    },
+    {
+      "tile": 1,
+      "verified_pixels": 69791,
+      "ct_agreement": {
+        "mean_absolute_gray_difference": 6.268716788326856e-06,
+        "exact_fraction": 0.9999937312834033
+      },
+      "null_displacement": {
+        "rms_voxels": 2.3784232139587402,
+        "median_signed_voxels": -0.330078125,
+        "fraction_within_voxel": 0.46040320385149947
+      },
+      "null_m7_support": {
+        "mean_recto_support_before": 0.26042434573173523,
+        "mean_recto_support_after": 0.4870694875717163,
+        "fraction_moved_half_voxel": 0.7693284172018441,
+        "offset_quantiles_voxels": [
+          -4.79014778137207,
+          0.0,
+          3.435546875
+        ]
+      },
+      "null_median_clipped": {
+        "rms_voxels": 1.3868094682693481,
+        "median_signed_voxels": -0.330078125,
+        "fraction_within_voxel": 0.46040320385149947
+      },
+      "cases": {
+        "wave_1.2": {
+          "initial": {
+            "rms_voxels": 0.5713205933570862,
+            "median_signed_voxels": -0.46458446979522705,
+            "fraction_within_voxel": 0.9398776346520324
+          },
+          "corrected": {
+            "rms_voxels": 2.476130962371826,
+            "median_signed_voxels": -0.43232375383377075,
+            "fraction_within_voxel": 0.4628820335000215
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 0.9124908447265625,
+            "median_signed_voxels": -0.05510592460632324,
+            "fraction_within_voxel": 0.9370119356364001
+          },
+          "median_clipped": {
+            "rms_voxels": 1.506434440612793,
+            "median_signed_voxels": -0.48440712690353394,
+            "fraction_within_voxel": 0.455760771446175
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 0.7319023013114929,
+            "median_signed_voxels": -0.1695398986339569,
+            "fraction_within_voxel": 0.8972360332994226
+          }
+        },
+        "wave_1.8": {
+          "initial": {
+            "rms_voxels": 0.8569808602333069,
+            "median_signed_voxels": -0.6968766450881958,
+            "fraction_within_voxel": 0.7329025232479832
+          },
+          "corrected": {
+            "rms_voxels": 2.467804193496704,
+            "median_signed_voxels": -0.516414999961853,
+            "fraction_within_voxel": 0.4747746844148959
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.3345537185668945,
+            "median_signed_voxels": -0.08298974484205246,
+            "fraction_within_voxel": 0.891261050851829
+          },
+          "median_clipped": {
+            "rms_voxels": 1.6229549646377563,
+            "median_signed_voxels": -0.5904167294502258,
+            "fraction_within_voxel": 0.5432935478786663
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.076565146446228,
+            "median_signed_voxels": -0.23870587348937988,
+            "fraction_within_voxel": 0.7689960023498732
+          }
+        },
+        "wave_2.5": {
+          "initial": {
+            "rms_voxels": 1.1902512311935425,
+            "median_signed_voxels": -0.9678843021392822,
+            "fraction_within_voxel": 0.4912237967646258
+          },
+          "corrected": {
+            "rms_voxels": 2.563246488571167,
+            "median_signed_voxels": -0.5702462196350098,
+            "fraction_within_voxel": 0.4673955094496425
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.4696855545043945,
+            "median_signed_voxels": -0.11264735460281372,
+            "fraction_within_voxel": 0.8628476451118339
+          },
+          "median_clipped": {
+            "rms_voxels": 1.773809552192688,
+            "median_signed_voxels": -0.5702462196350098,
+            "fraction_within_voxel": 0.6115258414408735
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.2806593179702759,
+            "median_signed_voxels": -0.23001444339752197,
+            "fraction_within_voxel": 0.6870943244830996
+          }
+        },
+        "const_-2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": -2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.8130173683166504,
+            "median_signed_voxels": -1.1742621660232544,
+            "fraction_within_voxel": 0.3383387542806379
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.5771613121032715,
+            "median_signed_voxels": -0.35698771476745605,
+            "fraction_within_voxel": 0.804817240045278
+          },
+          "median_clipped": {
+            "rms_voxels": 2.7095766067504883,
+            "median_signed_voxels": -2.186631917953491,
+            "fraction_within_voxel": 0.2619105615337221
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.5123291015625,
+            "median_signed_voxels": -1.720703125,
+            "fraction_within_voxel": 0.0
+          }
+        },
+        "const_-1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": -1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.50174880027771,
+            "median_signed_voxels": -0.746224045753479,
+            "fraction_within_voxel": 0.3792179507386339
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.344509482383728,
+            "median_signed_voxels": -0.20000004768371582,
+            "fraction_within_voxel": 0.9049161066613174
+          },
+          "median_clipped": {
+            "rms_voxels": 1.7910314798355103,
+            "median_signed_voxels": -1.1728732585906982,
+            "fraction_within_voxel": 0.4498860884641286
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.2567975521087646,
+            "median_signed_voxels": -0.848654568195343,
+            "fraction_within_voxel": 0.5575504004814374
+          }
+        },
+        "const_+1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": 1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.404437303543091,
+            "median_signed_voxels": 0.33975696563720703,
+            "fraction_within_voxel": 0.41956699287873794
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.8342347145080566,
+            "median_signed_voxels": 0.19999992847442627,
+            "fraction_within_voxel": 0.8380163631413793
+          },
+          "median_clipped": {
+            "rms_voxels": 1.5957717895507812,
+            "median_signed_voxels": 0.33975696563720703,
+            "fraction_within_voxel": 0.6416873235804044
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.2548924684524536,
+            "median_signed_voxels": 0.5365885496139526,
+            "fraction_within_voxel": 0.6439225688125976
+          }
+        },
+        "const_+2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": 2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.522315263748169,
+            "median_signed_voxels": 0.5,
+            "fraction_within_voxel": 0.410812282385981
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.4590206146240234,
+            "median_signed_voxels": 0.248046875,
+            "fraction_within_voxel": 0.7870212491582009
+          },
+          "median_clipped": {
+            "rms_voxels": 2.2233598232269287,
+            "median_signed_voxels": 1.0416667461395264,
+            "fraction_within_voxel": 0.4867103208150048
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.227623462677002,
+            "median_signed_voxels": 1.4403212070465088,
+            "fraction_within_voxel": 0.2751644194810219
+          }
+        }
+      }
+    },
+    {
+      "tile": 3,
+      "verified_pixels": 87640,
+      "ct_agreement": {
+        "mean_absolute_gray_difference": 2.1394339455582667e-06,
+        "exact_fraction": 0.9999978605659516
+      },
+      "null_displacement": {
+        "rms_voxels": 1.9541559219360352,
+        "median_signed_voxels": 0.314453125,
+        "fraction_within_voxel": 0.5247603833865815
+      },
+      "null_m7_support": {
+        "mean_recto_support_before": 0.6543298959732056,
+        "mean_recto_support_after": 0.9031842350959778,
+        "fraction_moved_half_voxel": 0.5732307434082031,
+        "offset_quantiles_voxels": [
+          -2.5416667461395264,
+          0.0,
+          3.2083332538604736
+        ]
+      },
+      "null_median_clipped": {
+        "rms_voxels": 1.3050700426101685,
+        "median_signed_voxels": 0.314453125,
+        "fraction_within_voxel": 0.5247603833865815
+      },
+      "cases": {
+        "wave_1.2": {
+          "initial": {
+            "rms_voxels": 0.7281162142753601,
+            "median_signed_voxels": -0.1711021065711975,
+            "fraction_within_voxel": 0.778742583295299
+          },
+          "corrected": {
+            "rms_voxels": 1.8898347616195679,
+            "median_signed_voxels": 0.1881287693977356,
+            "fraction_within_voxel": 0.5051004107713373
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.2705564498901367,
+            "median_signed_voxels": -0.03431505337357521,
+            "fraction_within_voxel": 0.9260497489730717
+          },
+          "median_clipped": {
+            "rms_voxels": 1.2759456634521484,
+            "median_signed_voxels": 0.1881287693977356,
+            "fraction_within_voxel": 0.5895595618439069
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 0.9445216059684753,
+            "median_signed_voxels": -0.05831262469291687,
+            "fraction_within_voxel": 0.8648562300319489
+          }
+        },
+        "wave_1.8": {
+          "initial": {
+            "rms_voxels": 1.0921742916107178,
+            "median_signed_voxels": -0.2566531300544739,
+            "fraction_within_voxel": 0.5183135554541305
+          },
+          "corrected": {
+            "rms_voxels": 1.872922420501709,
+            "median_signed_voxels": 0.20505306124687195,
+            "fraction_within_voxel": 0.48942263806481057
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.3178410530090332,
+            "median_signed_voxels": -0.045165061950683594,
+            "fraction_within_voxel": 0.9199338201734368
+          },
+          "median_clipped": {
+            "rms_voxels": 1.2807872295379639,
+            "median_signed_voxels": 0.20171356201171875,
+            "fraction_within_voxel": 0.610999543587403
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.0924209356307983,
+            "median_signed_voxels": -0.053406111896038055,
+            "fraction_within_voxel": 0.8176859881332724
+          }
+        },
+        "wave_2.5": {
+          "initial": {
+            "rms_voxels": 1.5169087648391724,
+            "median_signed_voxels": -0.3564627170562744,
+            "fraction_within_voxel": 0.39812870835235054
+          },
+          "corrected": {
+            "rms_voxels": 1.865822434425354,
+            "median_signed_voxels": 0.27263206243515015,
+            "fraction_within_voxel": 0.45478092195344594
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.3519195318222046,
+            "median_signed_voxels": -0.07211707532405853,
+            "fraction_within_voxel": 0.9162254678229119
+          },
+          "median_clipped": {
+            "rms_voxels": 1.3264886140823364,
+            "median_signed_voxels": 0.08134898543357849,
+            "fraction_within_voxel": 0.5945116385212232
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.2794464826583862,
+            "median_signed_voxels": -0.10692396759986877,
+            "fraction_within_voxel": 0.7763007759014149
+          }
+        },
+        "const_-2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": -2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 1.7752944231033325,
+            "median_signed_voxels": -0.010199546813964844,
+            "fraction_within_voxel": 0.48637608397991783
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.4375450611114502,
+            "median_signed_voxels": -0.14539921283721924,
+            "fraction_within_voxel": 0.8591738931994523
+          },
+          "median_clipped": {
+            "rms_voxels": 2.693537712097168,
+            "median_signed_voxels": -2.270616292953491,
+            "fraction_within_voxel": 0.21406891830214514
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.814817190170288,
+            "median_signed_voxels": -2.5,
+            "fraction_within_voxel": 0.0
+          }
+        },
+        "const_-1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": -1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 1.8955985307693481,
+            "median_signed_voxels": -0.0014322996139526367,
+            "fraction_within_voxel": 0.49381560931081697
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.3057059049606323,
+            "median_signed_voxels": -0.20000000298023224,
+            "fraction_within_voxel": 0.9042560474669101
+          },
+          "median_clipped": {
+            "rms_voxels": 1.6454312801361084,
+            "median_signed_voxels": -1.0014322996139526,
+            "fraction_within_voxel": 0.49978320401643084
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.5536595582962036,
+            "median_signed_voxels": -1.2000000476837158,
+            "fraction_within_voxel": 0.1288338658146965
+          }
+        },
+        "const_+1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": 1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.023322582244873,
+            "median_signed_voxels": 0.7000000476837158,
+            "fraction_within_voxel": 0.43350068461889546
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 0.31803667545318604,
+            "median_signed_voxels": 0.189583420753479,
+            "fraction_within_voxel": 0.9863418530351438
+          },
+          "median_clipped": {
+            "rms_voxels": 1.9128913879394531,
+            "median_signed_voxels": 1.497960090637207,
+            "fraction_within_voxel": 0.3901300775901415
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.0768070220947266,
+            "median_signed_voxels": 1.029210090637207,
+            "fraction_within_voxel": 0.46460520310360565
+          }
+        },
+        "const_+2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": 2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.0326287746429443,
+            "median_signed_voxels": 0.7642143964767456,
+            "fraction_within_voxel": 0.40172295755362847
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 0.4503172039985657,
+            "median_signed_voxels": 0.11566834151744843,
+            "fraction_within_voxel": 0.9776015518028297
+          },
+          "median_clipped": {
+            "rms_voxels": 3.0288569927215576,
+            "median_signed_voxels": 2.764214277267456,
+            "fraction_within_voxel": 0.15433591967138294
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.384101152420044,
+            "median_signed_voxels": 2.41015625,
+            "fraction_within_voxel": 0.0
+          }
+        }
+      }
+    },
+    {
+      "tile": 4,
+      "verified_pixels": 137109,
+      "ct_agreement": {
+        "mean_absolute_gray_difference": 5.014258931623772e-06,
+        "exact_fraction": 0.9999949857412715
+      },
+      "null_displacement": {
+        "rms_voxels": 2.616863250732422,
+        "median_signed_voxels": 0.0525173619389534,
+        "fraction_within_voxel": 0.31540599085399207
+      },
+      "null_m7_support": {
+        "mean_recto_support_before": 0.3347597122192383,
+        "mean_recto_support_after": 0.684473991394043,
+        "fraction_moved_half_voxel": 0.7842636108398438,
+        "offset_quantiles_voxels": [
+          -3.8098957538604736,
+          -0.0184461809694767,
+          4.59375
+        ]
+      },
+      "null_median_clipped": {
+        "rms_voxels": 1.5611692667007446,
+        "median_signed_voxels": 0.0709635466337204,
+        "fraction_within_voxel": 0.30713519900225367
+      },
+      "cases": {
+        "wave_1.2": {
+          "initial": {
+            "rms_voxels": 0.6678363680839539,
+            "median_signed_voxels": -0.4513295292854309,
+            "fraction_within_voxel": 0.8918378808101584
+          },
+          "corrected": {
+            "rms_voxels": 2.4148755073547363,
+            "median_signed_voxels": -0.25809937715530396,
+            "fraction_within_voxel": 0.3146401767936459
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.227145791053772,
+            "median_signed_voxels": -0.1071353554725647,
+            "fraction_within_voxel": 0.8885995813549803
+          },
+          "median_clipped": {
+            "rms_voxels": 1.4847376346588135,
+            "median_signed_voxels": -0.25809937715530396,
+            "fraction_within_voxel": 0.3815577387334165
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 0.8475745916366577,
+            "median_signed_voxels": -0.2079395055770874,
+            "fraction_within_voxel": 0.8658220831601134
+          }
+        },
+        "wave_1.8": {
+          "initial": {
+            "rms_voxels": 1.0017545223236084,
+            "median_signed_voxels": -0.676994264125824,
+            "fraction_within_voxel": 0.5830908255475571
+          },
+          "corrected": {
+            "rms_voxels": 2.5270185470581055,
+            "median_signed_voxels": -0.45923471450805664,
+            "fraction_within_voxel": 0.306135993990183
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.9850599765777588,
+            "median_signed_voxels": -0.15132904052734375,
+            "fraction_within_voxel": 0.823118832461764
+          },
+          "median_clipped": {
+            "rms_voxels": 1.6036462783813477,
+            "median_signed_voxels": -0.33907341957092285,
+            "fraction_within_voxel": 0.44611951075421746
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.3000328540802002,
+            "median_signed_voxels": -0.19492602348327637,
+            "fraction_within_voxel": 0.7327673602754013
+          }
+        },
+        "wave_2.5": {
+          "initial": {
+            "rms_voxels": 1.3913257122039795,
+            "median_signed_voxels": -0.9402698278427124,
+            "fraction_within_voxel": 0.3534122486488852
+          },
+          "corrected": {
+            "rms_voxels": 2.6915526390075684,
+            "median_signed_voxels": -0.3985863924026489,
+            "fraction_within_voxel": 0.2993530694556885
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 2.481651782989502,
+            "median_signed_voxels": -0.1297835111618042,
+            "fraction_within_voxel": 0.7650774201547674
+          },
+          "median_clipped": {
+            "rms_voxels": 1.827179193496704,
+            "median_signed_voxels": -0.2910062074661255,
+            "fraction_within_voxel": 0.4748047174146117
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.7311748266220093,
+            "median_signed_voxels": -0.20633268356323242,
+            "fraction_within_voxel": 0.6137306814286444
+          }
+        },
+        "const_-2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": -2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 3.084284543991089,
+            "median_signed_voxels": -1.669921875,
+            "fraction_within_voxel": 0.22678307040383927
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 3.5887672901153564,
+            "median_signed_voxels": -0.6480033993721008,
+            "fraction_within_voxel": 0.5803193079958281
+          },
+          "median_clipped": {
+            "rms_voxels": 2.729471445083618,
+            "median_signed_voxels": -2.152777671813965,
+            "fraction_within_voxel": 0.31216769139881406
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.9524500370025635,
+            "median_signed_voxels": -2.367621421813965,
+            "fraction_within_voxel": 0.20859316310380793
+          }
+        },
+        "const_-1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": -1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 2.466343402862549,
+            "median_signed_voxels": -0.7000000476837158,
+            "fraction_within_voxel": 0.2869250012763568
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.9573341608047485,
+            "median_signed_voxels": -0.3043837547302246,
+            "fraction_within_voxel": 0.7487984012719807
+          },
+          "median_clipped": {
+            "rms_voxels": 1.7217450141906738,
+            "median_signed_voxels": -0.7996094226837158,
+            "fraction_within_voxel": 0.5323647608836765
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.4283297061920166,
+            "median_signed_voxels": -1.1253472566604614,
+            "fraction_within_voxel": 0.4673945546973576
+          }
+        },
+        "const_+1.2": {
+          "initial": {
+            "rms_voxels": 1.2000000476837158,
+            "median_signed_voxels": 1.2000000476837158,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 3.0042426586151123,
+            "median_signed_voxels": 0.9289497137069702,
+            "fraction_within_voxel": 0.27241829493322833
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 1.8629032373428345,
+            "median_signed_voxels": 0.19999980926513672,
+            "fraction_within_voxel": 0.8096915592703615
+          },
+          "median_clipped": {
+            "rms_voxels": 2.017655849456787,
+            "median_signed_voxels": 1.351475715637207,
+            "fraction_within_voxel": 0.4526982182059529
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 1.4222627878189087,
+            "median_signed_voxels": 1.1726562976837158,
+            "fraction_within_voxel": 0.44799393183525515
+          }
+        },
+        "const_+2.5": {
+          "initial": {
+            "rms_voxels": 2.5,
+            "median_signed_voxels": 2.5,
+            "fraction_within_voxel": 0.0
+          },
+          "corrected": {
+            "rms_voxels": 3.5692920684814453,
+            "median_signed_voxels": 1.84375,
+            "fraction_within_voxel": 0.24847384197973874
+          },
+          "corrected_relative_to_unshifted_m7": {
+            "rms_voxels": 3.1110804080963135,
+            "median_signed_voxels": 0.38541659712791443,
+            "fraction_within_voxel": 0.6523277100700903
+          },
+          "median_clipped": {
+            "rms_voxels": 2.9699831008911133,
+            "median_signed_voxels": 2.509765625,
+            "fraction_within_voxel": 0.3322757805833315
+          },
+          "median_clipped_relative_to_its_own_null": {
+            "rms_voxels": 2.7075517177581787,
+            "median_signed_voxels": 2.306206703186035,
+            "fraction_within_voxel": 0.1920005251296414
+          }
+        }
+      }
+    }
+  ]
+}

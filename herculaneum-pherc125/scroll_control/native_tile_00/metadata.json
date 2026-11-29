@@ -1,0 +1,78 @@
+{
+  "scroll": "PHerc0841",
+  "segment": "841-expanded-layer-05-approved-r000002",
+  "tile_index": 0,
+  "segment_pixel_origin_yx": [
+    0,
+    2048
+  ],
+  "label_origin": "Latest committed original studio labels, revision 7",
+  "raw_label_classes": {
+    "0": "unknown",
+    "1": "background",
+    "2": "ink"
+  },
+  "source_repository": "https://huggingface.co/datasets/paranke/vesuvius-814-841-9b-studio-training-data",
+  "source_recipe": {
+    "kind": "native_low_resolution_mesh_derived_affine",
+    "volume_id": "20250821151531",
+    "source_volume": "20260319124803",
+    "url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0/",
+    "level": 0,
+    "xy_pitch_um": 9.36,
+    "z_pitch_um": 9.366,
+    "matrix": [
+      [
+        1.0254361365022744,
+        0.0035657098422584277,
+        0.0004988027718623516,
+        -81.50512802792237
+      ],
+      [
+        -0.0028396559131153793,
+        1.0257641060055425,
+        -0.0006003501869395713,
+        -61.145824039353144
+      ],
+      [
+        -2.9385715359188414e-05,
+        0.0006015680556569281,
+        1.025831056140028,
+        12788.96485394228
+      ]
+    ],
+    "normal_sign": -1,
+    "offsets_um": [
+      -74.928,
+      -65.562,
+      -56.196,
+      -46.83,
+      -37.464,
+      -28.098,
+      -18.732,
+      -9.366,
+      0.0,
+      9.366,
+      18.732,
+      28.098,
+      37.464,
+      46.83,
+      56.196,
+      65.562
+    ],
+    "pixel_centers": "(index+0.5)*original_label_pitch; unchanged labeled UV",
+    "limitation": "841 affine recovered from corresponding published meshes; heldout geometric p95 < 0.5 native voxel"
+  },
+  "holdout_limit": "PHerc0841 excluded from ScrollPrize ink_9um training. This tile was used in training donor Studio models.",
+  "array_order": "depth,row,column",
+  "ct_shape": [
+    16,
+    512,
+    512
+  ],
+  "ct_dtype": "uint8",
+  "ct_nonzero_pixels": 2101120,
+  "ink_pixels": 30224,
+  "valid_pixels": 95477,
+  "blank_pixels": 65253
+}

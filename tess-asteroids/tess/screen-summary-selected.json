@@ -1,0 +1,103 @@
+[
+  {
+    "toi": "5564.01",
+    "event_key": "5564.01-original",
+    "role": "candidate",
+    "catalog_midpoint_bjd_tdb": 2458840.5352,
+    "duration_h": 6.8888563,
+    "query_count": 9,
+    "query_failures": [
+      {
+        "epoch_utc_jd": 2458840.6478248495,
+        "errors": [
+          [
+            200,
+            "{'flag': -1, 'ticket': 188229731159507402, 'status': 200, 'message': 'SkyBoT asteroid conesearch -> Bad request: Epoch 2458840.64782485 not spanned by SkyBoT database'}"
+          ],
+          [
+            200,
+            "{'flag': -1, 'ticket': 188229731350435302, 'status': 200, 'message': 'SkyBoT asteroid conesearch -> Bad request: Epoch 2458840.64782485 not spanned by SkyBoT database'}"
+          ],
+          [
+            200,
+            "{'flag': -1, 'ticket': 188229731655031402, 'status': 200, 'message': 'SkyBoT asteroid conesearch -> Bad request: Epoch 2458840.64782485 not spanned by SkyBoT database'}"
+          ]
+        ]
+      }
+    ],
+    "object_count": 18,
+    "within_150_arcsec": 0,
+    "nearest": [
+      {
+        "toi": "5564.01",
+        "event_key": "5564.01-original",
+        "identifier": "103813",
+        "object_name": "2000 DO19",
+        "distance_arcsec": 555.667,
+        "closest_epoch_utc_jd": 2458840.38254809,
+        "closest_offset_hours": -3.644,
+        "skybot_sample_count": 8,
+        "skybot_vmag": 19.0,
+        "skybot_error_arcsec": 0.072,
+        "v_to_t_flux_ppm": 1188.06,
+        "catalog_depth_ppm": 11549
+      },
+      {
+        "toi": "5564.01",
+        "event_key": "5564.01-original",
+        "identifier": "191882",
+        "object_name": "2004 XS108",
+        "distance_arcsec": 572.28,
+        "closest_epoch_utc_jd": 2458840.68625044,
+        "closest_offset_hours": 3.644,
+        "skybot_sample_count": 8,
+        "skybot_vmag": 19.2,
+        "skybot_error_arcsec": 0.095,
+        "v_to_t_flux_ppm": 988.19,
+        "catalog_depth_ppm": 11549
+      },
+      {
+        "toi": "5564.01",
+        "event_key": "5564.01-original",
+        "identifier": "225551",
+        "object_name": "2000 SG285",
+        "distance_arcsec": 660.003,
+        "closest_epoch_utc_jd": 2458840.68625044,
+        "closest_offset_hours": 3.644,
+        "skybot_sample_count": 8,
+        "skybot_vmag": 19.7,
+        "skybot_error_arcsec": 0.046,
+        "v_to_t_flux_ppm": 623.51,
+        "catalog_depth_ppm": 11549
+      },
+      {
+        "toi": "5564.01",
+        "event_key": "5564.01-original",
+        "identifier": "2014 QN432",
+        "object_name": "2014 QN432",
+        "distance_arcsec": 828.48,
+        "closest_epoch_utc_jd": 2458840.38254809,
+        "closest_offset_hours": -3.644,
+        "skybot_sample_count": 8,
+        "skybot_vmag": 20.8,
+        "skybot_error_arcsec": 0.038,
+        "v_to_t_flux_ppm": 226.38,
+        "catalog_depth_ppm": 11549
+      },
+      {
+        "toi": "5564.01",
+        "event_key": "5564.01-original",
+        "identifier": "2007 BU104",
+        "object_name": "2007 BU104",
+        "distance_arcsec": 831.773,
+        "closest_epoch_utc_jd": 2458840.38254809,
+        "closest_offset_hours": -3.644,
+        "skybot_sample_count": 8,
+        "skybot_vmag": 21.6,
+        "skybot_error_arcsec": 0,
+        "v_to_t_flux_ppm": 108.35,
+        "catalog_depth_ppm": 11549
+      }
+    ]
+  }
+]

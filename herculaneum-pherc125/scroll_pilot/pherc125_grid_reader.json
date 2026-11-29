@@ -1,0 +1,46 @@
+{
+  "forward": {
+    "original": {
+      "response_pearson_correlation_vs_original": 1.0,
+      "top_five_percent_intersection_over_union": 1.0,
+      "response_mean_absolute_change": 0.0
+    },
+    "cubic_positions": {
+      "response_pearson_correlation_vs_original": 0.9461565956263623,
+      "top_five_percent_intersection_over_union": 0.4650408323078644,
+      "response_mean_absolute_change": 0.04379879683256149
+    },
+    "smooth": {
+      "response_pearson_correlation_vs_original": 0.9427559602402394,
+      "top_five_percent_intersection_over_union": 0.3795004865390853,
+      "response_mean_absolute_change": 0.050662118941545486
+    },
+    "gaussian": {
+      "response_pearson_correlation_vs_original": 0.19895266541533982,
+      "top_five_percent_intersection_over_union": 0.008096558962440962,
+      "response_mean_absolute_change": 0.13003617525100708
+    }
+  },
+  "reverse": {
+    "original": {
+      "response_pearson_correlation_vs_original": 0.9999999999999998,
+      "top_five_percent_intersection_over_union": 1.0,
+      "response_mean_absolute_change": 0.0
+    },
+    "cubic_positions": {
+      "response_pearson_correlation_vs_original": 0.9604804913279883,
+      "top_five_percent_intersection_over_union": 0.4379491579963531,
+      "response_mean_absolute_change": 0.05733182653784752
+    },
+    "smooth": {
+      "response_pearson_correlation_vs_original": 0.8793344432367789,
+      "top_five_percent_intersection_over_union": 0.3021404198118085,
+      "response_mean_absolute_change": 0.08675295859575272
+    },
+    "gaussian": {
+      "response_pearson_correlation_vs_original": 0.5027093793135741,
+      "top_five_percent_intersection_over_union": 0.12441705529646901,
+      "response_mean_absolute_change": 0.12075463682413101
+    }
+  }
+}

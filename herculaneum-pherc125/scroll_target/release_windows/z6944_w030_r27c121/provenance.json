@@ -1,0 +1,72 @@
+{
+  "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0",
+  "recto_prediction": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/representations/predictions/surfaces/20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+  "mesh": "work\\scroll_target\\released_meshes\\z6944_w030",
+  "mesh_release": "https://github.com/pscamillo/vesuvius-eligible-meshes/tree/66000516c97e043b696ce874f145e29638109c91/meshes/PHerc0125/z6944_w030",
+  "shape": [
+    36,
+    920,
+    2040
+  ],
+  "mesh_center_yx": [
+    27,
+    121
+  ],
+  "mesh_scale": [
+    0.05,
+    0.05
+  ],
+  "voxel_um": 9.362,
+  "valid_fraction": 0.7874040920716112,
+  "depth_offsets_voxels": [
+    -18.0,
+    -17.0,
+    -16.0,
+    -15.0,
+    -14.0,
+    -13.0,
+    -12.0,
+    -11.0,
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0
+  ],
+  "center_point_xyz": [
+    3028.99609375,
+    3959.056396484375,
+    7390.865234375
+  ],
+  "mean_recto_support_before": 0.18642176687717438,
+  "mean_recto_support_after": 0.5038264393806458,
+  "fraction_moved_half_voxel": 0.6899857896873731,
+  "offset_quantiles_voxels": [
+    -2.9915363788604736,
+    1.0811631679534912,
+    5.966362953186035
+  ]
+}

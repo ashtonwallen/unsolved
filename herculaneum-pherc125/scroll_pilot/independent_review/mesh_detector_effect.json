@@ -1,0 +1,63 @@
+{
+  "region_yx": [
+    [
+      1390,
+      1609
+    ],
+    [
+      939,
+      1065
+    ]
+  ],
+  "prediction_depth_offset_voxels": 0,
+  "measurements": {
+    "original": {
+      "forward": {
+        "mean_detector_0_to_255": 152.0588171341596,
+        "max_detector_0_to_255": 208,
+        "fraction_at_or_above_125": 0.6689497716894978
+      },
+      "reverse": {
+        "mean_detector_0_to_255": 145.45730956004928,
+        "max_detector_0_to_255": 187,
+        "fraction_at_or_above_125": 0.7324780749438283
+      }
+    },
+    "cubic_positions": {
+      "forward": {
+        "mean_detector_0_to_255": 170.31477857505254,
+        "max_detector_0_to_255": 208,
+        "fraction_at_or_above_125": 0.8407262448358339
+      },
+      "reverse": {
+        "mean_detector_0_to_255": 170.99387548017685,
+        "max_detector_0_to_255": 212,
+        "fraction_at_or_above_125": 0.8163368848300355
+      }
+    },
+    "smooth": {
+      "forward": {
+        "mean_detector_0_to_255": 166.2593317387838,
+        "max_detector_0_to_255": 206,
+        "fraction_at_or_above_125": 0.8151772124374864
+      },
+      "reverse": {
+        "mean_detector_0_to_255": 180.68692469377402,
+        "max_detector_0_to_255": 206,
+        "fraction_at_or_above_125": 0.9610784953250706
+      }
+    },
+    "gaussian": {
+      "forward": {
+        "mean_detector_0_to_255": 68.19602087410307,
+        "max_detector_0_to_255": 76,
+        "fraction_at_or_above_125": 0.0
+      },
+      "reverse": {
+        "mean_detector_0_to_255": 68.26219468000289,
+        "max_detector_0_to_255": 77,
+        "fraction_at_or_above_125": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+Anchor 1983-07-09T22:07:15.4 at FSC center. All offsets in arcmin.
+June 26: east=[-0.646, -0.457] north=[+0.860, +1.167] alongPA=[+0.956, +1.313] acrossPA=[+0.186, +0.233] distance=[+0.974, +1.333]
+July 9: east=[-0.000, +0.000] north=[-0.000, +0.000] alongPA=[-0.000, +0.000] acrossPA=[-0.000, +0.000] distance=[+0.000, +0.000]
+July 10: east=[+0.004, +0.005] north=[-0.014, -0.010] alongPA=[-0.015, -0.011] acrossPA=[-0.001, -0.001] distance=[+0.011, +0.015]
+August 28: east=[-0.356, -0.291] north=[-5.187, -3.811] alongPA=[-5.064, -3.730] acrossPA=[+0.836, +1.176] distance=[+3.822, +5.199]
+September 1: east=[-0.581, -0.456] north=[-5.609, -4.122] alongPA=[-5.445, -4.011] acrossPA=[+1.052, +1.468] distance=[+4.147, +5.639]
+Anchor 1983-09-01T02:27:29.1 at FSC center. All offsets in arcmin.
+June 26: east=[-0.063, -0.009] north=[+5.303, +6.810] alongPA=[+4.127, +5.330] acrossPA=[+3.331, +4.239] distance=[+5.303, +6.810]
+July 9: east=[+0.479, +0.584] north=[+4.388, +5.637] alongPA=[+3.649, +4.703] acrossPA=[+2.482, +3.162] distance=[+4.414, +5.667]
+July 10: east=[+0.483, +0.589] north=[+4.377, +5.623] alongPA=[+3.681, +4.743] acrossPA=[+2.417, +3.078] distance=[+4.403, +5.654]
+August 28: east=[+0.175, +0.225] north=[+0.331, +0.425] alongPA=[+0.367, +0.472] acrossPA=[+0.071, +0.091] distance=[+0.374, +0.481]
+September 1: east=[-0.000, +0.000] north=[-0.000, +0.000] alongPA=[-0.000, +0.000] acrossPA=[-0.000, +0.000] distance=[+0.000, +0.000]

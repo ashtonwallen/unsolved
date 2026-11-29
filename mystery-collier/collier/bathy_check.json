@@ -1,0 +1,74 @@
+{
+  "Cape Ann Light": {
+    "nearest_distance_nm_by_depth_m": {
+      "121.92": 6.394,
+      "120": 5.989,
+      "130": 7.377
+    },
+    "bands": {
+      "4-6 statute miles": {
+        "all": 1678719,
+        "survey": 1164408,
+        "deepest_m": 108.83999633789062
+      },
+      "4-6 nautical miles": {
+        "all": 2223031,
+        "survey": 1549358,
+        "deepest_m": 120.33999633789062
+      },
+      "within 7 nautical miles": {
+        "all": 5446483,
+        "survey": 3719235,
+        "deepest_m": 123.51000213623047
+      }
+    }
+  },
+  "Straitsmouth Island Light": {
+    "nearest_distance_nm_by_depth_m": {
+      "121.92": 7.431,
+      "120": 7.016,
+      "130": 8.488
+    },
+    "bands": {
+      "4-6 statute miles": {
+        "all": 1680055,
+        "survey": 1018126,
+        "deepest_m": 103.16000366210938
+      },
+      "4-6 nautical miles": {
+        "all": 2224864,
+        "survey": 1370306,
+        "deepest_m": 106.58000183105469
+      },
+      "within 7 nautical miles": {
+        "all": 5450970,
+        "survey": 3250020,
+        "deepest_m": 119.58000183105469
+      }
+    }
+  },
+  "Cape Ann Lighted Whistle Buoy (modern sensitivity check)": {
+    "nearest_distance_nm_by_depth_m": {
+      "121.92": 3.951,
+      "120": 3.542,
+      "130": 4.962
+    },
+    "bands": {
+      "4-6 statute miles": {
+        "all": 1678422,
+        "survey": 1414701,
+        "deepest_m": 140.57000732421875
+      },
+      "4-6 nautical miles": {
+        "all": 2222672,
+        "survey": 1834882,
+        "deepest_m": 151.1999969482422
+      },
+      "within 7 nautical miles": {
+        "all": 5445636,
+        "survey": 4582341,
+        "deepest_m": 155.19000244140625
+      }
+    }
+  }
+}

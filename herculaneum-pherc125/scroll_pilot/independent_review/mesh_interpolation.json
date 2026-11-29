@@ -1,0 +1,138 @@
+{
+  "provenance": {
+    "source_window": "work\\scroll_target\\search_windows\\PHerc0125_v3_s7_r114c114",
+    "source_mesh": "work\\scroll_target\\PHerc0125_v3_s7.tifxyz",
+    "source": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0",
+    "crop_top_left_yx": [
+      1296,
+      820
+    ],
+    "shape": [
+      36,
+      384,
+      384
+    ],
+    "mesh_center_yx": [
+      143.60000044107437,
+      119.80000008642673
+    ],
+    "mesh_scale": [
+      0.05000000074505806,
+      0.05000000074505806
+    ],
+    "depth_offsets_voxels": [
+      -18.0,
+      -17.0,
+      -16.0,
+      -15.0,
+      -14.0,
+      -13.0,
+      -12.0,
+      -11.0,
+      -10.0,
+      -9.0,
+      -8.0,
+      -7.0,
+      -6.0,
+      -5.0,
+      -4.0,
+      -3.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0
+    ],
+    "valid_fraction": 0.9762505425347222,
+    "baseline_reproduction_mae_gray_levels": 0.0011037476360797882,
+    "cubic_position_displacement_voxels_p50_p95_p99": [
+      0.5967493951320648,
+      3.989729952812195,
+      5.780761208534242
+    ],
+    "normal_dot_product_p05_p50": [
+      0.7422147810459137,
+      0.9963362514972687
+    ]
+  },
+  "region_yx": [
+    [
+      1390,
+      1609
+    ],
+    [
+      939,
+      1065
+    ]
+  ],
+  "rendering_methods": {
+    "original": {
+      "-4": {
+        "median_contrast_at_original_dot_centers": 42.594398498535156,
+        "redetected_dots": 18,
+        "redetected_dots_within_3px_of_mesh_vertex": 16
+      },
+      "4": {
+        "median_contrast_at_original_dot_centers": 39.93695831298828,
+        "redetected_dots": 13,
+        "redetected_dots_within_3px_of_mesh_vertex": 13
+      }
+    },
+    "cubic_positions": {
+      "-4": {
+        "median_contrast_at_original_dot_centers": 39.84600067138672,
+        "redetected_dots": 17,
+        "redetected_dots_within_3px_of_mesh_vertex": 6
+      },
+      "4": {
+        "median_contrast_at_original_dot_centers": 42.13661193847656,
+        "redetected_dots": 9,
+        "redetected_dots_within_3px_of_mesh_vertex": 1
+      }
+    },
+    "smooth": {
+      "-4": {
+        "median_contrast_at_original_dot_centers": 41.75712585449219,
+        "redetected_dots": 22,
+        "redetected_dots_within_3px_of_mesh_vertex": 11
+      },
+      "4": {
+        "median_contrast_at_original_dot_centers": 42.51457595825195,
+        "redetected_dots": 15,
+        "redetected_dots_within_3px_of_mesh_vertex": 4
+      }
+    },
+    "gaussian_positions": {
+      "-4": {
+        "median_contrast_at_original_dot_centers": 4.756988525390625,
+        "redetected_dots": 17,
+        "redetected_dots_within_3px_of_mesh_vertex": 9
+      },
+      "4": {
+        "median_contrast_at_original_dot_centers": 0.7228507995605469,
+        "redetected_dots": 10,
+        "redetected_dots_within_3px_of_mesh_vertex": 5
+      }
+    }
+  },
+  "gaussian_displacement_voxels_p50_p95_p99": [
+    1.1004347205162048,
+    7.130058169364929,
+    9.601413345336951
+  ]
+}

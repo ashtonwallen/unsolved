@@ -1,0 +1,66 @@
+[
+  {
+    "id": "LT04_L2SP_166033_19880613_02_T1",
+    "eastern_cluster_peak_swir": 0.0246,
+    "eastern_cluster_median_radiance": 9.156,
+    "local_water_median_radiance": 9.101,
+    "eastern_cluster_median_temperature": 300.634,
+    "local_water_median_temperature": 300.059
+  },
+  {
+    "id": "LT05_L2SP_166033_19880621_02_T1",
+    "eastern_cluster_peak_swir": 0.2182,
+    "eastern_cluster_median_radiance": 8.049,
+    "local_water_median_radiance": 8.16,
+    "eastern_cluster_median_temperature": 295.315,
+    "local_water_median_temperature": 296.983
+  },
+  {
+    "id": "LT04_L2SP_166033_19880715_02_T2",
+    "eastern_cluster_peak_swir": 0.3047,
+    "eastern_cluster_median_radiance": 6.166,
+    "local_water_median_radiance": 5.945,
+    "eastern_cluster_median_temperature": 254.453,
+    "local_water_median_temperature": 249.01
+  },
+  {
+    "id": "LT04_L2SP_166033_19880731_02_T1",
+    "eastern_cluster_peak_swir": 0.0115,
+    "eastern_cluster_median_radiance": 9.101,
+    "local_water_median_radiance": 9.046,
+    "eastern_cluster_median_temperature": 303.529,
+    "local_water_median_temperature": 302.862
+  },
+  {
+    "id": "LT05_L2SP_166033_19930518_02_T1",
+    "eastern_cluster_peak_swir": 0.1788,
+    "eastern_cluster_median_radiance": 9.046,
+    "local_water_median_radiance": 7.938,
+    "eastern_cluster_median_temperature": 303.621,
+    "local_water_median_temperature": 291.716
+  },
+  {
+    "id": "LT05_L2SP_166033_19930806_02_T1",
+    "eastern_cluster_peak_swir": 0.1838,
+    "eastern_cluster_median_radiance": 8.88,
+    "local_water_median_radiance": 8.326,
+    "eastern_cluster_median_temperature": 304.335,
+    "local_water_median_temperature": 296.99
+  },
+  {
+    "id": "LT05_L2SP_166033_20010321_02_T1",
+    "eastern_cluster_peak_swir": 0.1604,
+    "eastern_cluster_median_radiance": 7.163,
+    "local_water_median_radiance": 6.609,
+    "eastern_cluster_median_temperature": 284.207,
+    "local_water_median_temperature": 278.03
+  },
+  {
+    "id": "LC08_L2SP_166032_20230214_02_T1",
+    "eastern_cluster_peak_swir": 0.0015,
+    "eastern_cluster_median_radiance": 6.919,
+    "local_water_median_radiance": 6.93,
+    "eastern_cluster_median_temperature": 280.977,
+    "local_water_median_temperature": 281.072
+  }
+]

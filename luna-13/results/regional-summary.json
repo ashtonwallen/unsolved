@@ -1,0 +1,61 @@
+{
+  "comparison_area_km2": 24.718331143844328,
+  "detections_before_geographic_deduplication": 4243,
+  "threshold": 0.48,
+  "comparisons": [
+    {
+      "pair": [
+        "M1494083888LC",
+        "M1471857800RC"
+      ],
+      "paired_km2": 10.596282942939613,
+      "detections": 1122,
+      "max_score": 0.5822744369506836
+    },
+    {
+      "pair": [
+        "M1494083888LC",
+        "M1471857800LC"
+      ],
+      "paired_km2": 7.402014547131251,
+      "detections": 161,
+      "max_score": 0.5361376404762268
+    },
+    {
+      "pair": [
+        "M129696681RC",
+        "M1471857800RC"
+      ],
+      "paired_km2": 10.40223603832254,
+      "detections": 1207,
+      "max_score": 0.584023118019104
+    },
+    {
+      "pair": [
+        "M114362299RC",
+        "M1471857800LC"
+      ],
+      "paired_km2": 3.4252276069677476,
+      "detections": 173,
+      "max_score": 0.5402735471725464
+    },
+    {
+      "pair": [
+        "M114362299LC",
+        "M1471857800RC"
+      ],
+      "paired_km2": 6.241639120023428,
+      "detections": 1288,
+      "max_score": 0.6236217617988586
+    },
+    {
+      "pair": [
+        "M114362299LC",
+        "M1471857800LC"
+      ],
+      "paired_km2": 6.210606646376215,
+      "detections": 292,
+      "max_score": 0.5442779660224915
+    }
+  ]
+}

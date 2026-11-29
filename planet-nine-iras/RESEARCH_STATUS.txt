@@ -1,0 +1,26 @@
+PLANET NINE IRAS/AKARI CANDIDATE - STATUS
+Work: November 18-19, 2026. Status file written: November 28, 2026.
+Status: DONE. The proposed IRAS/AKARI pair is likely a false association.
+
+SUMMARY
+Split the 1983 IRAS scans by date and tested the candidate's sky motion and
+parallax, with additional SPT and DECam checks. The IRAS peak repeated at the
+same position, with no comparable signal at the predicted 4-5 arcminute
+offset. The broader Planet Nine search remains open.
+
+FILES
+p9_signal\iras_scan_results.txt       per-scan fits
+p9_orbit_check\iras_parallax_results.txt
+p9_orbit_check\, infrared\            orbit, SPT and mask checks
+p9_signal\SOURCES.txt
+outputs\planet-nine-iras-check.png, outputs\planet-nine-candidate-audit.zip
+p9_lit\                               literature copies (third-party)
+
+SOURCES
+https://arxiv.org/abs/2504.17288
+https://irsa.ipac.caltech.edu/applications/Scanpi/docs/overview.html
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

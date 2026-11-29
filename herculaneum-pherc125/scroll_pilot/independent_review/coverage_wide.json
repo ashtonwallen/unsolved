@@ -1,0 +1,24 @@
+{
+  "meshes": [
+    {
+      "mesh": "PHerc0125_v2_s0.tifxyz",
+      "windows": 4,
+      "mesh_area_cm2": 8.768158519881423,
+      "projected_area_cm2": 8.51005117248064
+    },
+    {
+      "mesh": "PHerc0125_v3_s0.tifxyz",
+      "windows": 4,
+      "mesh_area_cm2": 8.550142538843442,
+      "projected_area_cm2": 8.51005117248064
+    },
+    {
+      "mesh": "PHerc0125_v3_s7.tifxyz",
+      "windows": 4,
+      "mesh_area_cm2": 7.522278057776538,
+      "projected_area_cm2": 7.38854413862896
+    }
+  ],
+  "windows": 12,
+  "area_cm2_before_cross_mesh_overlap": 24.840579116501402
+}

@@ -1,0 +1,28 @@
+{
+  "scroll": "PHerc0841",
+  "segment": "w00",
+  "bucket_directory": "https://huggingface.co/buckets/scrollprize/datasets/resolve/ink/841/w00",
+  "official_data_browser": "https://scrollprize.org/data_browser/PHerc0841",
+  "ct_source": "Official w00 Zarr pyramid level 2 derived from the 2.403 \u00b5m scan (not the independent 9.366 \u00b5m scan)",
+  "high_resolution_crop_yxhw": [
+    11008,
+    10496,
+    2048,
+    2048
+  ],
+  "nominal_spacing_um": 9.612,
+  "label_rule": "Published v2 validation AND supervision. Ink/blank if 12/16 unanimous supervised source pixels; other pixels omitted.",
+  "holdout_limit": "841 excluded from ScrollPrize ink_9um training; this crop is not guaranteed held out by unrelated models.",
+  "calibration_limit": "Official Zarr level 2 spatial/depth downsampling must not be confused with the separate native 9.366 \u00b5m experiment.",
+  "array_order": "depth,row,column",
+  "ct_shape": [
+    17,
+    512,
+    512
+  ],
+  "ct_dtype": "uint8",
+  "ct_nonzero_pixels": 4456448,
+  "ink_pixels": 86573,
+  "valid_pixels": 258921,
+  "blank_pixels": 172348
+}
