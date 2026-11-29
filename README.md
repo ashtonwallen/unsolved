@@ -1,35 +1,35 @@
 <!-- public -->
 # unsolved
 
-Historical, space and science questions worked from public archives, scans and imagery. A few are settled. Most aren't. Each folder records what was checked, what was ruled out and what's still open.
+Historical, space and science questions worked from public archives, scans and imagery. A few are settled and most are still open. Each folder records what was checked, what was ruled out and what's left.
 
-Worked on with AI tools. Sources are primary where possible. Leads are labelled as leads.
+Primary sources are used where possible, and anything that's still a guess is labelled as a lead. Worked on with AI tools.
 
-| Folder | Question | Where it stands |
+| Folder | Question | Status |
 |---|---|---|
-| `paris-1889-recording` | What the Tacianu Sisters sang on an Edison cylinder, Paris, 29 Aug 1889 | Song unidentified. Likely the gala encore the press called a "Chanson russe". Cylinder Archive audio has about 4.19 s missing from the NPS MP3 |
-| `civil-war-backdrop` | Studio behind a painted Civil War portrait backdrop | Same canvas found in four Library of Congress portraits. Studio and sitters unidentified |
-| `genizah-palimpsest` | Erased Greek under Hebrew letters, NLI 577.4/102 | Text unidentified. Faint verso lines located and separated from show-through |
-| `linear-a-fractions` | What two disputed Linear A tablets constrain | Conditional audit, not a decipherment. Motivating anomalies already known |
-| `bass-harbor-wave-1926` | Coastal waves in Maine, 9 Jan 1926 | Reported footprint widened. Timings compared. Cause open |
-| `mars-6-lander` | Mars 6 lander, 1974 | 1975 landing coordinates checked against the original scan; a common variant misreads the minutes. No hardware identified in HiRISE |
-| `surveyor-4` | Surveyor 4 crash site on the Moon, 1967 | No candidate. An intact landing inside the ellipse now unlikely (detection probability 0.76–0.85) |
-| `luna-13` | Luna 13 lander on the Moon, 1966 | No lander identified. About 45 km² of LRO imagery compared with the lander's panorama terrain. One recurring bright spot, possibly natural |
-| `tess-asteroids` | Asteroids in two TESS planet candidates | TOI 225.01's dip is asteroid (486) Cremona, matched within 0.42 px. (3321) Dasha explains about half of TOI 2456.01. 11 more candidates screened, nothing new |
-| `planet-nine-iras` | Proposed Planet Nine pair in IRAS and AKARI | Likely a false association. The IRAS peak stays put between 1983 scans instead of moving |
-| `herculaneum-pherc125` | New letters in Herculaneum scroll PHerc. 125 | Parked. 38 CT windows screened, no new letters verified. One apparent stroke traced to a mesh artifact |
-| `lost-film-bits-and-pieces-55` | Diving fragment in Eye Filmmuseum's Bits & Pieces 55 | Frame matches to White Shadows in the South Seas (1928). A viewer named the film first; this adds the frame evidence |
-| `kumani-mud-volcano` | Kumani mud-volcano island, Caspian Sea | Landsat supports a March 2001 emergence. The 2023 island sat about 550 m west of earlier ones. 2025 disappearance partly constrained |
-| `mystery-collier` | Unidentified collier wreck, Stellwagen Bank | Unidentified. Modoc's length fits; its beam and reported abandonment place don't. Three other ships fit worse |
+| `paris-1889-recording` | What did the Tacianu Sisters sing on an Edison cylinder in Paris on 29 Aug 1889? | Song still unidentified. Probably the encore the press called a "Chanson russe". The Cylinder Archive audio has about 4.19 seconds that are missing from the NPS MP3 |
+| `civil-war-backdrop` | Which studio used a painted backdrop seen in Civil War portraits? | The same canvas turns up in four Library of Congress portraits. The studio and sitters are still unidentified |
+| `genizah-palimpsest` | What is the erased Greek under the Hebrew on fragment NLI 577.4/102? | Still unidentified. Faint lines on the back have been located and separated from ink showing through from the front |
+| `linear-a-fractions` | What can two disputed Linear A tablets tell us about the fraction signs? | An audit of what they would and wouldn't imply. It isn't a decipherment, and the odd readings behind it were already known |
+| `bass-harbor-wave-1926` | What caused the waves on the Maine coast on 9 Jan 1926? | Reports found from a wider area than before, and the timings compared. Cause still open |
+| `mars-6-lander` | Where did the Mars 6 lander come down in 1974? | The 1975 landing coordinates were checked against the original scan, and a commonly copied version gets the minutes wrong. No hardware found in HiRISE images |
+| `surveyor-4` | Where did Surveyor 4 crash on the Moon in 1967? | No candidate. The search would have found an intact lander 76–85% of the time, so it probably didn't land intact in the target area |
+| `luna-13` | Where is the Luna 13 lander (1966)? | Not found. About 45 km² of LRO images were compared with the terrain in the lander's panoramas. One bright spot keeps showing up but could be natural |
+| `tess-asteroids` | Were two TESS planet candidates actually asteroids? | Yes for TOI 225.01, which is asteroid (486) Cremona, matched to within 0.42 pixels. Asteroid (3321) Dasha accounts for about half of TOI 2456.01. 11 more candidates checked with nothing found |
+| `planet-nine-iras` | Is the proposed Planet Nine pair in IRAS and AKARI data real? | Probably not. Between the 1983 IRAS scans the bright spot stays in place when a planet would have moved |
+| `herculaneum-pherc125` | Are there readable new letters in Herculaneum scroll PHerc. 125? | On hold. 38 CT regions screened and no new letters confirmed. One promising stroke came from the 3D mesh rather than ink |
+| `lost-film-bits-and-pieces-55` | Where does the diving fragment in Eye Filmmuseum's *Bits & Pieces* no. 55 come from? | *White Shadows in the South Seas* (1928), matched frame by frame |
+| `kumani-mud-volcano` | When did the Kumani mud-volcano island in the Caspian appear and disappear? | Landsat shows land by March 2001. The 2023 island came up about 550 m west of earlier ones. Its 2025 disappearance is only partly pinned down |
+| `mystery-collier` | Which coal ship is the unidentified wreck on Stellwagen Bank? | Still unidentified. The *Modoc* has the right length, but its beam and the place it was reported abandoned don't match. Three other ships fit worse |
 
 ## Data
 
-Archive scans, imagery and audio are not copied here. Most belong to the archives that hold them. `DATA.md` and `data-manifest.csv` in each folder list every file used, with size and SHA-256. Source URLs and catalogue numbers are in the notes.
+Archive scans, images and audio aren't copied here, and most belong to the archives that hold them. `DATA.md` and `data-manifest.csv` in each folder list every file used, with its size and SHA-256 hash. Source URLs and catalogue numbers are in the notes.
 
 ## Running
 
-Scripts are Python. Folders with a `pyproject.toml` run with `uv run`. Others say what they need at the top of the script.
+The scripts are Python. Folders with a `pyproject.toml` run with `uv run`, and the others say what they need at the top of each script.
 
 ## License
 
-Code: MIT. Text and notes: CC BY 4.0. Archive material stays under its holder's terms.
+Code is MIT. Text and notes are CC BY 4.0. Archive material stays under the terms set by whoever holds it.
